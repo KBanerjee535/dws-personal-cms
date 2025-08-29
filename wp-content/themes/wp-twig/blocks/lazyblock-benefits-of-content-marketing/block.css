@@ -1,0 +1,121 @@
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+  padding-top: 25px;
+}
+
+/* container */
+@media (min-width: 1680px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster .container {
+    max-width: 1585px;
+  }
+}
+
+
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+  display: flex;
+  flex-wrap: wrap;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-poster {
+  margin-bottom: 30px;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-poster,
+.wp-block-lazyblock-benefits-of-content-marketing .service-list__wraper {
+  max-width: 100%;
+}
+.service-list__wraper {}
+
+.wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  text-align: center;
+  color: #0E2A72;
+  margin-bottom: 40px;
+  text-transform: capitalize;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-list {}
+
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-item:before {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 0;
+	width: 21px;
+	height: 21px;
+	background: url(../../static/images/link-icon.svg) center center no-repeat transparent;
+	background-size: 100% 100%;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-item {
+  position: relative;
+  font-weight: normal;
+  line-height: 24px;
+  color: #49536F;
+  padding-left: 30px;
+  margin-bottom: 20px;
+}
+.wp-block-lazyblock-benefits-of-content-marketing  .full-width__desc {
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    margin-bottom: 60px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    font-size: 2rem;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-poster p {
+    margin-bottom: 30px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+    padding-top: 50px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-poster {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 992px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    align-items: center;
+    margin-bottom: 80px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    font-size: 3rem;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-item,
+  .wp-block-lazyblock-benefits-of-content-marketing p {
+    font-size: 1.125rem;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list {
+    margin-bottom: 40px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list__wraper {
+    text-align: right;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+    padding-top: 100px;
+  }
+}
+@media (min-width: 1440px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    margin-bottom: 90px;
+  }
+  
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    font-size: 3.75rem;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+    padding-top: 150px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list__wraper {
+    text-align: center;
+  }
+}

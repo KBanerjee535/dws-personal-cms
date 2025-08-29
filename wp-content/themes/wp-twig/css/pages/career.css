@@ -1,0 +1,502 @@
+.dws-career {
+  background: var(--light-bg3);
+}
+/* banner */
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-about-banner {
+    padding: 165px 32px 12px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .dws-career .wp-block-lazyblock-about-banner {
+    padding-top: 142px;
+    padding-bottom: 20px;
+  }
+  .dws-career .wp-block-lazyblock-about-banner .banner-img {
+    text-align: center;
+  }
+  .dws-career .wp-block-lazyblock-about-banner img {
+    max-width: 688px;
+  }
+  .wp-block-lazyblock-about-banner .banner-content {
+    max-width: 664px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .dws-career .wp-block-lazyblock-about-banner {
+    position: relative;
+  }
+  .dws-career .wp-block-lazyblock-about-banner::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background: url(../../static/images/blue-dots.svg) no-repeat top right;
+    width: 147px;
+    height: 253px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.75rem;
+    line-height: 1;
+    max-width: 664px;
+  }
+}
+/* home industry slider */
+.home-industry__slider {
+  background: var(--white);
+  margin: 0;
+  padding: 2rem 0;
+}
+/* content writing japan */
+.dws-career .voice-optimize-assistance {
+  background: none;
+  position: relative;
+}
+
+.dws-career .voice-optimize-assistance .full-width-image {
+  display: none;
+}
+.voice-optimize-assistance .content-columns p {
+  font-size: 1rem;
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .voice-optimize-assistance .title {
+    font-size: 2rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .voice-optimize-assistance .content-columns p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .voice-optimize-assistance .title {
+    font-size: 3rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .dws-career .voice-optimize-assistance::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: url(../../static/images/build-bg.svg) no-repeat top right;
+    width: 268px;
+    height: 307px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .voice-optimize-assistance .title {
+    margin-bottom: 60px;
+  }
+  .voice-optimize-assistance .title {
+    font-size: 3.75rem;
+  }
+}
+/* looking for a job */
+.career-image-with-content .heading-area h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--header-color1);
+}
+.job-posts .content-area h3 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--header-color1);
+}
+.job-posts .career-vacancies {
+  font-size: 1.125rem;
+  color: var(--red);
+  position: relative;
+  padding-left: 44px;
+}
+.job-posts .career-vacancies::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 27px;
+  height: 25px;
+  background: url(../../static/images/suitcase-icon.svg) no-repeat top left;
+}
+.job-posts .btn-green {
+  --c1: var(--btn-grad1);
+  --c2: var(--btn-grad2);
+  margin: 0 0 20px;
+}
+.job {
+  margin: 20px 0;
+}
+.job .heading-line {
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--link-color);
+}
+.job .content-area {
+  padding-bottom: 15px;
+}
+.job .job-skills h4 {
+  font-size: 1.125rem;
+  color: var(--black);
+  margin: 5px 20px 5px 0;
+}
+.job .job-skills span {
+  font-size: 1rem;
+  color: var(--header-color1);
+  padding: 8px 16px;
+  margin: 5px;
+  background: var(--border-blue1);
+  border-radius: 30px;
+  display: inline-block;
+}
+.job .job-skills {
+  margin-bottom: 15px;
+}
+.job-content-area p {
+  font-size: 1rem;
+  color: var(--header-color1);
+}
+.details-row .requirement-area h4 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--black);
+}
+.career-availability,
+.career-exp-level,
+.career-language {
+  font-size: 1rem;
+  color: var(--link-color);
+  margin-bottom: 15px;
+}
+.career-availability span,
+.career-exp-level span,
+.career-language span {
+  color: var(--header-color1);
+  width: 180px;
+  display: inline-block;
+}
+
+@media screen and (min-width: 768px) {
+  .career-image-with-content .heading-area h2 {
+    font-size: 2rem;
+  }
+  .job-posts .content-area h3 {
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+  }
+  .job .content-area {
+    padding-bottom: 35px;
+  }
+  .job .heading-line {
+    align-items: center;
+    margin-bottom: 35px;
+  }
+  .job .heading-line .requirement-area {
+    text-align: right;
+  }
+  .job .job-skills {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .job {
+    margin: 30px 0;
+  }
+  .job-posts {
+    margin-top: 50px;
+    padding-bottom: 50px;
+  }
+  .job-posts .btn-green {
+    margin: 0;
+  }
+  .career-availability span,
+  .career-exp-level span,
+  .career-language span {
+    width: auto;
+    margin-right: 20px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .career-image-with-content .heading-area h2 {
+    font-size: 3rem;
+  }
+  .career-image-with-content .container {
+    max-width: 1086px;
+  }
+  .job-posts .content-area h3 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  .job-posts .career-vacancies {
+    font-size: 1.25rem;
+  }
+  .job .content-area {
+    padding-bottom: 45px;
+  }
+  .job .job-skills h4 {
+    font-size: 1.625rem;
+  }
+  .job .job-skills {
+    margin-bottom: 30px;
+  }
+  .job-content-area p {
+    font-size: 1.125rem;
+  }
+  .details-row .requirement-area h4 {
+    font-size: 1.625rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+  .career-availability,
+  .career-exp-level,
+  .career-language {
+    font-size: 1.125rem;
+  }
+  .career-availability span,
+  .career-exp-level span,
+  .career-language span {
+    width: 185px;
+    margin-right: 0;
+  }
+  .job-posts {
+    padding-bottom: 100px;
+    background: url(../../static/images/graphic-tree.svg) no-repeat right 110%;
+    background-size: 200px;
+  }
+  .job {
+    margin: 50px 0;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .career-image-with-content {
+    position: relative;
+  }
+  .career-image-with-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 294px;
+    height: 389px;
+    background: url(../../static/images/are-you-left.svg) no-repeat top left;
+    z-index: 0;
+  }
+  .career-image-with-content::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 456px;
+    height: 214px;
+    background: url(../../static/images/are-you-right.svg) no-repeat top left;
+    z-index: 0;
+  }
+  .career-image-with-content .container {
+    position: inherit;
+    z-index: 1;
+  }
+  .job .requirement-area {
+    padding-left: 100px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .career-image-with-content .heading-area h2 {
+    font-size: 3.75rem;
+  }
+  .job-posts {
+    padding-bottom: 140px;
+    background-size: 260px;
+  }
+  .job {
+    margin: 50px 0 80px;
+  }
+  .job-posts .container {
+    max-width: 1485px;
+  }
+}
+
+/* apply for a job popup modal */
+.apply-for-a-job {
+  background: var(--blue3);
+  background-image: linear-gradient(180deg, rgba(228, 252, 252, 0) 0%, #BCE8FC 100%);
+  padding: 35px;
+  border-radius: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 300px;
+}
+.white-popup {
+  position: relative;
+}
+.white-popup .mfp-close {
+  position: absolute;
+  top: 5px;
+  right: 20px;
+  background: var(--blue2);
+  border-radius: 50%;
+  color: var(--white);
+}
+.apply-for-a-job h2 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--header-color1);
+  margin-bottom: 20px;
+}
+.apply-for-a-job .form-control {
+  font-size: 1.125rem;
+  color: var(--black1);
+  padding-bottom: 6px;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0.5px solid var(--border-black2);
+  border-radius: 0;
+  padding: 0 0 5px 0;
+  margin-bottom: 20px;
+  width: 100%;
+  background: none;
+}
+.apply-for-a-job textarea.form-control {
+  resize: none;
+  height: 70px;
+}
+.apply-for-a-job .form-control:focus {
+  outline: none;
+  box-shadow: none;
+}
+.apply-for-a-job .fb-login-button a,
+.apply-for-a-job input[type="submit"] {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--btn-grad3, #00b3dA), var(--btn-grad4, #00daa6) 51%, var(--btn-grad3, #00b3dA)) var(--x, 0)/ 200%;
+  border-radius: 6px;
+  padding: 15px 30px;
+  margin: 15px auto;
+  border: none;
+  display: inline-block;
+  transition: all 0.4s ease;
+}
+.apply-for-a-job .fb-login-button a:hover,
+.apply-for-a-job input[type="submit"] {
+  --x: 100%;
+  color: var(--white);
+}
+.apply-for-a-job p {
+  font-size: 1rem;
+  color: var(--header-color1);
+  margin-bottom: 0;
+}
+.apply-for-a-job p span {
+  color: var(--red);
+}
+.apply-for-a-job .uploads {
+  position: relative;
+  padding-left: 50px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  color: var(--header-color1);
+  font-size: 1rem;
+  overflow: hidden;
+  height: 140px;
+  cursor: pointer;
+}
+.apply-for-a-job .uploads input[type="file"] {
+  position: absolute;
+  left: -93px;
+  font-size: 0.89rem;
+  bottom: 8px;
+  padding-top: 92px;
+  font-style: italic;
+  width: 100%;
+  height: 140px;
+  cursor: pointer;
+}
+.apply-for-a-job .uploads input[type="file"].error {
+  padding-top: 110px;
+}
+.apply-for-a-job .uploads input[type="file"]:focus {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+.apply-for-a-job .uploads::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42px;
+  height: 43px;
+  background: url(../../static/images/upload-icon.svg) no-repeat top left;
+}
+.apply-for-a-job .uploads span {
+  cursor: pointer;
+}
+.apply-for-a-job .portal-form label.error {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 16px;
+  color: var(--pink);
+  margin-bottom: 10px;
+  margin-top: -10px;
+  display: block;
+}
+.apply-for-a-job .form-control.error {
+  border-bottom-color: var(--pink);
+}
+.apply-for-a-job .portal-form .inputs,
+.apply-for-a-job .portal-form .uploads {
+  position: relative;
+}
+.apply-for-a-job .portal-form .uploads label.error {
+  margin-top: 0;
+}
+.apply-for-a-job .uploads small {
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .apply-for-a-job {
+    padding: 50px 35px 50px 70px;
+    max-width: 560px;
+  }
+  .apply-for-a-job h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .apply-for-a-job .row {
+    align-items: center;
+  }
+  .apply-for-a-job p {
+    font-size: 1.125rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .apply-for-a-job {
+    padding: 80px 35px 80px 110px;
+    max-width: 815px;
+  }
+  .apply-for-a-job h2 {
+    font-size: 2.5rem;
+    margin-bottom: 45px;
+  }
+  .apply-for-a-job p {
+    font-size: 1.25rem;
+  }
+  .apply-for-a-job .fb-login-button a,
+  .apply-for-a-job input[type="submit"] {
+    font-size: 1.25rem;
+  }
+  .apply-for-a-job .uploads {
+    font-size: 1.125rem;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .apply-for-a-job {
+    max-width: 1115px;
+  }
+}

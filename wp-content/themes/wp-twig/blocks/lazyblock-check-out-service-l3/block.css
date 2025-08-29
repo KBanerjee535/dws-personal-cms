@@ -1,0 +1,102 @@
+.check-out-service-l3 {
+  padding: 25px 0;
+  background: var(--light-bg1);
+}
+.check-out-service-l3 .section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  text-align: center;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+.check-out-service-l3 .list-item-box {
+  padding: 30px 25px;
+  margin-bottom: 20px;
+  text-align: center;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0px 10px 20px var(--shadow);
+  cursor: pointer;
+}
+
+.check-out-service-l3 .list-item-box.image-content {
+  padding: 0;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.check-out-service-l3 .box-title {
+  font-size: 1.157rem;
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--header-color1);
+  margin: 0 0 20px;
+}
+.check-out-service-l3 .button-row {
+  text-align: center;
+}
+.check-out-service-l3 .before-image,
+.check-out-service-l3 .after-image {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .check-out-service-l3 .section-title {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+  .check-out-service-l3 .list-item-box {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .check-out-service-l3 {
+    padding-top: 100px;
+    padding-bottom: 70px;
+    position: relative;
+    background: var(--light-bg1) url(../../static/images/service-bg.svg);
+    background-position: right center;
+    background-repeat: no-repeat;
+  }
+  .check-out-service-l3 .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+  .check-out-service-l3 .list-item-box {
+    margin-bottom: 50px;
+  }
+  .check-out-service-l3 .box-title {
+    font-size: 1.625rem;
+    margin-bottom: 50px;
+  }
+  .check-out-service-l3 .before-image {
+    position: absolute;
+    top: 10%;
+    left: 0;
+    display: block;
+  }
+  .check-out-service-l3 .after-image {
+    position: absolute;
+    right: 0;
+    top: 10%;
+    display: block;
+    z-index: 0;
+  }
+  .check-out-service-l3 .container {
+    max-width: 1110px;
+    z-index: 2;
+    position: relative;
+  }
+}
+
+@media screen and (min-width: 1700px) {
+  .check-out-service-l3 .section-title {
+    font-size: 3.75rem;
+    margin-bottom: 85px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .check-out-service-l3 .box-title br {
+    display: none;
+  }
+}

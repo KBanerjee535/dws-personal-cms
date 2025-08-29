@@ -1,0 +1,112 @@
+
+.reasons-to-rely-on-service {
+  
+  padding-top: 50px;
+  padding-bottom: 20px;
+  position: relative;
+  z-index: 0;
+}
+
+.reasons-to-rely-on-service--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #01196F;
+  margin-bottom: 30px;
+}
+.reasons-to-rely-on-service--subtitle {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.reasons-to-rely-on-service__detailsbox {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.reasons-to-rely-on-service__poster {
+  width: 100%;
+  margin-bottom: 15px;
+}
+.reasons-to-rely-on-service__details {
+  width: 100%;
+  max-width: 800px;
+}
+.reasons-to-rely-on-service__details p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 1.5;             
+  color: #0E2A72;
+}
+.reasons-to-rely-on-service .button-row{
+  text-align: center;
+}
+.watermark {
+  display: none;
+}
+@media (min-width: 768px) {
+  .reasons-to-rely-on-service__poster {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0px;
+  }
+  .reasons-to-rely-on-service--title {
+    font-size: 40px;
+  }
+  .reasons-to-rely-on-service__details {
+    width: 60%;
+    max-width: 800px;
+    padding-left: 30px;
+  }
+  .reasons-to-rely-on-service__details p {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+
+}
+@media (min-width: 992px) { 
+  .reasons-to-rely-on-service--subtitle {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .reasons-to-rely-on-service--title {
+    font-size: 50px; 
+  }
+  
+}
+@media (min-width: 1440px) {
+  
+  .reasons-to-rely-on-service--title {
+    font-size: 60px;
+    margin-bottom: 35px;
+  }
+
+}
+@media (min-width: 1680px) {
+  .reasons-to-rely-on-service__details {
+    width: 70%;
+    position: relative;
+    top: -40px;
+    margin-left: 80px;
+    padding-left: 0px;
+  }
+  .reasons-to-rely-on-service__poster {
+    position: relative;
+    top: -35px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .reasons-to-rely-on-service .container {
+    max-width: 1640px;
+  }
+}

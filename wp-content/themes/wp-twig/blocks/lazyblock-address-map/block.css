@@ -1,0 +1,42 @@
+.address-map {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  position: relative;
+  min-height: 360px;
+}
+.address-text {
+  position: absolute;
+  top: 20%;
+  left: 40%;
+  background: var(--header-color1);
+  border-radius: 10px;
+  color: var(--white);
+  font-size: 1rem;
+  line-height: 21px;
+  text-align: center;
+  padding: 10px 10px 12px;
+  width: 160px;
+}
+.address-text::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 18px solid var(--header-color1);
+  position: absolute;
+  bottom: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+@media screen and (min-width: 768px) {
+  .address-map {
+    min-height: 474px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .address-map {
+    min-height: 774px;
+  }
+}

@@ -1,0 +1,66 @@
+.textWithImage {
+  background: var(--light-bg1);
+  padding-bottom: 4rem;
+  padding-top: 4rem; 
+}
+.textWithImage .water_text {
+  display: none;
+}
+.textWithImage .title {
+  font-size: 1.3em;
+  font-weight: 500;
+  color: var(--content-dark-blue);
+  margin: 2rem 0;
+}
+.textWithImage .title span {
+  color: var(--blue1);
+}
+.textWithImage .desc {
+  font-size: 1em;
+  line-height: 1.8;
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .textWithImage {
+    position: relative;
+    margin-top: 4rem;
+  }
+  .textWithImage .container {
+    position: relative;
+  }
+  .content-area {
+    align-self: center;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .textWithImage .title {
+    font-size: 2em;
+  }
+  .textWithImage .desc {
+    font-size: 1.15em;
+  }
+  .textWithImage .container {
+    z-index: 2;
+  }
+  .textWithImage .water_text {
+    display: block;
+    position: absolute;
+    top: 1rem;
+    right: 0;
+    z-index: 0;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .textWithImage .title {
+    font-size: 2.5em;
+  }
+  .textWithImage .desc {
+    font-size: 1.375em;
+  }
+  .textWithImage img {
+    margin-left: 3rem;
+  }
+  .textWithImage .container {
+    max-width: 1400px;
+  }
+}

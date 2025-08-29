@@ -1,0 +1,201 @@
+/* Main section */
+
+.bg-text-image {
+  display: none;
+}
+@media (min-width: 1440px) {
+  .real-stories-real-customers {
+    position: relative;
+    z-index: 0;
+    padding-top: 21px;
+  }
+}
+
+/* Container */
+@media ( min-width: 1440px ) {
+  .real-stories-real-customers .container {
+    position: relative;
+    z-index: 0;
+  }
+  .real-stories-real-customers .container::before {
+    content: "";
+    position: absolute;
+    background: url(../../../../../wp-content/uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    width: 215px;
+    height: 220px;
+    z-index: -1;
+    right: calc(100% - 41px);
+    top: calc(100% - 152px);
+  }
+  .bg-text-image {
+    display: block;
+    position: absolute;
+    top: -150%;
+    bottom: 0;
+    left: calc(100% - 100px);
+    margin: auto;
+    width: 210px;
+    height: 815px;
+    z-index: -1;
+  }
+}
+@media ( min-width: 1680px ) {
+  .real-stories-real-customers .container {
+    max-width: 1500px;
+  }
+  
+}
+@media screen and (min-width: 1920px) {
+  .bg-text-image {
+    left: calc(100% + 10px);
+  }
+}
+
+/* Header */
+.real-stories-real-customers__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+  
+}
+
+.real-stories-real-customers--title {
+  display: inline-block;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #1E266D;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 0;
+}
+.real-stories-real-customers--title::before {
+  content: "";
+  position: absolute;
+  background: url(../../static/images/quote-sign.svg) no-repeat center center transparent;
+  background-size: contain;
+  width: 60px;
+  height: 60px;
+  z-index: -1;
+  left: 0;
+  opacity: 0.2;
+  top: -10px;
+}
+.inspired-by {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 18px;
+  color: #1E266D;
+}
+@media ( min-width: 768px ) {
+  .real-stories-real-customers__header {
+    margin-bottom: 40px;
+  }
+  .real-stories-real-customers--title::before {
+    width: 120px;
+    height: 70px;
+    left: -80px;
+    top: -10px;
+  }
+  .real-stories-real-customers--title {
+    font-size: 32px;
+  }
+}
+@media ( min-width: 992px ) {
+  .real-stories-real-customers__header {
+    margin-bottom: 45px;
+  }
+  .real-stories-real-customers--title::before {
+    background-size: auto;
+    width: 150px;
+    height: 120px;
+  }
+  .real-stories-real-customers--title {
+    font-size: 44px;
+  }
+  .inspired-by {
+    font-size: 18px;
+    line-height: 20px;
+  }
+}
+@media ( min-width: 1344px ) {
+  .real-stories-real-customers--title {
+    font-size: 50px;
+  }
+}
+@media ( min-width: 1680px ) {
+  .real-stories-real-customers__header {
+    margin-bottom: 50px;
+  }
+  .real-stories-real-customers--title {
+    font-size: 60px;
+  }
+}
+
+/* list slider */
+.real-stories-real-customers__list .swiper-wrapper {
+  height: auto;
+}
+.real-stories-real-customers__list--item {
+  text-align: center;
+  filter: drop-shadow(0px 10px 20px rgba(41, 41, 42, 0.07));
+  border-radius: 8px;
+  padding-bottom: 40px; 
+  overflow: hidden;
+}
+
+/* Bouncing Ball */
+.location-kolkata .real-stories-real-customers .dws-bounce-ball {
+  display: none;
+}
+@media ( min-width: 1440px ) {
+  .location-kolkata .real-stories-real-customers .dws-bounce-ball {
+    margin: auto;
+    position: absolute;
+    top: -230px;
+    left: 47px;
+    display: block;
+  }
+}
+
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+
+/* avtar */
+.avater {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+.avter-1 {
+  max-width: 180px;
+  max-height: 180px;
+  bottom: calc(100% - 27px);
+  left: calc(100% - 110px);
+}
+.avter-2 {
+  max-width: 110px;
+  max-height: 110px;
+  top: calc(100% - 31px);
+  right: calc(100% - 50px);
+}
+.avater img {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+@media screen and (min-width: 1920px) {
+  .avter-1 {
+    bottom: calc(100% - 27px);
+    left: calc(100% + 20px);
+  }
+  .avter-2 {
+    top: calc(100% - 31px);
+    right: calc(100% + 27px);
+  }
+}

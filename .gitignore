@@ -1,0 +1,45 @@
+node_modules
+package-lock.json
+
+#Wordpress
+/*.html
+/*.js
+/*.json
+/*.php
+/*.txt
+/.htaccess
+wp-admin/
+wp-includes
+*.log
+db
+*.sql
+
+
+
+# ignore everything in the "wp-content" directory, except:
+wp-content/*/*
+
+## Include uploads
+wp-content/uploads
+# !wp-content/uploads/*
+
+# Include theme
+!wp-content/themes/wp-twig
+
+# Include plugins
+!wp-content/plugins/wp_twig_lazy_blocks
+!wp-content/plugins/contact-form-7
+!wp-content/plugins/quiz-maker
+!wp-content/plugins/wp-mail-smtp
+!wp-content/plugins/miniorange-otp-verification
+!wp-content/plugins/wp-sitemap-page
+!wp-content/plugins/woocommerce
+!wp-content/plugins/woocommerce-multi-currency
+!wp-content/plugins/facebook-messenger-customer-chat
+
+## Ignore resize images. So that repository size is smaller
+wp-content/*/*/*/*-1200x300*.*
+
+
+## Wocoomerce
+wp-content/uploads/wc-logs

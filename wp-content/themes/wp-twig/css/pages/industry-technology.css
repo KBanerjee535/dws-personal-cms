@@ -1,0 +1,924 @@
+.industry-technology {
+  background: #F5FAFF;
+}
+
+/* -------
+Banner
+-------- */
+@media (min-width: 1440px) {
+
+  .industry-technology-banner {
+    position: relative;
+    z-index: 0;
+  }
+  .industry-technology-banner:after {
+    content: "";
+    background: url(../../static/images/banner-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    right: -17px;
+    top: -135px;
+    height: 252px;
+    width: 146px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+}
+.industry-technology-banner .banner-content {
+  display: inline-block;
+  max-width: 590px;
+}
+.industry-technology-banner h1 {
+  font-style: normal;
+  font-weight: 800;
+  font-size: 60px;
+  line-height: 100.5%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+@media (min-width: 1680px) {
+  .industry-technology-banner .row {
+    max-height: 345px;
+    align-items: flex-start !important;
+  }
+  .industry-technology-banner .banner-img {
+    position: relative;
+    left: 157px;
+    top: -88px;
+  }
+  .industry-technology-banner .banner-content {
+    position: relative;
+    top: 35px;
+    left: 95px;
+  }
+  .wp-block-lazyblock-about-banner .banner-title {
+    margin-bottom: 16px;
+    line-height: 65px;
+  }
+}
+
+/* ---------
+Technology
+--------- */
+.technology h4,
+.technology .whatblog__triangle {
+  display: none;
+}
+.technology .title,
+.technology p {
+  text-align: center;
+}
+.technology {
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.technology .whatblog,
+.technology .whatblog__content {
+  padding-bottom: 0;
+}
+.technology .whatblog__content {
+  max-width: 970px;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .technology {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+  .technology .title,
+  .technology p {
+    text-align: left;
+  }
+}
+@media (min-width: 1200px) {
+  .technology {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+}
+@media (min-width: 1440px) {
+  .technology {
+    position: relative;
+    z-index: 0;
+  }
+  .technology:after {
+    content: '';
+    position: absolute;
+    right: 0px;
+    top: 85px;
+    background: url(../../../../../wp-content/uploads/2020/11/dots-img3.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 320px;
+    height: 270px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+  .technology:before {
+    content: '';
+    position: absolute;
+    left: 50px;
+    top: 10px;
+    background: url(../../static/images/industry-watermark.svg) no-repeat top left;
+    background-size: auto;
+    width: 290px;
+    height: 450px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+}
+@media (min-width: 1680px) {
+  .technology {
+    padding-top: 150px;
+    padding-bottom: 60px;
+  }
+}
+
+
+/* ------------------------
+Check Out Our Services List
+------------------------ */
+.industry-technology .check-out-our-services {
+  background: linear-gradient(0deg, rgba(207, 230, 249, 0) 0%, #CFE6F9 100%);
+  padding: 50px 0 0;
+}
+.industry-technology .section-title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 105%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1E266D;
+  margin-bottom: 40px;
+}
+.home-service-stat-wrapper {
+  background: transparent;
+  position: relative;
+  z-index: 0;
+}
+.home-service-stat-wrapper .section-title {
+  display: none;
+}
+.check-out-our-services .service-box {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+.service-box--header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+  width: 100%;
+}
+.check-out-our-services .box-icon {
+  margin-bottom: 30px;
+}
+.check-out-our-services .box-icon a {
+  display: inline-block;
+}
+.check-out-our-services .box-icon img {
+  width: 110px;
+}
+.check-out-our-services .box-title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 113%;
+  color: #1E266D;
+  text-align: center;
+}
+.check-out-our-services .box-title a {
+  color: var(--header-color1);
+  transition: all 0.4s ease;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 113%;
+  color: #1E266D;
+}
+.check-out-our-services .box-desc {
+  text-align: center;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0E2A72;
+}
+.check-out-our-services .home-service:before {
+  display: none;
+}
+.check-out-our-services .box-title a:hover {
+  color: var(--btn-grad10);
+}
+.check-out-our-services:after,
+.circle_3d1--wrapper,
+.industry-technology .row.justify-content-center {
+  display: none;
+}
+.cws-uae-button-block {
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+.buttons-block__wraper .btn.btn-blue {
+  margin-top: 0;
+}
+
+.industry-technology .service-professional__content .btn-green,
+.outside-the-box-footer .footer-note-area--buttons {
+  display: none;
+}
+
+
+@media (min-width: 768px) {
+  .industry-technology .check-out-our-services {
+    padding: 80px 0 0;
+  }
+  .service-box--header {
+    margin-bottom: 30px;
+  }
+  .service-box--header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 25px;
+  }
+  .check-out-our-services .box-icon {
+    margin-bottom: 30px;
+  }
+  .check-out-our-services .box-title,
+  .check-out-our-services .box-title a {
+    font-size: 24px;
+    text-align: left;
+  }
+  .check-out-our-services .box-desc {
+    text-align: left;
+  }
+
+  .check-out-our-services .service-box {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+  .cws-uae-button-block {
+    margin-bottom: 50px;
+    z-index: 2;
+    position: relative;
+  }
+}
+@media (min-width: 992px) {
+  .check-out-our-services .box-icon img  {
+    width: 120px;
+    max-width: 120px;
+  }
+}
+@media (min-width: 1200px) {
+  .industry-technology .check-out-our-services {
+    padding: 100px 0 0;
+  }
+  .industry-technology .section-title {
+    font-size: 42px;
+    margin-bottom: 50px;
+  }
+  .service-box--header {
+    margin-bottom: 40px;
+  }
+  .check-out-our-services .box-icon {
+    margin-bottom: 40px;
+  }
+  .check-out-our-services .box-title {
+    font-size: 26px;
+  }
+  .check-out-our-services .service-box {
+    max-width: calc(33.33% - 30px);
+  }
+  .check-out-our-services .box-desc {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media (min-width: 1440px) {
+  .check-out-our-services {
+    position: relative;
+    z-index: 0;
+  }
+  .industry-technology .section-title {
+    font-size: 50px;
+    margin-bottom: 60px;
+  }
+  .industry-technology .check-out-our-services:before {
+    content: "";
+    background: url(../../static/images/service-works-watermark.svg) no-repeat left 0px;
+    position: absolute;
+    z-index: 0;
+    width: 280px;
+    height: 875px;
+    right: 45px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    left: auto;
+  }
+  .check-out-our-services .service-box {
+    margin-bottom: 75px;
+  }
+}
+@media (min-width: 1680px) {
+  .check-out-our-services .container {
+    max-width: 1330px;
+  }
+  .outside-the-box-footer .footer-note-area .container {
+    max-width: 1510px;
+  }
+
+  .industry-technology .section-title {
+    font-size: 60px;
+    margin-bottom: 85px;
+  }
+  .service-box--header {
+    margin-bottom: 50px;
+  }
+  .check-out-our-services .row {
+    justify-content: space-between;
+  }
+  .check-out-our-services .box-icon {
+    margin-bottom: 50px;
+  }
+  .check-out-our-services .box-icon img  {
+    width: 183px;
+    max-width: 183px;
+  }
+  .home-service a.btn {
+    padding: 15px 55px;
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+  }
+  .industry-technology .check-out-our-services {
+    padding: 140px 0 0;
+  }
+  .check-out-our-services .box-title {
+    font-size: 40px;
+  }
+  .check-out-our-services .box-title a {
+    font-size: 39px;
+  }
+  .cws-uae-button-block {
+    margin-bottom: 75px;
+  }
+}
+.footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+  position: relative;
+  z-index: 1;
+}
+
+/* --------------
+ Why Choose Us?
+--------------- */
+.why-choose-us .pvt__bottom {
+  display: none;
+}
+.industry-technology .service-professional__content .btn-green {
+  display: none;
+}
+.why-choose-us {
+  position: relative;
+  z-index: 0;
+}
+.why-choose-us:before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -480px;
+  background: url(../../static/images/rt-background.svg) no-repeat right 0px;
+  background-size: contain;
+  width: 100%;
+  height: 1100px;
+  z-index: -1;
+  bottom: 0;
+  margin: auto;
+  left: auto;
+}
+.why-choose-us .pvt__whydotted--image {
+  display: none !important;
+}
+.why-choose-us .pvt__why--image {
+  position: absolute;
+  bottom: 70px;
+  left: -20px;
+  top: auto;
+}
+.why-choose-us .pvt {
+  /* background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%); */
+  background: transparent;
+  position: relative;
+  z-index: 0;
+}
+
+.why-choose-us .pvt .before-image {
+  display: none !important;
+}
+.why-choose-us .pvt__top {
+  text-align: left;
+  width: 100%;
+  max-width: 100%;
+}
+.industry-technology .pvt__item {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 30px;
+  padding-left: 95px;
+}
+.pvt > .container > .row > [class*="col-"] {
+  margin-bottom: 30px;
+}
+.industry-technology .pvt__item img {
+  display: inline-block;
+  position: absolute;
+  top: 30px;
+  left: 42px;
+}
+.industry-technology .pvt__item h3 {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 130%;
+  color: #1E266D;
+  text-align: left;
+}
+.industry-technology .pvt__item p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 27px;
+  color: #0E2A72;
+  text-align: left;
+}
+
+.why-choose-us-footer {
+  margin-bottom: 50px;
+}
+.why-choose-us-footer .footer-note-area--details {
+  display: none;
+}
+.why-choose-us-footer .footer-note-area--buttons .btn-primary {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  border-radius: 6px;
+  padding: 20px 50px;
+  margin: 10px;
+  display: inline-block;
+  transition: all 0.5s ease;
+}
+.why-choose-us-footer .footer-note-area--buttons .btn-primary:hover {
+  background: var(--content-dark-blue);
+  color: var(--white);
+}
+.why-choose-us .pvt__top p {
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .pvt > .container > .row > [class*="col-"] {
+    max-width: 50%;
+  }
+}
+
+@media (min-width: 1440px) {
+  .why-choose-us .pvt:after {
+    content: '';
+    position: absolute;
+    right: 0px;
+    top: 0;
+    background: url(../../../../../wp-content/uploads/2020/11/dots-img3.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 272px;
+    height: 270px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+  .why-choose-us-footer {
+    margin-bottom: 105px;
+  }
+  .industry-technology .pvt__item h3 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1680px) {
+  .why-choose-us .pvt {
+    padding: 175px 0 60px;
+  }
+  .pvt__top .title {
+    margin-bottom: 55px;
+  }
+  .why-choose-us .pvt__top p {
+    padding: 0 80px;
+    text-align: left;
+  }
+  .why-choose-us .pvt__top ~ .row {
+    max-width: 98%;
+    margin: auto;
+  }
+  .pvt__top p:last-child {
+    margin-bottom: 90px;
+  }
+  .why-choose-us .pvt__item {
+    margin-bottom: 25px;
+  }
+  .why-choose-us .pvt {
+    padding-bottom: 40px;
+  }
+  .why-choose-us-footer .footer-note-area--buttons .btn-primary {
+    padding: 20px 65px;
+  }
+  .whatblog__content .title {
+    margin: 0 0 35px;
+  }
+}
+
+/* ------------------------------------------
+Conveniently disintermediate premier schemas
+------------------------------------------- */
+.cdps {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+}
+.cdps h4,
+.cdps .whatblog__triangle {
+  display: none;
+}
+.cdps .whatblog {
+  padding-bottom: 0;
+}
+@media (min-width: 1200px) {
+  .cdps {
+    padding-top: 140px;
+  }
+  .cdps .desc {
+    max-width: 915px;
+    margin: auto;
+  }
+}
+
+
+/* CDPS List */
+.cdps-list .project_guideline--title {
+  margin-left: 0;
+}
+.cdps-list .project_guideline--wrapper {
+  padding-top: 40px;
+  padding-bottom: 0px;
+}
+
+.cdps-list .project_guideline--details {
+  max-width: 415px;
+
+}
+.cdps-list .guideline_inner--box {
+  padding: 35px 20px 35px 35px;
+}
+.cdps-list .project_guideline--details:nth-child(2) {
+  top: 0;
+  left: 0;
+  min-height: 240px;
+  right: auto;
+}
+.cdps-list .project_guideline--details:nth-child(3) {
+  top: 0;
+}
+.cdps-list .project_guideline--details:nth-child(4) {
+  top: 15rem;
+  left: 0;
+  min-height: 240px;
+  right: auto;
+}
+.cdps-list .project_guideline--details:nth-child(5) {
+  top: 15rem;
+  right: 0;
+  min-height: 240px;
+  left: auto;
+}
+.cdps-list-footer {
+  margin-bottom: 50px;
+}
+.cdps-list-footer .footer-note-area--buttons .btn-primary {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  border-radius: 6px;
+  padding: 20px 50px;
+  margin: 10px;
+  display: inline-block;
+  transition: all 0.5s ease;
+}
+.cdps-list-footer .footer-note-area--buttons .btn-primary:hover {
+  background: var(--content-dark-blue);
+  color: var(--white);
+}
+@media (min-width: 768px) {
+  .project_guideline--title .guideline--title {
+    text-align: center;
+  }
+  .cdps-list .project_guideline--wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .cdps-list .project_guideline--wrapper .project_guideline--title {
+    width: 100%;
+  }
+  .cdps-list .project_guideline--wrapper .project_guideline--details {
+    max-width: 48%;
+  }
+}
+@media screen and (min-width: 1280px) {
+  .cdps-list .project_guideline--details:nth-child(4),
+  .cdps-list .project_guideline--details:nth-child(5){
+    top: 16rem;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .cdps-list .project_guideline--details:nth-child(4),
+  .cdps-list .project_guideline--details:nth-child(5){
+    top: 15rem;
+  }
+}
+@media (min-width: 1440px) {
+  .cdps-list-footer .container {
+    max-width: 1210px;
+  }
+  .cdps-list {
+    position: relative;
+    z-index: 0;
+  }
+  .cdps-list:before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    bottom: -74px;
+    background: url(../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 242px;
+    height: 570px;
+    z-index: -1;
+  }
+  .cdps-list .project_guideline--details:nth-child(2) {
+    top: -35px;
+    left: 10px;
+  }
+  .cdps-list .project_guideline--details:nth-child(3) {
+    top: -35px;
+    right: -7px;
+  }
+  .cdps-list .project_guideline--details:nth-child(4) {
+    top: 11rem;
+  }
+  .cdps-list .project_guideline--details:nth-child(5) {
+    top: 12rem;
+    right: -10px;
+  }
+  .project_guideline_inner--wrapper {
+    padding: 4.625rem 0rem 4.3125rem;
+  }
+  .guideline_index {
+    top: 1rem;
+  }
+  .cdps-list .guideline_inner--box {
+    padding: 15px 20px 30px 35px
+  }
+  .cdps-list .project_guideline--wrapper {
+    padding-bottom: 100px;
+  }
+  .cdps-list-footer {
+    margin-bottom: 115px;
+  }
+}
+
+/* ------------
+outside the box
+------------ */
+
+/* header */
+.outside-the-box-header .container .col-12.col-lg-5,
+.outside-the-box-header .container .col-12.col-lg-7 {
+  max-width: 100%;
+  flex: 0 0 100%;
+}
+
+.industry-technology .service-professional__content h2,
+.industry-technology .service-professional__content h3,
+.service-professional__content p {
+  text-align: center;
+}
+.industry-technology .service-professional__content h2 {
+  font-weight: 700;
+}
+.industry-technology .service-professional__content h5 {
+  display: none;
+}
+.industry-technology .service-professional .service-professional__slide--text {
+  display: none !important;
+}
+.industry-technology .service-professional {
+  padding-top: 25px;
+}
+.industry-technology .how-can-we-help {
+  margin-bottom: 55px;
+}
+.industry-technology .how-can-we-help__list-item-wraper {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  height: 100%;
+}
+.safari .industry-technology .how-can-we-help__list-item-wraper {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  height: auto;
+}
+.industry-technology .how-can-we-help__list-item--icon {
+  margin-bottom: 26px;
+  display: inline-block;
+}
+.industry-technology .how-can-we-help__list-item:nth-of-type(2) .how-can-we-help__list-item--icon {
+  width: 45px;
+}
+.industry-technology .how-can-we-help__list-item:nth-of-type(3) .how-can-we-help__list-item--icon {
+  width: 48px;
+}
+.industry-technology .how-can-we-help__list-item:nth-of-type(4) .how-can-we-help__list-item--icon {
+  width: 40px;
+}
+.industry-technology .how-can-we-help__list--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 26px;
+  line-height: 130%;
+  color: #1E266D;
+  margin-bottom: 30px;
+}
+.industry-technology .service-professional__dottd img {
+  visibility: hidden;
+}
+.industry-technology .how-can-we-help__list-item {
+  margin-bottom: 25px;
+}
+.cws-uae-button-block .btn-service {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  border-radius: 6px;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--c1, #00b3dA), var(--c2, #00DAA6) 51%, var(--c1, #00B3DA)) var(--x, 0)/ 200%;
+  --c2: #007dc3;
+  --c1: #00e175;
+  padding: 20px 40px;
+  margin: 10px;
+  border: none;
+  display: inline-block;
+  transition: all 0.5s ease;
+}
+.cws-uae-button-block .btn-service:hover {
+  --x: 100%;
+  color: var(--white);
+}
+@media screen and (min-width: 768px) {
+  .industry-technology .service-professional {
+    padding-bottom: 45px;
+  }
+  .industry-technology .service-professional__content h2,
+  .industry-technology .service-professional__content h3,
+  .service-professional__content p {
+    text-align: left;
+  }
+
+}
+@media screen and (min-width: 992px) {
+  .industry-technology .service-professional .row {
+    align-items: flex-start;
+  }
+  .outside-the-box-header .container .col-12.col-lg-5,
+  .outside-the-box-header .container .col-12.col-lg-7 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .industry-technology .how-can-we-help__list--title {
+    font-size: 1.625rem;
+  }
+  .industry-technology .how-can-we-help__list--details p {
+    font-size: 1.125rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .how-can-we-help .container {
+    max-width: 1300px;
+  }
+  .how-can-we-help {
+    position: relative;
+    z-index: 0;
+  }
+  .how-can-we-help:before {
+    content: '';
+    position: absolute;
+    left: 0px;
+    top: 0;
+    background: url(../../static/images/completely-impact.svg) no-repeat top left;
+    background-size: auto;
+    width: 290px;
+    height: 800px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+  .how-can-we-help:after {
+    content: '';
+    position: absolute;
+    right: 40px;
+    bottom: 150px;
+    background: url(../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 260px;
+    height: 570px;
+    z-index: -1;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .industry-technology .service-professional {
+    padding-bottom: 75px;
+  }
+  .industry-technology .service-professional__content h2 {
+    font-size: 60px;
+    margin-top: 95px;
+    line-height: 60px;
+    margin-bottom: 50px;
+  }
+  .industry-technology .service-professional__content h3 {
+    font-size: 39px;
+  }
+  .service-professional > .container {
+    max-width: 1400px;
+  }
+  .service-professional__image {
+    margin-left: 35px;
+  }
+  .industry-technology .how-can-we-help__list-item-wraper {
+    min-height: 425px;
+  }
+  .cws-uae-button-block .btn-service {
+    padding: 20px 85px;
+  }
+  .cws-uae-button-block .btn-service:hover {
+    --x: 100%;
+    color: var(--white);
+  }
+}
+@media screen and (max-width: 767px) {
+  .industry-technology .service-professional__image img {
+    max-width: 60%;
+  }
+}
+
+/* contact us watermarks */
+.wp-block-lazyblock-contact-section-v1 {
+  position: relative;
+  /* z-index: 0; */
+}
+.wp-block-lazyblock-contact-section-v1:before {
+  content: '';
+  position: absolute;
+  top: auto;
+  right: -50px;
+  background: url(../../static/images/rectangle.svg) no-repeat center;
+  background-size: contain;
+  width: 1030px;
+  height: 1030px;
+  z-index: -1;
+  bottom: 240px;
+  margin: auto;
+}
+.wp-block-lazyblock-contact-section-v1:after {
+  content: '';
+  position: absolute;
+  top: auto;
+  right: -50px;
+  background: url(../../static/images/reach-us.svg) no-repeat center;
+  background-size: auto;
+  width: 290px;
+  height: 800px;
+  z-index: -1;
+  bottom: 100px;
+  margin: auto;
+}

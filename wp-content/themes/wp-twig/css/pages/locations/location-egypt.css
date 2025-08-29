@@ -1,0 +1,778 @@
+
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-egypt {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+  .location-egypt-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-egypt .header-social {
+    display: block !important;
+    left: 13px;
+    top: 246px;
+  }
+  .location-egypt-banner {
+    padding-bottom: 65px;
+  }
+  .location-egypt-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-egypt-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-egypt-banner .banner-img {
+    left: 140px;
+    top: -45px;
+    max-width: 400px;
+  }
+  .location-egypt-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-egypt-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .cws-vietnam .header-social {
+    top: 246px
+  }
+  .location-egypt-banner .row {
+    max-height: 460px;
+  } 
+  .location-egypt-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 710px;
+    letter-spacing: 0;
+    margin-top: -40px;
+    position: relative;
+    left: -35px;
+  }
+  .location-egypt-banner .banner-img {
+    left: 100px;
+    max-width: 687px;
+    max-height: 580px;
+    top: -18px;
+  }
+  .location-egypt-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-egypt-banner .banner-img {
+    left: 242px;
+    top: -12px;
+  }
+  .location-egypt-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-egypt .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 44px;
+  padding-bottom: 25px;
+}
+.location-egypt .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-egypt .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+@media  (min-width: 768px) {
+  .location-egypt .home-industry__slider .section-title {
+   font-size: 26px;
+  }
+}
+
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-egypt .prominent_companies-image--wrapper {
+  background: transparent;
+  position: relative;
+} 
+.location-egypt .company-wrapper__after.after-image {
+  display: none;
+}
+@media (min-width: 768px) {
+  .location-egypt .prominent_companies-image--wrapper {
+   padding-top: 50px;
+   padding-bottom: 50px;
+  } 
+}
+@media (min-width: 1440px) { 
+  .location-egypt .prominent_companies-image--wrapper .company-wrapper__after {
+    width: 295px;
+    height: 350px;
+    bottom: 95px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-egypt .prominent_companies-image--wrapper {
+    padding: 108px 0 90px;
+  }
+  .location-egypt .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+  .location-egypt .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+  .location-egypt .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -50px;
+  } 
+  .location-egypt .prominent_companies-image--wrapper  .companies_cols:last-child {
+    margin-left: -70px;
+  }
+}
+
+
+/*  ---------------
+ Registered Company 
+----------------- */
+.location-egypt .registered-company {
+  background-color: transparent;
+  position: relative;
+  z-index: 0;
+}
+
+@media (min-width: 1440px) {
+  .location-egypt .two-column-testimonial .container {
+    max-width: 1140px;
+  }
+  .location-egypt .registered-company::before {
+    content: "";
+    position: absolute;
+    background: url(../../../static/images/da.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 661px;
+    height: 498px;
+    z-index: -1;
+    top: -113px;
+    left: -27px;
+  }
+  .location-egypt .registered-company::after {
+    content: "";
+    position: absolute;
+    background: url(../../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    width: 215px;
+    height: 220px;
+    z-index: -1;
+    right: 13px;
+    top: -142px;
+    left: auto;
+  }
+  .location-egypt .registered-company .btn-green {
+    padding: 18px 40px;
+    margin: 10 0;
+    position: relative;
+    left: -8px;
+    top: 3px;
+  }
+  .two-column-testimonial .client-desc {
+    margin-top: 20px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-egypt .registered-company {
+    padding-bottom: 70px;
+    padding-top: 30px;
+  }
+}
+
+/* ----------
+client speak
+---------- */
+.location-egypt .two-column-testimonial .overlay-people img.user1,
+.location-egypt .two-column-testimonial .overlay-people img.user2,
+.location-egypt .two-column-testimonial .overlay-people img.user3 {
+  display: none;
+}
+@media (min-width: 1440px) { 
+  .location-egypt .two-column-testimonial .overlay-people img.user3 {
+    top: -10%;
+    right: 15%;
+  }
+  .location-egypt .two-column-testimonial .overlay-people img.user1 {
+    left: 3.5%;
+  }
+  .location-egypt .two-column-testimonial .overlay-people img.user2 {
+    bottom: -8px;
+    left: 14.3%;
+  }
+  .location-egypt .two-column-testimonial .section-heading {
+    text-align: center;
+  }
+  .location-egypt .two-column-testimonial {
+    padding-top: 68px;
+  }
+  .location-egypt .two-column-testimonial {
+    position: relative;
+    z-index: 0;
+  }
+  .location-egypt .two-column-testimonial::before {
+    content: "";
+    position: absolute;
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    height: 560px;
+    width: 250px;
+    opacity: 0.6;
+    z-index: -1;
+    bottom: -170px;
+    left: -30px;
+  }
+  .location-egypt .two-column-testimonial::after {
+    content: "";
+    position: absolute;
+    background: url(../../../../../uploads/2021/01/das-watermark.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    height: 350px;
+    width: 350px;
+    opacity: 1;
+    z-index: -1;
+    bottom: 48px;
+    right: -28px;
+  }
+}
+
+
+/* ----------------------------------
+Reuse Section: Check Out Our Services
+----------------------------------- */
+.location-egypt .check-out-service-l3 {
+  background: transparent;
+  position: relative;
+  z-index: 0;
+}
+.location-egypt .check-out-service-l3 .list-item-box {
+  width: 349px;
+}
+.location-egypt .check-out-service-l3 .box-title {
+  font-size: 26px;
+  line-height: 130%;
+}
+.location-egypt .check-out-service-l3 .before-image {
+  display: none;
+}
+.check-lists {
+  justify-content: center;
+}
+.check-lists .list-items {
+  max-width: 80%;
+}
+@media (min-width: 480px) { 
+  .check-lists {
+    justify-content: center;
+  }
+  .check-lists .list-items {
+    max-width: 50%;
+  }
+}
+@media (min-width: 768px) {  
+  .check-lists .list-items {
+    max-width: 33.33%;
+  }
+}
+@media (min-width: 1440px) { 
+  .location-egypt .check-out-service-l3 .container {
+    max-width: 1140px;
+  }
+  .location-egypt .check-out-service-l3 .section-title {
+    margin-bottom: 76px;
+  }
+  .location-egypt .check-out-service-l3::after {
+    content: "";
+    position: absolute;
+    background: url(../../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    width: 500px;
+    height: 200px;
+    z-index: -1;
+    right: -111px;
+    top: 182px;
+    left: auto;
+    transform: rotate(90deg);
+  }
+  .location-egypt .check-out-service-l3 .after-image {
+    left: 36px;
+    top: -20px;
+  }
+}
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service 
+-------------------------------------------------- */
+.location-egypt .location-wise-content-writing-service {
+  position: relative;
+  z-index: 0;
+}
+.location-egypt .watermark {
+  display: none;
+}
+@media (min-width: 1440px) {
+ 
+  .location-egypt .location-wise-content-writing-service::before {
+    content: "";
+    position: absolute;
+    top: -103px;
+    right: 88px;
+    width: 127px;
+    height: 127px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+  }
+  .location-egypt .location-wise-content-writing-service::after {
+    content: "";
+    position: absolute;
+    background: url(../../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    width: 215px;
+    height: 220px;
+    z-index: -1;
+    top: 157px;
+    left: 29px;
+  }
+  .location-egypt .location-wise-content-writing-service__poster  {
+    max-width: 636px;
+    position: relative;
+    top: 18px;
+    left: 7px;
+  }
+  .location-egypt .location-wise-content-writing-service__poster img {
+    max-width: 483px;
+  }
+  .location-egypt .location-wise-content-writing-service__details {
+    position: relative;
+    top: -8px;
+    max-width: 60%;
+  }
+  .location-egypt .location-wise-content-writing-service--title {
+    margin-bottom: 40px;
+  }
+  .location-egypt .location-wise-content-writing-service__details p {
+    line-height: 30px;
+  }
+ 
+  .cws-footer-button .service-facts-and-scores {
+    margin-bottom: 20px;
+  }
+  .cws-footer-button .btn-check-out-service {
+    padding: 21px 50px;
+  }
+  
+}
+@media (min-width: 1680px) { 
+  .location-egypt .location-wise-content-writing-service {
+    padding-top: 110px;
+  }
+  .location-egypt .location-wise-content-writing-service__details {
+    margin-left: 50px;
+    max-width: 55%;
+  }
+}
+@media (min-width: 1920px) { 
+  .location-egypt .location-wise-content-writing-service__details {
+    margin-left: 93px;
+    max-width: 49%;
+  }
+ }
+
+/* -------------------------------------------------
+Reuse Section: Why is your online presence essential?
+-------------------------------------------------- */
+.location-egypt .article {
+  background: transparent;
+}
+.location-egypt .wp-block-lazyblock-article-list-egypt .article__list_egypt--content-inner {
+  box-shadow: none;
+}
+.location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .article__list_egypt--image {
+  position: static;
+}
+.location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .article__list_egypt--image img {
+  max-width: 432px;
+  max-height: 392px;
+}
+.article-list-egypt .article__list_egypt--content-inner {
+  padding-left: 0;
+  padding-right: 0;
+}
+.article-list-egypt .article__list_egypt--content-inner h2 {
+  font-size: 30px;
+  line-height: 36px;
+  margin-bottom: 25px;
+} 
+.article__list_egypt--content-inner p {
+  font-size: 16px;
+}
+@media (min-width: 1440px) {
+  .location-egypt .wp-block-lazyblock-article-list-egypt {
+    position: relative;
+    z-index: 0;
+  }
+  .location-egypt .wp-block-lazyblock-article-list-egypt::before {
+    content: "";
+    position: absolute;
+    top: 54.5%;
+    left: 100px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+    z-index: 0;
+  }
+  
+  .article-list-egypt .article__list_egypt--content-inner h2 {
+    font-size: 60px;
+    line-height: 68px;
+    text-transform: capitalize;
+    margin-bottom: 36px;
+  } 
+ 
+}
+@media (min-width: 1680px) {
+  .article-list-egypt .article {
+    margin-bottom: -12px;
+  }
+  .article-list-egypt .article > .container {
+    max-width: 1660px;
+  }
+  .article-list-egypt .article__list_egypt--content {
+    max-width: 98%;
+  }
+  .article-list-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(1) .article__list_egypt--image {
+    top: -28px;
+    right: 22px;
+  }
+  .article-list-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(1) .article__list_egypt--image img {
+    max-width: 456px;
+    max-height: 100%;
+  }
+  .location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .col-lg-5 {
+    max-width: 640px;
+  }
+  .location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .article__list_egypt--content-inner {
+    padding: 0;
+    margin: 0;
+    top: 40px;
+  }
+  .location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .article__list_egypt--image {
+    position: relative;
+    left: 23px;
+    top: 14px;
+  }
+  .location-egypt .article__list_egypt--rightimage__leftcontent:nth-of-type(2) .article__list_egypt--image img {
+    max-width: 540px;
+    max-height: 100%;
+  }
+}
+
+/* -----------------------------------------
+Reuse Section: Benefits of content marketing
+------------------------------------------ */ 
+.location-egypt .service-list-with-poster {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background: linear-gradient(0deg, rgba(207, 230, 249, 0) 0%, #CFE6F9 100%);
+}
+.location-egypt .service-list-with-poster .service-list--title {
+  text-align: left;
+  font-size: 30px;
+}
+.location-egypt .service-list-with-poster .service-poster img {
+  max-width: 100%;
+  max-height: 342px;
+}
+.location-egypt .service-list__wraper p {
+  margin-bottom: 40px;
+}
+.location-egypt .service-list__wraper .service-list {
+  margin-bottom: 75px;
+}
+.location-egypt .service-list__wraper .service-list-item {
+  font-size: 16px;
+  line-height: 20px;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper p  {
+  font-size: 16px;
+  text-align: center;
+}
+.wp-block-lazyblock-benefits-of-content-marketing .service-list__wraper p  {
+  font-size: 16px;
+  text-align: left;
+}
+@media (min-width: 768px) {
+  .location-egypt .service-list-with-poster {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 992px) { 
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper .service-list__wraper {
+    max-width: 55%;
+  }
+}
+@media (min-width: 1200px) {
+  .location-egypt .service-list-with-poster {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .location-egypt .service-list__wraper p {
+    margin-bottom: 50px;
+    font-size: 18px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper p  {
+    font-size: 18px;
+  }
+  .location-egypt .service-list-with-poster .service-list--title {
+    font-size: 40px;
+  }
+  .location-egypt .service-list__wraper .service-list-item {
+    line-height: 27px;
+    font-size: 18px;
+  }
+}
+@media (min-width: 1440px) {
+  .location-egypt .service-list-with-poster {
+    padding-top: 100px;
+    padding-bottom: 90px;
+  }
+  .location-egypt .service-list__wraper p {
+    margin-bottom: 70px;
+  }
+  .location-egypt .service-list-with-poster .service-poster img {
+    max-width: 546px;
+    max-height: 342px;
+  }
+  .location-egypt .service-list-with-poster .service-list--title {
+    font-size: 50px;
+  }
+ 
+}
+@media (min-width: 1680px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster .container {
+    max-width: 1520px;
+}
+  .location-egypt .service-list-with-poster {
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .container {
+    max-width: 1515px;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    font-size: 60px;
+    text-transform: capitalize;
+    line-height: 110%;
+  }
+  .location-egypt .service-list-with-poster .service-poster {
+    max-width: 40%;
+  }
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper .service-list__wraper {
+    max-width: 55.5%;
+  }
+  .location-egypt .service-list-with-poster .service-poster img {
+    position: relative;
+    top: 44px;
+  }
+ 
+  .location-egypt .service-list__wraper p {
+    margin-bottom: 80px;
+  }
+  .location-egypt .service-list-with-poster .service-list--title {
+    font-size: 60px;
+  }
+}
+
+/* ---------------------
+Reuse Section: whychoose
+---------------------- */
+.location-egypt .rewriting__item > .container > .row > [class*="col-"] {
+  max-width: 100%;
+}
+.location-egypt .whychoose .rewriting__item .row {
+  align-items: center;
+  justify-content: center;
+}
+.location-egypt .whychoose .rewriting__item--wrapper {
+  display: flex;
+  padding: 20px;
+}
+.location-egypt .whychoose .rewriting__item--wrapper-image {
+  width: 30px;
+  min-width: 30px;
+}
+.location-egypt .rewriting__item--wrapper h4 {
+  font-size: 20px;
+  line-height: 110%;
+}
+.location-egypt .whychoose .rewriting__item--button p {
+  max-width: 1260px;
+}
+.location-egypt .whychoose .rewriting__item--button .btn-secondary {
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  border: none;
+  padding: 16px 39px;
+  border-radius: 6px;
+  text-transform: capitalize;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+.location-egypt .whychoose .rewriting__item--button .btn-secondary:hover {
+  background: var(--content-dark-blue);
+}
+@media (min-width: 768px) { 
+  .location-egypt .whychoose .rewriting__item--wrapper {
+    min-height: 80px !important;
+  }
+}
+@media (min-width: 1200px) {
+  .location-egypt .whychoose .rewriting__item--wrapper {
+    display: flex;
+    padding: 40px 25px 40px 40px;
+  }
+  .location-egypt .rewriting__item > .container > .row > [class*="col-"] {
+    padding-left: 15px;
+    padding-right: 15px;
+    height: 160px;
+    width: 250px;
+  }
+  .location-egypt .whychoose .rewriting__item--wrapper-image {
+    width: 36px;
+    margin-right: 25px;
+    min-width: 36px;
+  }
+  .location-egypt .rewriting__item--wrapper h4 {
+    font-size: 26px;
+    line-height: 110%;
+  }
+  .location-egypt .whychoose .rewriting__item--button .btn-secondary {
+    font-size: 18px;
+    line-height: 18px;
+    padding: 22px 56px;
+  }
+}
+@media (min-width: 1680px) {
+  .wp-block-lazyblock-why-choose-dws-2 .rewriting__item > .container {
+    max-width: 1120px;
+  }
+  .wp-block-lazyblock-why-choose-dws-2 .whychoose__header .title {
+    margin-bottom: 35px;
+  }
+  .wp-block-lazyblock-why-choose-dws-2 .rewriting__item--button p {
+    margin-bottom: 50px;
+  }
+  .wp-block-lazyblock-why-choose-dws-2 .whychoose {
+    padding-bottom: 65px;
+  }
+  .location-egypt .rewriting__item .col-lg-2:nth-of-type(3) .rewriting__item--wrapper h4 {
+    word-break: break-word;
+  }
+}
+
+/* ----------------------------   
+   FAQ 
+ ---------------------------- */
+ .location-egypt .location-faqs .button-row  {
+    display: none;
+  }
+
+ @media (min-width: 1680px) { 
+  .location-egypt .location-faqs .container {
+    max-width: 1520px;
+  }
+   .location-egypt .location-faqs  {
+     padding-top: 0;
+     background: transparent
+   }
+   .location-egypt .location-faqs .top-header {
+     margin-top: 0;
+     margin-bottom: 50px;
+   }
+ }
+
+
+/* ----------------------------   
+ site footer
+ ---------------------------- */
+
+@media screen and (min-width: 768px) {
+  .footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+      bottom: -5rem;
+  }
+}
+
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+ .btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 160px !important;
+  max-height: 100%;
+}

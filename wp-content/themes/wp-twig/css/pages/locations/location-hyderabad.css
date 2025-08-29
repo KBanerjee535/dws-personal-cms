@@ -1,0 +1,872 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-hyderabad {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+  .location-hyderabad-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-hyderabad .header-social {
+    display: block;
+    left: 13px;
+    top: 246px;
+  }
+  .location-hyderabad-banner {
+    padding-bottom: 65px;
+  }
+  .location-hyderabad-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-hyderabad-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-hyderabad-banner .banner-img {
+    left: 140px;
+    top: -13px;
+    max-width: 480px;
+  }
+  .location-hyderabad-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-hyderabad-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .location-hyderabad .header-social {
+    top: 246px
+  }
+  .location-hyderabad-banner .row {
+    max-height: 460px;
+  } 
+  .location-hyderabad-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 640px;
+    letter-spacing: 0;
+    margin-top: -40px;
+    position: relative;
+    left: -13px;
+  }
+  .location-hyderabad-banner .banner-img {
+    left: 104px;
+    max-width: 687px;
+    max-height: 580px;
+    top: -58px;
+  }
+  .location-hyderabad-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 100px;
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-hyderabad .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 40px;
+  padding-bottom: 30px;
+}
+.location-hyderabad .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-hyderabad .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+
+/* --------
+client says
+-------- */
+.location-hyderabad .client-says__v3 {
+  background: transparent;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.location-hyderabad .client-says__v3:after {
+  display: none;
+}
+.location-hyderabad .client-says__v3 .section-desc {
+  margin-bottom: 30px;
+}
+.location-hyderabad .testimonial-card {
+  padding-bottom: 50px;
+}
+.location-hyderabad .testimonial-card__mobile .card-desc {
+  margin-bottom: 30px;
+}
+.location-hyderabad .testimonial-card__mobile .card-author img {
+  max-width: 140px;
+}
+.location-hyderabad .testimonial-card .swiper-pagination {
+  text-align: left;
+}
+.location-hyderabad .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  opacity: 1;
+  background: #969BAB;
+}
+.location-hyderabad .swiper-pagination-bullet-active {
+  background: #006DA2;
+}
+.location-hyderabad .swiper-pagination {
+  position: static;
+  margin-top: 10px;
+}
+@media screen and (min-width: 768px) {
+  .location-hyderabad .client-says__v3 .section-desc {
+    margin-bottom: 0px;
+  }
+  .location-hyderabad .testimonial-card__tab .card-desc {
+    margin-bottom: 30px;
+  }
+  .location-hyderabad .testimonial-card__tab .card-author img {
+    max-width: 30%;
+  }
+ 
+}
+@media screen and (min-width: 1200px) {
+  .location-hyderabad .swiper-pagination {
+    position: absolute;
+  }
+ }
+@media screen and (min-width: 1366px) {
+  .location-hyderabad .client-says__v3 .container {
+    max-width: 1270px;
+  }
+  .location-hyderabad .hyderabad-client {
+    position: relative;
+    margin-bottom: 85px;
+    z-index: 0;
+  }
+  .location-hyderabad .hyderabad-client:before {
+    content: "";
+    background: url(../../../static/images/da.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    height: 500px;
+    width: 660px;
+    z-index: -1;
+    top: 40px;
+    right: -120px;
+}
+  .location-hyderabad .client-says__v3 .container {
+    padding-top: 77px;
+  }
+  .location-hyderabad .client-says__v3 .left-content {
+      padding-top: 30px;
+  }
+  .location-hyderabad .client-says__v3 .section-title {
+    margin-bottom: 4px;
+  }
+  .location-hyderabad .client-says__v3 .card-desc{
+    margin-bottom: 64px;
+    padding-top: 40px;
+  }
+  .location-hyderabad .client-says__v3 .left-content ~ .col-12.col-md-5 {
+    position: absolute;
+    right: 10px;
+    top: 57px;
+  }
+  .location-hyderabad .swiper-pagination {
+    top: 60%;
+  }
+}
+
+/* -------------------
+Check Out Our Services
+------------------  */
+.location-hyderabad .check-out-our-services-image {
+  background: linear-gradient(
+    180deg
+    , rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 70%);
+}
+.location-hyderabad .check-out-our-services-image {
+  padding-top: 50px;
+}
+.location-hyderabad .check-out-our-services-image--item {
+  flex-direction: column;
+}
+.location-hyderabad .check-out-our-services-image:before,
+.location-hyderabad .check-out-our-services-image--watermark,
+.location-hyderabad .wp-block-lazyblock-check-out-our-services-image:after,
+.check-out-our-services-image:after {
+  display: none  
+}
+@media  (min-width: 768px) {
+  .location-hyderabad .check-out-our-services-image {
+    padding-top: 70px;
+  }
+  .location-hyderabad .check-out-our-services-image--item:nth-of-type(1) .check-out-our-services-image--item-title {
+    max-width: 230px;
+  }
+}
+@media  (min-width: 992x) {
+  .location-hyderabad .check-out-our-services-image {
+    padding-top: 90px;
+  }
+}
+@media  (min-width: 1366px) {
+  .location-hyderabad .check-out-our-services-image {
+    padding-top: 100px;
+  }
+  .location-hyderabad .check-out-our-services-image--item:nth-of-type(2) .check-out-our-services-image--item-icon img  {
+    max-height: 160px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-hyderabad .check-out-our-services-image {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 30px;
+  }
+  .location-hyderabad .check-out-our-services-image--title {
+    margin-bottom: 73px;
+  }
+  .location-hyderabad .check-out-our-services-image .btn-knowmore {
+    margin-top: -40px;
+  }
+  .location-hyderabad .check-out-our-services-image .dws-bounce-ball {
+    position: absolute;
+    right: 180px;
+    top: calc(100% + 490px);
+  }
+  .location-hyderabad .check-out-our-services-image .dws-bounce-ball svg {
+    max-width: 110px;
+  }
+  .location-hyderabad .check-out-our-services-image--item {
+    margin-bottom: 72px;
+  }
+  .location-hyderabad .check-out-our-services-image:before {
+    display: block;
+    left: 0px;
+    top: 60%;
+    bottom: 0;
+  }
+  .location-hyderabad .check-out-our-services-image::after {
+    content: "";
+    background: url(../../../static/images/services-text.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    top: 130px;
+    right: 0px;
+    left: auto;
+    height: 555px;
+    width: 200px;
+    z-index: -1;
+    display: block;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-hyderabad .check-out-our-services-image--item-icon {
+    min-width: 190px;
+  }
+}
+
+/*  ---------------
+ Registered Company 
+----------------- */
+.location-hyderabad .registered-company {
+  background-color: transparent;
+  position: relative;
+  z-index: 0;
+}
+.location-hyderabad .registered-company::after {
+  display: none;
+}
+@media (min-width: 1500px) {
+  .location-hyderabad .registered-company::after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    top: -140px;
+    right: 170px;
+    height: 555px;
+    width: 200px;
+    opacity: 0.6;
+    z-index: -1;
+    transform: rotate(90deg);
+    display: block;
+  }
+}
+@media (min-width: 1680px) {
+  .location-hyderabad .registered-company {
+    padding-bottom: 70px;
+    padding-top: 75px;
+  }
+  .location-hyderabad .registered-company__list {
+    margin-bottom: 88px;
+  }
+  .location-hyderabad .registered-company .btn-green {
+    padding: 18px 40px;
+  }
+}
+
+/* -------------------------------------------------
+Reuse Section: order today
+-------------------------------------------------- */
+.location-hyderabad .order-today-image__wraper {
+  margin-bottom: 0;
+}
+.location-hyderabad .order-today-image::after {
+  display: none;
+}
+@media (min-width: 1440px) {
+  .location-hyderabad .order-today-image__wraper {
+    padding: 55px 70px;
+    margin-bottom: 0;
+  }
+  .location-hyderabad .order-today-image {
+    position: relative;
+    z-index: 0;
+  }
+}
+@media (min-width: 1500px) {
+  .location-hyderabad .order-today-image::after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    bottom: 0;
+    left: 56px;
+    height: 555px;
+    width: 200px;
+    opacity: 0.6;
+    z-index: -1;
+    display: block;
+  }
+}
+
+/* -------------------------------------
+Reuse Section: Prominent Companies Image 
+-------------------------------------- */
+.location-hyderabad  .prominent_companies-image--wrapper {
+  background: transparent;
+}
+.location-hyderabad .company-wrapper__after.after-image {
+  display: none;
+}
+@media (min-width: 1680px) {
+  .prominent_companies-image--wrapper {
+      padding: 117px 0 90px;
+  }
+  .prominent_companies-image--wrapper .container {
+    max-width: 1400px;
+  }
+  .prominent_companies-image--title {
+    margin-top: 70px;
+  }
+}
+
+/* container */
+@media (min-width: 1680px) {
+  .location-hyderabad .location-wise-content-writing-service .container {
+    max-width: 1410px;
+  }
+}
+/* container end */
+
+.location-hyderabad .location-wise-content-writing-service .watermark {
+  display: none;
+}
+.location-hyderabad .location-wise-content-writing-service__detailsbox {
+  margin-bottom: 20px;
+}
+.location-hyderabad .location-wise-content-writing-service--subtitle {
+  display: none;
+ }
+.location-hyderabad .location-wise-content-writing-service__details,
+.location-hyderabad .location-wise-content-writing-service__poster {
+  width: 100%;
+}
+@media  (min-width: 992px) {
+  .location-hyderabad .location-wise-content-writing-service__detailsbox {
+    flex-direction: row-reverse;
+  }
+  .location-hyderabad .location-wise-content-writing-service__details {
+    width: 60%;
+  }
+  .location-hyderabad .location-wise-content-writing-service__poster {
+    width: 40%;
+  }
+}
+@media  (min-width: 1440px) {
+  .cws-hyderabad {
+    position: relative;
+    z-index: 0;
+  }
+  .cws-hyderabad::before {
+    content: "";
+    background: url(../../../static/images/cirlce-blue.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    top: -62px;
+    left: 160px;
+    height: 127PX;
+    width: 127PX;
+    z-index: 1;
+    /* background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%); */
+    filter: drop-shadow(-40px 30px 40px rgba(20, 48, 158, 0.1));
+  }
+
+  .location-hyderabad .location-wise-content-writing-service  {
+    padding-top: 107px;
+  }
+  .location-hyderabad .location-wise-content-writing-service__detailsbox {
+    justify-content: space-between;
+    margin-bottom: 25px;
+  }
+  .location-hyderabad .location-wise-content-writing-service--title {
+    margin-bottom: 20px;
+  } 
+}
+@media  (min-width: 1680px) {
+  .location-hyderabad .location-wise-content-writing-service {
+    padding-bottom: 87px;
+  }
+  .location-hyderabad .location-wise-content-writing-service__detailsbox {
+    align-items: flex-start;
+  }
+  .location-hyderabad .location-wise-content-writing-service__poster {
+    top: 54px;
+    max-width: 517px;
+    max-height: 280px;
+    left: -110px;
+  }
+  .location-hyderabad .score-percentage {
+    margin-bottom: 25px;
+  }
+  .location-hyderabad .service-scoreboard-item {
+    margin-bottom: 67px;
+  }
+  .location-hyderabad .location-wise-content-writing-service__details {
+    top: 70;
+    margin-left: 0;
+    width: 53%;
+  }
+  .location-wise-content-writing-service__details p {
+    line-height: 27px;
+  }
+  .cws-hyderabad-button-block .buttons-block__wraper {
+    padding-left: 60px;
+  }
+}
+
+/* -------------------------------------
+Reuse Section: Content writing service 
+-------------------------------------- */
+@media (min-width: 1366px) {
+  .location-hyderabad .location-wise-content-writing-service--title {
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 1680px) { 
+  .cws-hyderabad .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+  .cws-hyderabad .location-hyderabad .location-wise-content-writing-service__details {
+    top: 45px;
+  }
+  .cws-hyderabad .location-hyderabad .location-wise-content-writing-service__poster {
+    top: 56px;
+    max-width: 407px;
+    max-height: 275px;
+    left: -167px;
+  }
+  .cws-hyderabad .location-hyderabad .location-wise-content-writing-service {
+    padding-bottom: 79px;
+  }
+  .cws-hyderabad .buttons-block__wraper .btn-service {
+    padding: 21px 45px;
+  }
+}
+
+/* -----------------------
+Need For Content Marketing 
+----------------------- */
+.need-content-marketing .location-wise-content-writing-service {
+  background: transparent;
+}
+.need-content-marketing .location-wise-content-writing-service__detailsbox {
+  flex-direction: row;
+}
+.need-content-marketing .location-wise-content-writing-service .container {
+  position: relative;
+}
+@media  (min-width: 1200px) {
+  .need-content-marketing .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .need-content-marketing .location-wise-content-writing-service__details {
+    width: 55%;
+    margin-left: auto;
+    top: 0;
+    padding-left: 0;
+  }
+  .need-content-marketing .location-wise-content-writing-service--title {
+    max-width: 55%;
+    margin-left: auto;
+    text-align: left;
+  }
+}
+@media (min-width: 1440px) {
+  .location-hyderabad .need-content-marketing {
+    position: relative;
+    z-index: 0;
+  }
+  .location-hyderabad .need-content-marketing::after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    bottom: 40px;
+    left: 36px;
+    height: 555px;
+    width: 200px;
+    opacity: 0.6;
+    z-index: -1;
+  }
+  .location-hyderabad .need-content-marketing::before {
+    content: "";
+    background: url(../../../static/images/services-text.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    bottom: 40px;
+    right: 0px;
+    height: 555px;
+    width: 200px;
+    z-index: -1;
+  }
+}
+@media  (min-width: 1680px) {
+  .need-content-marketing .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: 0;
+    left: -36px;
+    max-height: 490px;
+    width: 650px;
+  }
+  .need-content-marketing .location-wise-content-writing-service__details {
+    width: 66%;
+    left: -18px;
+  }
+  .need-content-marketing .location-hyderabad .location-wise-content-writing-service {
+    padding-bottom: 60px;
+  }
+  .need-content-marketing .location-wise-content-writing-service--title {
+    margin-bottom: 25px;
+    max-width: 59%;
+    margin-left: auto;
+    text-align: left;
+  }
+  .need-content-marketing .location-wise-content-writing-service__details {
+    width: 66%;
+    margin-left: auto;
+    top: 0;
+  }
+}
+
+/* --------------------------------------------------------------------
+Reuse Section: Things To Look For In A Suitable Content Writing Company 
+-------------------------------------------------------------------- */
+.suitable-content-writing-company .article__list--content-inner__count {
+  display: none;
+}
+.suitable-content-writing-company .article__list--content-inner {
+  background: transparent;
+  box-shadow: none;
+}
+.suitable-content-writing-company .article__button {
+  display: none;
+}
+.article__list--content-inner h4 {
+  position: relative;
+}
+.article__list--content-inner h4:before {
+  position: absolute;
+  content: "";
+  background-size: auto;
+  width: 25px;
+  height: 25px;
+  top: 0px;
+  left: -40px;
+  background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+  box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+  border-radius: 50%;
+}
+.suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(1) .article__list--image img {
+  width: 370px;
+  height: 310px;
+}
+.suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(2) .article__list--image img {
+  max-width: 400px;
+  max-height: 265px;
+}
+.suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) .article__list--image img {
+  max-width: 270px;
+  max-height: 210px;
+}
+.suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(4) .article__list--image img {
+  width: 237px;
+  height: 197px;
+}
+.suitable-content-writing-company::before {
+  display: none;
+}
+@media  (min-width: 1200px) { 
+  .article__list--content-inner h4:before {
+    width: 35px;
+    height: 35px;
+    top: -5px;
+    left: -59px;
+  }
+}
+@media  (min-width: 1440px) {
+  .suitable-content-writing-company {
+    position: relative;
+    z-index: 0;
+  }
+  
+  .suitable-content-writing-company .article__list--content-inner {
+    margin-left: 34px;
+  }
+  .suitable-content-writing-company .article__header .title {
+    font-size: 40px;
+    margin-bottom: 40px;
+  }
+  .suitable-content-writing-company .article__list--content-inner h4 {
+    font-size: 26px;
+  }
+  .suitable-content-writing-company .article__header {
+    margin-bottom: 100px;
+  } 
+  .suitable-content-writing-company .article__header p {
+    max-width: 85%;
+  }
+  .suitable-content-writing-company::before {
+    content: "";
+    background: url(../../../static/images/content-writing-text.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    height: 1085px;
+    width: 210px;
+    opacity: 0.6;
+    z-index: -1;
+    display: block;
+  }
+}
+@media  (min-width: 1680px) {
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(1) .article__list--content-inner {
+    padding: 22px 70px 22px 55px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(2) {
+    margin-bottom: 0;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(2) .article__list--content-inner {
+    padding: 22px 70px 22px 55px;
+    margin-left: 75px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(2) .article__list--image img {
+    max-width: 360px;
+    max-height: 340px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) .article__list--image {
+    position: absolute;
+    right: 277px;
+    top: -135px;
+    width: 530px;
+    max-width: 400px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) .article__list--image img {
+    width: 300px;
+    height: 300px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) .article__list--content-inner {
+    padding: 8px 70px 22px 55px;
+    margin-left: 30px;
+    max-width: 710px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) {
+    margin-bottom: 34px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(3) .article__list--content-inner h4 {
+    margin-bottom: 23px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(4) .article__list--content-inner {
+    padding: 22px 70px 22px 55px;
+    margin-left: 75px;
+  }
+  .suitable-content-writing-company .article__list--rightimage__leftcontent:nth-of-type(4) {
+    position: relative;
+    left: 40px;
+    top: -7px;
+  }
+  .suitable-content-writing-company .article {
+    padding: 105px 0 0px;
+  }
+ 
+}
+
+/* ------------------------------------------------
+Reuse Section: Reasons to hire Das Writing Services
+------------------------------------------------- */
+.reasons-to-hire .location-wise-content-writing-service {
+  background: transparent;
+  position: relative;
+  z-index: 0;
+}
+.reasons-to-hire .location-wise-content-writing-service--subtitle {
+  display: block;
+  margin-bottom: 30px;
+} 
+.reasons-to-hire .location-wise-content-writing-service__poster {
+  margin-bottom: 30px;
+}
+.reasons-to-hire .location-wise-content-writing-service__details {
+  max-width: 560px;
+}
+@media (min-width: 1440px) { 
+  .reasons-to-hire .location-wise-content-writing-service::before {
+    content: "";
+    background: url(../../../static/images/reasons-to.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    bottom: -70px;
+    left: 100px;
+    height: 752px;
+    width: 150px;
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) {
+  .reasons-to-hire .location-wise-content-writing-service--subtitle,
+  .reasons-to-hire .location-wise-content-writing-service__poster  {
+    margin-bottom: 0px;
+  } 
+  .reasons-to-hire .location-wise-content-writing-service .container {
+    max-width: 1335px;
+  }
+  .reasons-to-hire .location-wise-content-writing-service {
+    padding-top: 90px;
+  }
+  .reasons-to-hire .location-wise-content-writing-service--title {
+    margin-bottom: 38px;
+  }
+  .reasons-to-hire .location-hyderabad .location-wise-content-writing-service__poster {
+    top: 49px;
+    max-width: 452px;
+    max-height: 365px;
+    left: -137px;
+  }
+}
+  
+/* ----------------------
+Reuse Section: contact us
+---------------------- */
+.location-hyderabad .footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+  bottom: -5rem;
+}
+
+
+/* bounce ball animation */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-hyderabad .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+.btn-hire {
+    font-size: 0.996rem;
+    font-weight: 500;
+    color: var(--white);
+    background: var(--blue);
+    padding: 16px 39px;
+    border-radius: 6px;
+    text-transform: capitalize;
+}
+.btn-hire:hover {
+    background: var(--content-dark-blue);
+}
+@media (min-width: 1440px) { 
+.btn-hire {
+  font-size: 18px;
+  padding: 16px ​58px;
+}
+}
+.btn {
+background-size: 300% 100%;
+-moz-transition: all .4s ease-in-out;
+-o-transition: all .4s ease-in-out;
+-webkit-transition: all .4s ease-in-out;
+transition: all .4s ease-in-out;
+border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 280px;
+  max-height: 100%;
+}
+.suitable-content-writing-company .article:after {
+  display: none;
+}
+
+/* Our Clients Speak */
+.location-hyderabad .swiper-wrapper {
+  height: auto;
+}
+@media screen and (min-width: 1199px) {
+  .location-hyderabad .swiper-pagination {
+    position: relative;
+    margin-top: 30px;
+  }
+}
+

@@ -1,0 +1,173 @@
+.how-it-works {
+  background: var(--light-bg6);
+}
+/* banner */
+@media screen and (min-width: 1200px) {
+  .how-it-works .wp-block-lazyblock-about-banner {
+    padding-top: 142px;
+    padding-bottom: 80px;
+  }
+  .how-it-works .wp-block-lazyblock-about-banner .banner-img {
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .how-it-works .wp-block-lazyblock-about-banner {
+    position: relative;
+  }
+  .how-it-works .wp-block-lazyblock-about-banner::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background: url(../../static/images/blue-dots.svg) no-repeat top right;
+    width: 147px;
+    height: 253px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.75rem;
+    line-height: 1; 
+  }
+}
+/* how it works block */
+.how-works__main-block .wrapper-before,
+.how-works__main-block .wrapper-after,
+.work_steps_inner--wrapper,
+.works_action--wrapper,
+.how-works__main-block .btn-home-v1 {
+  display: none;
+}
+.works_info--wrapper .works_title,
+.works_info--wrapper h4 {
+  font-weight: 800;
+}
+.how_it_works--wrapper {
+  background: none;
+}
+.how_it_works--wrapper .row_top--before img {
+  opacity: 0.5;
+} 
+@media screen and (min-width: 768px) {
+  .how-works__main-block .row_top .col-md-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+}
+@media screen and (min-width: 1200px) {
+  .works_info--wrapper .works_title {
+    font-size: 60px;
+  }
+  .works_info--wrapper h4 {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+  .works_info--wrapper p {
+    margin-bottom: 30px;
+  }
+  .how-works__main-block .row_top .col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+  .how-it-works .wp-block-lazyblock-about-banner {
+    padding-bottom: 35px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .how-works__main-block .wrapper-before {
+    left: auto;
+    right: -5%;
+    display: block;
+    transform: rotate(90deg);
+  }
+  .how_it_works--wrapper .row_top::before {
+    content: '';
+    position: absolute;
+    top: 90%;
+    left: 0px;
+    background: url(../../static/images/bluecircle-mission.png) no-repeat top left;
+    width: 185px;
+    height: 185px;
+  }
+  .how-works__main-block .row_top .col-md-6 {
+    flex: 0 0 65%;
+    max-width: 65%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .how_it_works--wrapper .row_top::before {
+    top: 113%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .how_it_works--wrapper {
+    padding-bottom: 2.625rem;
+  }
+  .works_info--wrapper .works_title {
+    margin-bottom: 20px;
+  }
+}
+/* project confirmation */
+@media screen and (min-width: 1440px) {
+  .project-confirmation-wrapper {
+    background: url(../../static/images/project-chart-bg.svg) no-repeat left center;
+  }
+}
+
+/* benefits of content marketing section */
+.wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+  font-weight: 500;
+  text-transform: none;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    margin-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    font-size: 2.5rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .service-list-with-poster {
+    position: relative;
+  }
+  .service-list-with-poster::after {
+    content: '';
+    position: absolute;
+    width: 472.16px;
+    height: 227.76px;
+    right: -5%;
+    top: -2.2rem;
+    background: url(../../../../uploads/2020/11/dot-img5.svg) no-repeat top right;
+    transform: rotate(90deg);
+    z-index: 0;
+  }
+  .service-list-with-poster::before {
+    content: '';
+    position: absolute;
+    top: -15%;
+    right: 3%;
+    background: url(../../static/images/bluecircle-mission.png) no-repeat top left;
+    width: 185px;
+    height: 185px;
+  }
+}
+/* cws-uae-button-block */
+.cws-uae-button-block {
+  padding-bottom: 25px;
+}
+@media screen and (min-width: 768px) {
+  .cws-uae-button-block {
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .cws-uae-button-block {
+    padding-bottom: 100px;
+  }
+}

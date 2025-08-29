@@ -1,0 +1,160 @@
+.wp-block-lazyblock-article-seo-content .section-heading {
+  font-size: 1.394rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  margin: 0 0 20.8px;
+}
+.wp-block-lazyblock-article-seo-content .section-desc,
+.wp-block-lazyblock-article-seo-content .section-desc2,
+.wp-block-lazyblock-article-seo-content .content-desc {
+  font-size: 0.996rem;
+  color: var(--header-color1);
+}
+.wp-block-lazyblock-article-seo-content .section-heading2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  margin: 0 0 20.8px;
+}
+.wp-block-lazyblock-article-seo-content .content-title {
+  font-size: 1.344rem;
+  font-weight: 500;
+  color: var(--header-color1);
+  margin: 0 0 20.8px;
+}
+.wp-block-lazyblock-article-seo-content .btn {
+  font-size: 0.996rem;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  padding: 16px 39px;
+  border-radius: 6px;
+  margin: 36.8px 0 22.4px;
+}
+.wp-block-lazyblock-article-seo-content .btn:hover {
+  background: var(--content-dark-blue);
+}
+.wp-block-lazyblock-article-seo-content {
+  margin-bottom: 1.5rem;
+}
+.wp-block-lazyblock-article-seo-content .text-watermark {
+  display: none;
+}
+.wp-block-lazyblock-article-seo-content .before-img {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-article-seo-content .top-right--panel {
+    padding-top: 32px;
+  }
+  .wp-block-lazyblock-article-seo-content .block-content--bottom {
+    margin-top: 40px;
+  }
+  .wp-block-lazyblock-article-seo-content {
+    margin-bottom: 48px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-article-seo-content .section-heading {
+    font-size: 2.49rem;
+  }
+  .wp-block-lazyblock-article-seo-content .section-desc,
+  .wp-block-lazyblock-article-seo-content .section-desc2,
+  .wp-block-lazyblock-article-seo-content .content-desc {
+    font-size: 1.021rem;
+  }
+  .wp-block-lazyblock-article-seo-content .section-heading2 {
+    font-size: 1.32rem;
+  }
+  .wp-block-lazyblock-article-seo-content .top-right--panel {
+    padding-top: 64px;
+  }
+  .wp-block-lazyblock-article-seo-content .content-title {
+    font-size: 1.992rem;
+  }
+  .wp-block-lazyblock-article-seo-content .block-content--bottom {
+    margin-top: 64px;
+  }
+  .wp-block-lazyblock-article-seo-content .section-desc {
+    padding-right: 64px;
+  }
+  .wp-block-lazyblock-article-seo-content {
+    margin-bottom: 68px;
+    position: relative;
+  }
+  .wp-block-lazyblock-article-seo-content .text-watermark {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    text-align: right;
+    display: block;
+  }
+  .wp-block-lazyblock-article-seo-content .text-watermark img {
+    max-width: 72%;
+  }
+  .wp-block-lazyblock-article-seo-content .content-img {
+    text-align: center;
+  }
+  .wp-block-lazyblock-article-seo-content .before-img {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: block;
+  }
+  .wp-block-lazyblock-article-seo-content .before-img svg {
+    max-width: 66%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-article-seo-content .container {
+    max-width: 1400px;
+  }
+  .wp-block-lazyblock-article-seo-content .section-heading {
+    font-size: 3.735rem;
+    margin: 0 0 35px;
+  }
+  .wp-block-lazyblock-article-seo-content .section-desc,
+  .wp-block-lazyblock-article-seo-content .section-desc2,
+  .wp-block-lazyblock-article-seo-content .content-desc {
+    font-size: 1.12rem;
+  }
+  .wp-block-lazyblock-article-seo-content .section-heading2 {
+    font-size: 1.618rem;
+    margin: 64px 0 35px;
+  }
+  .wp-block-lazyblock-article-seo-content .content-title {
+    font-size: 2.49em;
+    margin: 0 0 35px;
+  }
+  .wp-block-lazyblock-article-seo-content .btn {
+    font-size: 1.12rem;
+    padding: 20px 55px;
+    margin: 65px 0 32px;
+  }
+  .wp-block-lazyblock-article-seo-content .block-content--bottom {
+    margin-top: 107px;
+  }
+  .wp-block-lazyblock-article-seo-content {
+    margin-bottom: 100px;
+    margin-top: 48px;
+  }
+  .wp-block-lazyblock-article-seo-content .before-img svg {
+    max-width: 100%;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .wp-block-lazyblock-article-seo-content .text-watermark img {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .wp-block-lazyblock-article-seo-content .content-img {
+    margin-bottom: 16px;
+  }
+  .wp-block-lazyblock-article-seo-content .btn {
+    margin-top: 5px;
+  }
+  .wp-block-lazyblock-article-seo-content .section-heading br {
+    display: none;
+  }
+}

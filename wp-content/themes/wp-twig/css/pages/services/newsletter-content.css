@@ -1,0 +1,29 @@
+/* Newsletter Content Writing Block */
+.creative-writing-services__poster {
+  margin-bottom: 25px;
+  text-align: center;
+}
+@media screen and (min-width: 992px) {
+  .creative-writing-services__poster {
+    width: 45%;
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1199px) {
+  .creative-writing-services__poster {
+    width: 40%;
+    right: 0;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .creative-writing-services__poster {
+    width: 36%;
+    right: 6%;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .creative-writing-services__poster {
+    width: 32%;
+    right: 8%;
+  }
+}

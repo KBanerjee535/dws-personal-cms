@@ -1,0 +1,22 @@
+/* Banner */
+@media screen and (min-width: 1199px) {
+  .article-writting-banner .banner-img img {
+    max-width: 544px;
+    width: 100%;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .article-writting-banner .banner-img img {
+    max-width: 593px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .article-writting-banner .banner-img img {
+    max-width: 645px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .article-writting-banner .banner-img img {
+    max-width: 811px;
+  }
+}

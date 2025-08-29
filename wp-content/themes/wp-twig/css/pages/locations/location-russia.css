@@ -1,0 +1,757 @@
+
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-russia {
+  background: var(--light-bg1);
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+.location-russia-banner .banner-img {
+  margin-bottom: 20px;
+}
+.location-russia-banner .banner-content {
+  text-transform: capitalize;
+}
+
+@media screen and (min-width: 768px)  {
+  .location-russia-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-russia .header-social {
+    display: block !important;
+    left: 13px;
+    top: 200px;
+  }
+
+  .location-russia-banner {
+    padding-bottom: 65px;
+  }
+  .location-russia-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-russia-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: 0px;
+  }
+  .location-russia-banner .banner-img {
+    left: 160px;
+    top: 0px;
+    max-width: 450px;
+  }
+  .location-russia-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-russia-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .location-russia-banner {
+    position: relative;
+    z-index: 0;
+  }
+  .location-russia-banner:after {
+      content: "";
+      background: url(../../../static/images/banner-dots.svg) no-repeat 0 0;
+      background-size: auto;
+      position: absolute;
+      right: 0;
+      top: -80px;
+      height: 252px;
+      width: 146px;
+      z-index: -1;
+      bottom: 0;
+      margin: auto;
+  }
+}
+
+@media screen and (min-width: 1680px) {
+  .cws-vietnam .header-social {
+    top: 246px
+  }
+  .location-russia-banner .row {
+    max-height: 460px;
+  } 
+  .location-russia-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 710px;
+    letter-spacing: 0;
+    margin-top: -100px;
+    position: relative;
+    left: -35px;
+  }
+  .location-russia-banner .banner-img {
+    left: 100px;
+  }
+  .location-russia-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-russia-banner .banner-content {
+    margin-top: -120px;
+    left: -28px;
+    
+  }
+  .location-russia .header-social {
+    left: 13px;
+    top: 246px;
+  }
+  .location-russia-banner .banner-img {
+    left: 15px;
+    top: -55px;
+    max-width: 663px;
+  }
+  .location-russia-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-russia .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 44px;
+  padding-bottom: 25px;
+}
+.location-russia .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-russia .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+.home-industry__slider .swiper-container {
+  margin-top: 0;
+
+}
+
+@media  (min-width: 768px) {
+  .location-russia .home-industry__slider .section-title {
+   font-size: 26px;
+  }
+}
+@media  (min-width: 1366px) {
+  .location-russia .home-industry__slider {
+    padding-bottom: 35px;
+  }
+  .location-russia .home-industry__slider .section-title {
+    margin-bottom: 47px;
+  }
+}
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-russia .prominent_companies-image--wrapper {
+  background: transparent;
+  position: relative;
+  z-index: 0;
+  padding: 40px 0;
+}
+.location-russia .company-wrapper__after.after-image {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .location-russia .prominent_companies-image--wrapper {
+    padding: 60px 0;
+  }
+}
+@media (min-width: 992px) {
+  .location-russia .prominent_companies-image--wrapper {
+    padding: 80px 0;
+  }
+}
+@media (min-width: 1440px) {
+  .location-russia .prominent_companies-image--wrapper::after {
+    content: "";
+    background: url(../../../../../uploads/2021/02/portfolio-text.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    height: 630px;
+    width: 200px;
+    z-index: -1;
+    bottom: -112px;
+    right: 0;
+    top: auto;
+    margin: auto; 
+  }
+  .location-russia .prominent_companies-image--wrapper:before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    right: 30px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) {
+  .location-russia .prominent_companies-image--wrapper:before {
+    top: 46px;
+    right: 112px;
+  }
+  .location-russia .prominent_companies-image--wrapper .container {
+    max-width: 1550px;
+}
+  .location-russia .prominent_companies-image--wrapper {
+      padding: 180px 0 90px;
+  }
+  .location-russia .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+  .location-russia .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+  .location-russia .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -50px;
+  }
+  .location-russia .companies_cols:last-child {
+    margin-left: -60px;
+  }
+  .location-russia .prominent_companies-image--title {
+    margin-left: 14px;
+  }
+
+}
+
+/*  ----------------------------
+order-today
+----------------------------- */
+.location-russia .order-today-image {
+  position: relative;
+  z-index: 0;
+  margin-bottom: 50px;
+}
+.location-russia .order-today-image__wraper {
+  margin-bottom: 0;
+}
+
+@media (min-width: 1680px) {
+  .location-russia .our-clients-speak-2__header {
+    margin-bottom: 65px;
+  }
+  .location-russia .order-today-image::before {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    left: -47px;
+    top: auto;
+    height: 600px;
+    width: 270px;
+    z-index: -1;
+    bottom: -93px;
+  }
+  .location-russia .order-today-image::after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    right: 144px;
+    height: 600px;
+    width: 270px;
+    z-index: -1;
+    bottom: 0px;
+    transform: rotate(90deg);
+    opacity: 0.3;
+  }
+}
+
+
+/*  ---------------
+ Registered Company 
+----------------- */
+.location-russia .registered-company {
+  background-color: transparent;
+  padding-bottom: 50px;
+  padding-top: 0px;
+}
+@media (min-width: 1680px) {
+  .location-russia .registered-company {
+    padding-bottom: 78px;
+    padding-top: 112px;
+  }
+  .location-russia .registered-company__list {
+    margin-bottom: 85px;
+  }
+  .location-russia .registered-company .btn-green {
+    padding: 18px 40px;
+  }
+}
+
+
+/* -------------------------------------
+Reuse Section: check-out-our-services
+-------------------------------------- */
+.check-out-our-services-image {
+  padding-top: 50px;
+  background: #fff;
+  padding-bottom: 50px;
+  margin-bottom: 0;
+}
+.location-russia .check-out-our-services-image--item-icon {
+  width: 100%;
+  margin-bottom: 0;
+}
+.location-russia .check-out-our-services-image:before,
+.location-russia .wp-block-lazyblock-check-out-our-services-image:after,
+.location-russia .check-out-our-services-image--watermark,
+.location-russia .check-out-our-services-image .dws-bounce-ball,
+.location-russia .check-out-our-services-image:after {
+  display: none;
+}
+.check-out-our-services-image--item-title {
+  max-width: 120px;
+}
+.check-out-our-services-image--item:hover {
+  opacity: 0.7 !important;
+}
+.check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title {
+  max-width: 105px;
+}
+.check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+  max-width: 90px;
+}
+
+@media (min-width: 768px) { 
+  .check-out-our-services-image {
+    padding-top: 70px;
+  }
+  .check-out-our-services-image--item-title {
+    max-width: 160px;
+  }
+  .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title {
+    max-width: 135px;
+  }
+  .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+    max-width: 120px;
+  }
+}
+@media (min-width: 1200px) { 
+  .check-out-our-services-image {
+    padding-top: 100px;
+  }
+}
+@media (min-width: 1440px) { 
+  .check-out-our-services-image {
+    padding-bottom: 77px;
+    padding-top: 120px;
+  }
+  .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title,
+  .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .location-russia .check-out-our-services-image:before {
+    display: block;
+    background: url(../../../static/images/service.svg) no-repeat 0 0;
+    top: 0;
+    bottom: 0;
+    right: 20px;
+    margin: auto;
+    width: 200px;
+    height: 670px;
+  }
+}
+@media (min-width: 1680px) { 
+  .check-out-our-services-image {
+    padding-top: 140px;
+  }
+  .location-russia .check-out-our-services-image--title {
+    margin-bottom: 63px;
+  }
+}
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service 
+-------------------------------------------------- */
+@media  (min-width: 1680px) {
+  .location-russia .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+}
+.location-russia .location-wise-content-writing-service {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.23) 0%, rgba(207, 230, 249, 0) 100%);
+}
+.location-russia .location-wise-content-writing-service__detailsbox {
+  margin-bottom: 20px;
+}
+.location-russia .location-wise-content-writing-service--subtitle {
+  max-width: 1295px;
+  margin: auto;
+  margin-bottom: 30px;
+}
+.location-russia .location-wise-content-writing-service .watermark ,
+.location-russia .location-wise-content-writing-service--subtitle {
+  display: none;
+}
+
+@media  (min-width: 768px) {
+  .location-russia .location-wise-content-writing-service--subtitle {
+    margin-bottom: 30px;
+  }
+  .location-wise-content-writing-service__details {
+    position: static;
+    margin-left: 0;
+    padding-left: 30px;
+  }
+  .location-russia .location-wise-content-writing-service--title {
+    font-size: 40px;
+  } 
+}
+@media  (min-width: 1440px) {
+  .location-russia .location-wise-content-writing-service {
+    position: relative;
+    z-index: 0;
+  }
+  .location-russia .location-wise-content-writing-service:after {
+    content: "";
+    background: url(../../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 242px;
+    width: 267px;
+    z-index: -1;
+  }
+  .location-wise-content-writing-service__details {
+    max-width: 50%;
+  }
+  .location-wise-content-writing-service__details p {
+    line-height: 28px;
+  }
+  .location-russia .location-wise-content-writing-service {
+    padding-top: 83px;
+  }
+  .location-russia .location-wise-content-writing-service__detailsbox {
+    justify-content: space-between;
+    margin-bottom: 25px;
+  }
+  .location-russia .location-wise-content-writing-service--title {
+    margin-bottom: 20px;
+    font-size: 50px;
+  } 
+}
+@media  (min-width: 1680px) {
+  .location-russia .location-wise-content-writing-service {
+    padding-bottom: 40px;
+    padding-top: 135px;
+  }
+  .location-russia .location-wise-content-writing-service--title {
+    font-size: 60px;
+    margin-bottom: 60px;
+  }
+  .location-russia .location-wise-content-writing-service__poster {
+    max-width: 451px;
+    position: static;
+    margin-left: 84px;
+    margin-top: -18px;
+  }
+  .location-russia .score-percentage {
+    margin-bottom: 25px;
+  }
+  .location-russia .service-scoreboard-item {
+    margin-bottom: 67px;
+  }
+}
+
+/* -------------------------------------------------
+Reuse Section: Need for content marketing in Russia
+-------------------------------------------------- */
+.location-russia .need-for-content .location-wise-content-writing-service {
+  background: transparent;
+}
+.location-russia .need-for-content .location-wise-content-writing-service--subtitle {
+  display: block;
+}
+.location-russia .need-for-content .location-wise-content-writing-service--subtitle {
+  margin-bottom: 0;
+}
+.location-russia .need-for-content .location-wise-content-writing-service:after {
+  display: none;
+}
+
+@media (min-width: 768px) { 
+  .location-russia .need-for-content .location-wise-content-writing-service__detailsbox {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+  .need-for-content .location-wise-content-writing-service__details {
+    padding-left: 0px;
+    padding-right: 30px;
+  }
+}
+@media (min-width: 1680px) {
+  .need-for-content .location-wise-content-writing-service__poster img {
+    max-width: 380px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-russia .need-for-content .location-wise-content-writing-service {
+      padding-bottom: 18px;
+      padding-top: 90px;
+  }
+  .location-russia .need-for-content .location-wise-content-writing-service--title {
+    margin-bottom: 35px;
+  }
+  .location-russia .need-for-content .location-wise-content-writing-service--subtitle {
+    max-width: 1465px;
+  }
+  .location-russia .need-for-content .location-wise-content-writing-service__poster {
+    max-width: 371px;
+    position: relative;
+    margin-left: 220px;
+    margin-top: 65px;
+  }
+}
+
+/* ------------------------------------------------------
+Points to consider before hiring a content writing agency
+------------------------------------------------------ */
+@media (min-width: 992px) {
+  .hcwa--poster {
+    margin-bottom: 300px;
+  }
+}
+@media (min-width: 1200px) {
+  .hcwa--poster {
+    margin-bottom: 230px;
+  }
+}
+@media (min-width: 1366px) { 
+  .hcwa--poster {
+    margin-bottom: 170px;
+  }
+}
+@media (min-width: 1680px) {
+  .hiring-a-content-writing-agency .container {
+    max-width: 1510px;
+  }
+  .hcwa--poster {
+    width: 750px;
+    position: relative;
+    left: -80px;
+    top: -5px;
+    margin-bottom: 50px;
+  }
+  .hcwa-list__wraper {
+    position: relative;
+    left: 66px;
+  }
+  .hcwa-list-item .hcwa-list-item--desc {
+    max-width: 650px;
+  }
+  .hcwa-header--subtitle {
+    padding: 0 110px;
+  }
+}
+@media (min-width: 1920px) { 
+  .hiring-a-content-writing-agency .container {
+    max-width: 1650px;
+  }
+  .hcwa-list__wraper {
+    max-width: 91%;
+  }
+}
+
+
+/* ------------------------------------------------------
+Reasons to hire Das Writing Services Pvt. Ltd.
+------------------------------------------------------ */
+.reasons-hire-das .section-title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #01196F;
+  text-align: left;
+  margin-bottom: 30px;
+}
+.reasons-hire-das p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0E2A72;
+  margin-bottom: 29px;
+}
+.reasons-hire-das .content-bottom .btn-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.reasons-hire-das .content-header ~ .row:nth-last-of-type(2) {
+  margin-bottom: 30px;
+}
+@media (min-width: 768px) {
+  .reasons-hire-das .section-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+  .reasons-hire-das p {
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 29px;
+  }
+  .reasons-hire-das .content-bottom .btn-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .reasons-hire-das .content-header ~ .row {
+    margin-bottom: 50px;
+  }
+  .reasons-hire-das .content-header ~ .row:nth-last-of-type(2) {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .reasons-hire-das .content-header ~ .row:nth-last-of-type(2) .col-md-12 {
+    max-width: 710px;
+    margin: auto;
+    font-size: 18px;
+  }
+  .reasons-hire-das .container {
+    position: relative;
+  }
+  .content-area ~ .col-12.col-md-6 {
+    position: absolute;
+    top: 110px;
+    right: 0px;
+    display: flex;
+    justify-content: center;
+  }
+}
+@media (min-width: 992px) {
+  .content-area ~ .col-12.col-md-6 {
+    top: 16px;
+    right: -24px;
+  }
+}
+@media (min-width: 1366px) {
+  .reasons-hire-das .section-title {
+    font-size: 50px;
+    margin-bottom: 30px;
+  }
+  .reasons-hire-das p {
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 29px;
+  }
+  
+}
+@media (min-width: 1440px) {
+  .reasons-hire-das {
+    position: relative; 
+    z-index: 0;
+  }
+  .reasons-hire-das:after {
+    content: "";
+    background: url(../../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    right: 0px;
+    top: -185px;
+    bottom: 0;
+    margin: auto;
+    height: 242px;
+    width: 405px;
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) { 
+  .reasons-hire-das .container {
+    max-width: 1510px;
+  }
+  .reasons-hire-das .section-title {
+    font-size: 60px;
+  }
+  .reasons-hire-das .content-header ~ .row {
+    margin-bottom: 85px;
+  }
+ 
+  .reasons-hire-das .content-bottom .btn-ghost {
+    margin-right: 42px;
+    padding: 18px 56px;
+    margin-left: 19px;
+  }
+  .reasons-hire-das .content-bottom .btn-green {
+    padding: 20px 66px;
+    font-size: 20px;
+    letter-spacing: 0px;
+    line-height: 20px;
+  }
+}
+
+
+/* -----------------
+Quick Contact Footer
+----------------- */
+.location-russia .wp-block-lazyblock-contact-section-v1 {
+  bottom: -5.5rem;
+}
+
+
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+ .btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 160px !important;
+  max-height: 100%;
+}

@@ -1,0 +1,53 @@
+.voice-optim-service {
+  background: var(--light-bg3);
+}
+.voice-optim-service .wp-block-lazyblock-about-banner {
+  background: var(--banner-bg) url(../../../static/images/voice-banner-bg.png) no-repeat top left;
+  background-size: cover;
+}
+.voice-optim-service .banner-img img {
+  /* width: auto; */
+  width: 100%;
+  max-width: 319px;
+}
+.voice-optim-service .banner-img {
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  .voice-optim-service .content-image{
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1199px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 40px;
+    margin-bottom: 32px;
+  }
+  .wp-block-lazyblock-about-banner {
+    padding-bottom: 40px;
+  }
+  .voice-optim-service .banner-img {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 50px;
+  }
+  .voice-optim-service .banner-img img {
+    max-width: 354px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .voice-optim-service .banner-img img {
+    max-width: 393px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 60px;
+  }
+  .voice-optim-service .banner-img img {
+    max-width: 515px;
+  }
+}

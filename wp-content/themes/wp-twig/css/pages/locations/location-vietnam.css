@@ -1,0 +1,811 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-vietnam {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+  .location-vietnam .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-vietnam .header-social {
+    display: block !important;
+    left: 13px;
+    top: 246px;
+  }
+  .location-vietnam-banner {
+    padding-bottom: 65px;
+  }
+  .location-vietnam-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-vietnam-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-vietnam-banner .banner-img {
+    left: 140px;
+    top: -45px;
+    max-width: 400px;
+  }
+  .location-vietnam-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-vietnam-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .cws-vietnam .header-social {
+    top: 246px
+  }
+  .location-vietnam-banner .row {
+    max-height: 460px;
+  } 
+  .location-vietnam-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 732px;
+    letter-spacing: 0;
+    margin-top: -40px;
+    position: relative;
+    left: -13px;
+  }
+  .location-vietnam-banner .banner-img {
+    left: 100px;
+    max-width: 687px;
+    max-height: 580px;
+    top: -18px;
+  }
+  .location-vietnam-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 100px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-vietnam-banner .banner-img {
+    left: 175px;
+    top: -18px;
+  }
+  .location-vietnam-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-vietnam .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.location-vietnam .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-vietnam .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+@media  (min-width: 768px) {
+  .location-vietnam .home-industry__slider .section-title {
+   font-size: 32px;
+  }
+}
+
+/* -------------------------------------
+Reuse Section: Prominent Companies Image 
+-------------------------------------- */
+ .location-vietnam .prominent_companies-image--wrapper {
+  background: transparent;
+  position: relative;
+}
+ .location-vietnam .prominent_companies-image--wrapper:before {
+  content: "";
+  /* background: url(../../static/images/checkout-dots.svg) no-repeat 0 0; */
+  background-size: auto;
+  position: absolute;
+  right: 130px;
+  top: -50px;
+  height: 555px;
+  width: 250px;
+  transform: rotate(90deg);
+  opacity: 0.6;
+}
+.location-vietnam .company-wrapper__after.after-image {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .location-vietnam .prominent_companies-image--wrapper {
+    padding-top: 50px;
+  }
+}
+@media (min-width: 1440px) {
+  .location-vietnam .prominent_companies-image--wrapper {
+    padding-top: 80px;
+  }
+   .location-vietnam .prominent_companies-image--wrapper .company-wrapper__after {
+    width: 295px;
+    height: 350px;
+    bottom: 95px;
+  }
+}
+@media (min-width: 1680px) {
+   .location-vietnam .prominent_companies-image--wrapper {
+      padding: 135px 0 150px;
+  }
+   .location-vietnam .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+   .location-vietnam .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+   .location-vietnam .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -66px;
+  }
+   .location-vietnam .companies_cols:last-child {
+    margin-left: -60px;
+  }
+   .location-vietnam .prominent_companies-image--title {
+    margin-left: 0px;
+  }
+
+}
+
+/* -------------------------------------
+Reuse Section: check-out-our-services
+-------------------------------------- */
+.location-vietnam .check-out-our-services-image--item-icon {
+  width: 100%;
+  margin-bottom: 0;
+}
+.location-vietnam .check-out-our-services-image:before,
+.location-vietnam .wp-block-lazyblock-check-out-our-services-image:after,
+.location-vietnam .check-out-our-services-image--watermark,
+.location-vietnam .check-out-our-services-image .dws-bounce-ball,
+.location-vietnam .check-out-our-services-image:after {
+  display: none;
+}
+.check-out-our-services-image--item-title {
+  max-width: 120px;
+}
+.check-out-our-services-image--item:hover {
+  opacity: 0.7 !important;
+}
+.check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title {
+  max-width: 105px;
+}
+.check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+  max-width: 90px;
+}
+
+@media (min-width: 1440px) { 
+  .check-out-our-services-image {
+    margin-bottom: 77px;
+  }
+  .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title,
+  .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1500px) {
+  .location-vietnam .check-out-our-services-image:before {
+    top: 250px;
+    left: -30px;
+  }
+  .location-vietnam .check-out-our-services-image .dws-bounce-ball {
+    position: absolute;
+    bottom: 52px;
+    left: 6px;
+    z-index: 1;
+    }
+  .location-vietnam .check-out-our-services-image .dws-bounce-ball svg {
+    max-width: 115px;
+    max-height: 115px;
+  }
+  .location-vietnam .check-out-our-services-image:after {
+    left: -32px;
+    bottom: 27px;
+  }
+  .location-vietnam .check-out-our-services-image:before,
+  .location-vietnam .check-out-our-services-image--watermark,
+  .location-vietnam .check-out-our-services-image .dws-bounce-ball,
+  .location-vietnam .check-out-our-services-image:after {
+    display: block;
+  }
+  
+}
+
+/* -------------------------------------
+Reuse Section: Registered Company
+-------------------------------------- */
+.location-vietnam .registered-company {
+  padding-bottom: 75px;
+  background-color: transparent;
+}
+
+/* -------------------------------------
+Reuse Section: Content writing service 
+-------------------------------------- */
+.cws-vietnam .location-wise-content-writing-service__details,
+.cws-vietnam .location-wise-content-writing-service__poster {
+  width: 100%;
+}
+.cws-vietnam .location-wise-content-writing-service__poster {
+  text-align: center;
+}
+.cws-vietnam .location-wise-content-writing-service__poster img {
+  max-width: 300px;
+}
+
+.cws-vietnam .location-wise-content-writing-service--subtitle,
+.cws-vietnam .watermark {
+  display: none;
+}
+.importance-of-content-buttons .buttons-block__wraper .btn {
+  margin-left: 0;
+  margin-right: 0;
+}
+.cws-vietnam .location-wise-content-writing-service {
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .importance-of-content-buttons {
+    margin-bottom: 40px;
+  }
+  .importance-of-content-buttons .buttons-block__wraper .btn {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+@media (min-width: 1200px) { 
+  .location-wise-content-writing-service__detailsbox {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .cws-vietnam .location-wise-content-writing-service__details {
+    position: static;
+    max-width: 60%;
+  }
+  .cws-vietnam .location-wise-content-writing-service__poster {
+    max-width: 40%;
+    top: 20px;
+    max-width: 407px;
+    max-height: 275px;
+    left: -167px;
+  }
+  .cws-vietnam .location-wise-content-writing-service__poster img {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1366px) {
+  .location-vietnam .location-wise-content-writing-service--title {
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 1500px) {
+  .cws-vietnam .location-wise-content-writing-service:after {
+    content: "";
+    position: absolute;
+    top: -63px;
+    right: 10%;
+    width: 127px;
+    height: 127px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+  }
+  
+}
+@media (min-width: 1680px) { 
+  .cws-vietnam .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+  .cws-vietnam .location-wise-content-writing-service--title {
+    margin-bottom: 30px;
+  }
+  .cws-vietnam .location-wise-content-writing-service__poster {
+    top: 20px;
+    max-width: 407px;
+    max-height: 275px;
+    left: -167px;
+  }
+  .cws-vietnam .location-wise-content-writing-service {
+    padding-bottom: 79px;
+  }
+  .importance-of-content-buttons .buttons-block__wraper .btn-service {
+    padding: 21px 55px !important;
+  }
+  .cws-vietnam .location-wise-content-writing-service__details {
+    margin-left: 0;
+    width: 54%;
+  }
+  .cws-vietnam .prominent_companies-image--wrapper {
+    padding-top: 135px;
+  }
+}
+
+/* ------------------
+Importance Of Content
+------------------ */
+.importance-of-content .location-wise-content-writing-service {
+  background: transparent;
+}
+.importance-of-content .location-wise-content-writing-service__detailsbox {
+  flex-direction: row;
+}
+.importance-of-content .location-wise-content-writing-service .container {
+  position: relative;
+}
+.importance-of-content .location-wise-content-writing-service--subtitle,
+.importance-of-content .watermark {
+  display: none;
+}
+.importance-of-content .location-wise-content-writing-service__poster,
+.importance-of-content .location-wise-content-writing-service__details {
+  width: 100%;
+}
+.importance-of-content .location-wise-content-writing-service__poster {
+  text-align: center;
+}
+.importance-of-content .location-wise-content-writing-service__poster img {
+  max-width: 300px;
+}
+@media  (min-width: 1200px) {
+  .importance-of-content .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    max-width: 325px;
+    max-height: 405px;
+  }
+  .importance-of-content .location-wise-content-writing-service__details {
+    width: 55%;
+    margin-left: auto;
+    top: 0;
+    padding-left: 0;
+  }
+  .importance-of-content .location-wise-content-writing-service--title {
+    max-width: 55%;
+    margin-left: auto;
+    text-align: left;
+  }
+  .importance-of-content-buttons {
+    margin-bottom: 60px;
+  }
+  .importance-of-content .location-wise-content-writing-service__poster img {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1440px) {
+  .location-vietnam .importance-of-content {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 80px;
+  }
+}
+@media  (min-width: 1680px) {
+  .importance-of-content .location-wise-content-writing-service {
+    padding-top: 75px;
+  }
+  .importance-of-content .location-wise-content-writing-service .container {
+    max-width: 1420px;
+  }
+  .importance-of-content .location-wise-content-writing-service__poster {
+    top: -50px;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    max-width: 405px;
+    max-height: 405px;
+  }
+  .importance-of-content .location-wise-content-writing-service__details {
+    width: 66%;
+    left: -18px;
+  }
+  .importance-of-content .location-vietnam .location-wise-content-writing-service {
+    padding-bottom: 60px;
+  }
+  .importance-of-content .location-wise-content-writing-service--title {
+    margin-bottom: 25px;
+    max-width: 55.5%;
+    margin-left: auto;
+    text-align: left;
+  }
+  .importance-of-content .location-wise-content-writing-service__details {
+    width: 54%;
+    margin-left: auto;
+    top: -14px;
+  }
+  .importance-of-content-buttons {
+    margin-bottom: 90px;
+  }
+}
+
+/* ----------------------------
+How to choose the best company?
+---------------------------- */
+.how-to-choose-best-company {
+  padding-top: 40px;
+  background: linear-gradient(
+180deg
+, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+}
+
+.how-to-choose-best-company .desc,
+.how-to-choose-best-company .whatblog__content--button,
+.how-to-choose-best-company .whatblog__triangle,
+.how-to-choose-best-company-servicelist1 .service-list--title {
+  display: none;
+}
+.how-to-choose-best-company .whatblog__content h4 {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #0E2A72;
+  margin-bottom: 0;
+}
+.how-to-choose-best-company-servicelist .container {
+  max-width: 1470px;
+}
+.how-to-choose-best-company-servicelist1,
+.how-to-choose-best-company-servicelist2  {
+  position: relative;
+}
+
+.how-to-choose-best-company-servicelist1 .service-poster,
+.how-to-choose-best-company-servicelist2 .service-poster {
+  width: 100%;
+  text-align: center;
+}
+
+.how-to-choose-best-company-servicelist1 .service-poster img,
+.how-to-choose-best-company-servicelist2 .service-poster img {
+  max-width: 300px;
+}
+
+
+.how-to-choose-best-company-servicelist1 .service-list-with-poster__wraper {
+  flex-direction: row-reverse;
+}
+.how-to-choose-best-company-servicelist1 .service-list-item,
+.how-to-choose-best-company-servicelist2 .service-list-item {
+  margin-bottom: 30px;
+  line-height: 28px;
+  font-size: 16px;
+}
+.how-to-choose-best-company-servicelist1 .service-list-item:nth-last-of-type(1),
+.how-to-choose-best-company-servicelist2 .service-list-item:nth-last-of-type(1) {
+  margin-bottom: 0px;
+}
+.how-to-choose-best-company-servicelist1 .service-list-item::before,
+.how-to-choose-best-company-servicelist2 .service-list-item::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 0px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background-size: 100% 100%;
+  background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+  box-shadow: 56.27px 50px 56.27px rgba(178, 191, 211, 0.6);
+}
+@media (min-width: 1200px) {
+  .how-to-choose-best-company-servicelist1 .service-list-item,
+  .how-to-choose-best-company-servicelist2 .service-list-item {
+    font-size: 18px;
+  }
+  .how-to-choose-best-company .whatblog__content h4 {
+    font-size: 18px;
+    line-height: 27px;
+  }
+  .how-to-choose-best-company-servicelist1 .service-poster,
+  .how-to-choose-best-company-servicelist2 .service-poster {
+    width: auto;
+    text-align: unset;
+  }
+  .how-to-choose-best-company-servicelist1 .service-poster img,
+  .how-to-choose-best-company-servicelist2 .service-poster img {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1440px) {
+  .how-to-choose-best-company {
+    padding-top: 90px;
+  }
+  .how-to-choose-best-company-servicelist1 .service-list-with-poster__wraper {
+    justify-content: flex-end;
+    margin-bottom: 65px;
+  }
+  .how-to-choose-best-company-servicelist2 .service-list-with-poster__wraper {
+    margin-bottom: 56px;
+  }
+  .how-to-choose-best-company-servicelist1 .service-list-item,
+  .how-to-choose-best-company-servicelist2 .service-list-item {
+    margin-bottom: 65px;
+  }
+  .how-to-choose-best-company-servicelist1 .service-poster img {
+    max-width: 435px;
+    max-height: 390px;
+  }
+  .how-to-choose-best-company-servicelist2 .service-poster img {
+    max-width: 585px;
+    max-height: 420px;
+  }
+  .how-to-choose-best-company-servicelist1 .service-poster,
+  .how-to-choose-best-company-servicelist2 .service-poster,
+  .how-to-choose-best-company-servicelist1 .service-list__wraper,
+  .how-to-choose-best-company-servicelist2 .service-list__wraper {
+    max-width: 50%;
+  }
+  .how-to-choose-best-company-servicelist1 .service-poster {
+    margin-left: 10%;
+    position: relative;
+    top: 16px;
+    left: 9px;
+  }
+  .how-to-choose-best-company-servicelist2 .service-poster {
+    position: relative;
+  }
+  .how-to-choose-best-company-servicelist1 .service-list-item::before,
+  .how-to-choose-best-company-servicelist2 .service-list-item::before {
+    width: 35px;
+    height: 35px;
+    left: -30px;
+  }
+  .how-to-choose-best-company-servicelist2 .service-list-with-poster__wraper .service-list__wraper {
+    top: -70px;
+    position: relative;
+    left: 0;
+    max-width: 47%;
+  }
+}
+
+
+@media (min-width: 1680px) {
+  .how-to-choose-best-company-servicelist1 .container {
+    max-width: 1435px;
+  }
+  .how-to-choose-best-company-servicelist2 .service-poster {
+    top: 12px;
+    left: 81px;
+  }
+}
+
+/* -------------
+Types of Content
+------------- */
+/* Types of Content header */
+.type-of-content-header {
+  background: linear-gradient(0deg, rgba(207, 230, 249, 0) 0%, #CFE6F9 100%);
+}
+
+.type-of-content-header .location-wise-content-writing-service {
+  background: transparent;
+}
+.type-of-content-header .location-wise-content-writing-service__detailsbox {
+  flex-direction: row;
+}
+.type-of-content-header .location-wise-content-writing-service .container {
+  position: relative;
+}
+.type-of-content-header .location-wise-content-writing-service--subtitle,
+.type-of-content-header .watermark {
+  display: none;
+}
+.type-of-content-header .location-wise-content-writing-service__details {
+  max-width: 100%;
+}
+@media  (min-width: 1200px) {
+  .type-of-content-header .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: -8px;
+    right: 103px;
+    width: 100%;
+    max-width: 310px;
+    max-height: 405px;
+  }
+  .type-of-content-header .location-wise-content-writing-service__details {
+    width: 55%;
+    margin-left: 0;
+    top: 0;
+    padding-left: 0;
+  }
+  .type-of-content-header .location-wise-content-writing-service--title {
+    max-width: 55%;
+    margin-left: 0;
+    text-align: left;
+  }
+ 
+}
+@media (min-width: 1440px) {
+  .location-vietnam .type-of-content-header {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 50px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-vietnam .type-of-list {
+    padding: 0;
+  }
+  .location-vietnam  .type-of-list .container {
+    max-width: 1540px;
+  }
+  .type-of-content-header .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+  .type-of-content-header .location-wise-content-writing-service__details {
+    width: 66%;
+  }
+  .type-of-content-header .location-vietnam .location-wise-content-writing-service {
+    padding-bottom: 60px;
+  }
+  .type-of-content-header .location-wise-content-writing-service--title {
+    margin-bottom: 25px;
+    max-width: 60%;
+    text-align: left;
+  }
+  .type-of-content-header .location-wise-content-writing-service__details {
+    width: 59%;
+    margin-left: 0;
+    top: 0;
+  }
+}
+
+
+
+/* ------------------
+Reasons to Choose Us
+------------------ */
+.reasons-to-choose-us .location-wise-content-writing-service {
+  background: transparent;
+}
+.reasons-to-choose-us .location-wise-content-writing-service__detailsbox {
+  flex-direction: row;
+}
+.reasons-to-choose-us .location-wise-content-writing-service .container {
+  position: relative;
+}
+.reasons-to-choose-us .location-wise-content-writing-service--subtitle,
+.reasons-to-choose-us .watermark {
+  display: none;
+}
+.reasons-to-choose-us .location-wise-content-writing-service__details {
+  max-width: 100%;
+}
+.reasons-to-choose-us .location-wise-content-writing-service__details em {
+  font-size: 20px;
+  margin-top: 20px;
+  display: inline-block;
+}
+@media  (min-width: 1200px) {
+  .reasons-to-choose-us .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: 0px;
+    left: -16px;
+    width: 100%;
+    max-width: 400px;
+    max-height: 405px;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details {
+    width: 55%;
+    margin-left: auto;
+    top: 0;
+    padding-left: 0;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service--title {
+    max-width: 55%;
+    margin-left: auto;
+    text-align: left;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details em {
+    font-size: 22px;
+    margin-top: 30px;
+  }
+}
+@media (min-width: 1440px) {
+  .location-vietnam .reasons-to-choose-us {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 62px;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details em {
+    font-size: 24px;
+    margin-top: 40px;
+  }
+}
+@media  (min-width: 1680px) {
+ 
+  .reasons-to-choose-us .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+  .reasons-to-choose-us .location-vietnam .location-wise-content-writing-service {
+    padding-bottom: 60px;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service--title {
+    margin-bottom: 25px;
+    max-width: 61.5%;
+    margin-left: auto;
+    text-align: left;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details {
+    width: 60.5%;
+    left: -18px;
+    margin-left: auto;
+    top: 0;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details p {
+    line-height: 28px;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__details em {
+    font-size: 26px;
+    margin-top: 50px;
+  }
+  .reasons-to-choose-us .location-wise-content-writing-service__poster {
+    top: 13px;
+    max-width: 490px;
+    max-height: 405px;
+  }
+}
+
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+
+.btn {
+background-size: 300% 100%;
+-moz-transition: all .4s ease-in-out;
+-o-transition: all .4s ease-in-out;
+-webkit-transition: all .4s ease-in-out;
+transition: all .4s ease-in-out;
+border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 280px;
+  max-height: 100%;
+}

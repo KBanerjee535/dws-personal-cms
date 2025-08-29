@@ -1,0 +1,48 @@
+.page-info .page-info .title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #01196F;
+  margin-bottom: 20px;
+}
+.page-info details {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 27px;
+  color: #0E2A72;
+  margin-bottom: 40px;
+  max-width: 100%;
+  width: 900px;
+}
+@media (min-width: 768px) {
+  .page-info .title {
+    font-size: 36px;
+    margin-bottom: 25px;
+  }
+}
+@media (min-width: 1200px) {
+  .page-info .title {
+    font-size: 42px;
+    margin-bottom: 30px;
+  }
+  .page-info .details {
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 1366px) {
+  .page-info .title {
+    font-size: 50px;
+    margin-bottom: 35px;
+  }
+}
+@media (min-width: 1680px) {
+  .page-info .title {
+    font-size: 60px;
+  }
+ 
+}

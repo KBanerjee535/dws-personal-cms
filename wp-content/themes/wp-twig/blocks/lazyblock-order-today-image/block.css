@@ -1,0 +1,126 @@
+/* container */
+.order-today-image__wraper {
+  padding: 20px 15px;
+  background-color: #174FA2;
+  background: url(../../static/images/order-today-bg.svg) no-repeat top left;
+  background-size: cover;
+  max-width: 1110px;
+  text-align: center;
+  margin: auto;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+.order-today-image__wraper:before {
+  content: "experience";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  height: 124px;
+  
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 124px;
+  line-height: 124px;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: #CFE6F9;
+  mix-blend-mode: multiply;
+  opacity: 0.5;
+  z-index: -1;
+}
+.order-today-image--title {
+  margin-bottom: 30px;
+}
+.order-today-image__wraper .contact-no {
+  margin-bottom: 15px;
+  max-width: 160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.order-today-image__wraper .contact-email {
+  margin-bottom: 30px;
+}
+.order-today-image__wraper .contact-no,
+.order-today-image__wraper .contact-email {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.order-today-image__wraper .contact-no img,
+.order-today-image__wraper .contact-email img { 
+  width: auto;
+}
+.order-today-image__wraper .btn {
+  padding: 0;
+  max-width: 150px;
+}
+@media (min-width: 360px) {
+  .order-today-image__wraper  .contact-no {
+    max-width: 190px;
+  }
+}
+@media (min-width: 576px) {
+  .order-today-image__wraper {
+    padding: 30px 40px;
+    margin-bottom: 40px;
+  }
+  .order-today-image__wraper  .contact-no {
+    max-width: 100%;
+  }
+ 
+  .order-today-image__wraper .btn {
+    max-width: 200px;
+  }
+}
+@media (min-width: 768px) {
+  .order-today-image__wraper {
+    padding:30px 40px;
+    margin-bottom: 50px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+  .order-today-image__left {
+    max-width: 70%;
+  }
+}
+@media (min-width: 992px) {
+  .order-today-image__wraper {
+    padding: 40px 50px;
+    margin-bottom: 70px;
+  }
+  .order-today-image__wraper .order-today--title {
+    font-size: 36px;
+    line-height: 113%;
+    margin-bottom: 25px;
+    max-width: 430px;
+  }
+  .order-today-image__wraper .btn {
+    max-width: 205px;
+  }
+}
+@media (min-width: 1200px) {
+  .order-today-image__wraper .contact-no,
+  .order-today-image__wraper .contact-email {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 1366px) {
+  .order-today-image__wraper {
+    padding: 55px 70px;
+    margin-bottom: 130px;
+  }
+  .order-today-image__wraper .order-today {
+    padding-top: 34px;
+  }
+}
+
+
+

@@ -1,0 +1,117 @@
+@media (min-width: 1200px) { 
+  .registered-company .container {
+    width: 1140px;
+  }
+}
+
+.registered-company {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.registered-company--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+  color: #1E266D;
+  margin-bottom: 30px;
+}
+.registered-company__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+.registered-company__list--item {
+  margin-bottom: 10px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  max-width: 150px;
+  height: auto;
+}
+.safari .registered-company__list--item {
+  height: auto;
+}
+.safari .registered-company__list .swiper-container {
+  height: 126px;
+}
+.registered-company__list-icon {
+  display: inline-block;
+  margin: auto;
+}
+.registered-company__list-icon img {
+  display: inline-block;
+  width: auto;
+}
+.btn-sample {
+  background-color: #00DAA6;
+  background-image: linear-gradient(to right, #00DAA6, #00B3DA, #00B3DA, #5071df);
+  border-radius: 6px;
+  font-style: normal;
+  font-weight: 500; 
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #FFFFFF; 
+  padding: 15px 35px;  
+}
+.btn-sample:hover {
+  color: #FFFFFF;
+}
+
+.registered-company__list .swiper-slide {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+@media (min-width: 768px) { 
+  .registered-company {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .registered-company__list {
+    flex-wrap: nowrap;
+    margin-bottom: 50px;
+  }
+  .registered-company--title {
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 1em;
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 992px) { 
+  .registered-company {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .registered-company__list--item {
+    margin-bottom: 0px;
+    max-width: 250px;
+  }
+  .registered-company__list {
+    margin-bottom: 70px;
+  }
+  .btn-sample {
+    font-size: 18px;
+    line-height: 18px;
+    padding: 21px 42px;  
+  }
+}
+@media (min-width: 1440px) {  
+  .registered-company {
+    padding-top: 115px;
+    padding-bottom: 105px;
+  }
+  .registered-company__list {
+    margin-bottom: 83px;
+  }
+  .registered-company--title {
+    margin-bottom: 60px;
+  }
+}

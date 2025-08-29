@@ -1,0 +1,246 @@
+.rewriting {
+	position: relative;
+	padding: 40px 0;
+}
+
+.rewriting__dots {
+	position: absolute;
+	top: -48px;
+	right: 64px;
+}
+
+.rewriting__slidetext {
+	position: absolute;
+	top: 362px;
+	left: 0;
+}
+
+.rewriting__header {
+	margin: 0 0 16px;
+}
+
+.rewriting__header > .container {
+	max-width: 1192px;
+}
+
+.rewriting__header--wrapper {
+	text-align: center;
+}
+
+.rewriting__header--wrapper .title {
+    font-weight: bold;
+    font-size: 32px;
+    text-align: center;
+    text-transform: capitalize;
+    color: #1E266D;
+    line-height: 1.05em;
+    margin: 0 0 16px;
+}
+
+.rewriting__header--wrapper p {
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5em;
+    color: #0E2A72;
+    margin-bottom: 18px;
+}
+
+.rewriting__header--wrapper p:last-child {
+	margin-bottom: 0;
+}
+
+.rewriting__half--content > .container {
+	max-width: 1326px;
+}
+
+.rewriting__half--content-box__image {
+	text-align: center;
+}
+
+.rewriting__half--content-box__image img {
+	display: inline-block;
+}
+
+.rewriting__half--content-box {
+    margin: 16px 0 26px;
+}
+
+.rewriting__half--content-box h2 {
+    font-weight: 500;
+    font-size: 26px;
+    color: #1E266D;
+    line-height: 1.5em;
+    margin: 0 0 14px;
+}
+
+.rewriting__half--content-box p {
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5em;
+    color: #0E2A72;
+    margin-bottom: 18px;
+}
+
+.rewriting__half--content-box p:last-child {
+	margin-bottom: 0;
+}
+
+
+.rewriting__item > .container > .row > [class*="col-"] {
+	margin-bottom: 20px;
+}
+
+.rewriting__item--wrapper {
+	background: #CFE6F9;
+	border-radius: 16px;
+	padding: 40px 15px;;
+}
+
+.rewriting__item--wrapper-image {
+	width: 60px;
+	float: left;
+}
+
+.rewriting__item--wrapper h4 {
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 1.35em;
+	color: #1E266D;
+	margin: 0;
+	float: left;
+	width: calc(100% - 60px);
+	padding-left: 16px;
+}
+
+.rewriting__item--button { 
+    text-align: center;
+    margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+	.rewriting {
+		padding: 60px 0;
+	}
+
+	.rewriting__header--wrapper .title {
+		font-size: 48px;
+		margin: 0 0 20px;
+	}
+
+	.rewriting__header--wrapper p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+
+	.rewriting__half--content-box {
+	    margin: 0px 0 48px;
+	}
+
+	.rewriting__half--content-box h2 {
+		font-size: 32px;
+		margin: 0 0 18px;
+	}
+
+	.rewriting__half--content-box p {
+		font-size: 18px;
+	}
+
+	.rewriting__item > .container > .row > [class*="col-"] {
+		-ms-flex: 50%;
+		flex: 50%;
+    max-width: 50%;
+    display: flex;
+    align-items: stretch;
+	}
+
+	.rewriting__item--wrapper {
+	    padding: 45px 28px;
+	}
+
+	.rewriting__item--wrapper h4 {
+		font-size: 20px;
+	}
+
+	.rewriting__item--button {
+	    margin-top: 32px;
+	}
+
+	
+	.rewriting__item--button .btn-green {
+		margin-left: 36px;
+	}
+}
+
+@media (min-width: 1025px) {
+	.rewriting {
+		padding: 80px 0 100px;
+	}
+
+	.rewriting__header--wrapper .title {
+	    font-size: 60px;
+	}
+
+	.rewriting__half--content-box {
+	    width: 100%;
+	    max-width: 714px;
+	    margin: 0px;
+	    padding: 72px 0 0;
+	}
+
+	.rewriting__half--content-box h2 {
+		font-size: 40px;
+		margin: 0 0 26px;
+	}
+
+	.rewriting__item {
+		margin-top: 14px;
+	}
+
+	.rewriting__item > .container > .row > [class*="col-"] {
+		-ms-flex: 20%;
+		flex: 20%;
+		max-width: 20%;
+	}
+
+	.rewriting__item--wrapper {
+	    padding: 56px 28px;
+	}
+
+	.rewriting__item--button {
+	    margin-top: 42px;
+	}
+
+	.rewriting__item--wrapper-image {
+	    width: 100%;
+	    float: none;
+	    margin-bottom: 20px;
+	}
+
+	.rewriting__item--wrapper h4 {
+	    font-size: 20px;
+	    float: none;
+	    width: 100%;
+	    padding-left: 0;
+	}
+}
+
+@media (min-width: 1700px) {
+  .rewriting__item > .container {
+    max-width: 1482px;
+  }
+  .rewriting__item > .container > .row > [class*="col-"] {
+		padding-left: 28px;
+		padding-right: 28px;
+	}
+}
+@media screen and (max-width: 767px) {
+  .rewriting__half--content-box {
+    text-align: center;
+  }
+}

@@ -1,0 +1,35 @@
+.wp-block-lazyblock-link-group {
+  padding: 16px 0 0;
+}
+.wp-block-lazyblock-link-group .btn {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 8px;
+  background-color: var(--border-blue1);
+  border-color: var(--border-blue1);
+  color: var(--header-color1);
+  border-radius: 16px;
+  padding: 10px 30px;
+  transition: all 0.4s ease;
+}
+.wp-block-lazyblock-link-group .btn:hover {
+  background: linear-gradient(195.15deg, var(--btn-grad5) -63.75%, var(--btn-grad6) 98.79%);
+  color: var(--white);
+}
+
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-link-group {
+    padding: 0;
+    margin-top: -35px;
+  }
+  .wp-block-lazyblock-link-group {
+    padding-bottom: 16px;
+  }
+  
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-link-group .btn {
+    font-size: 1.245rem;
+  }
+}

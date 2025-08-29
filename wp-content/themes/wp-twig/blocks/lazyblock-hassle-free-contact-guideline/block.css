@@ -1,0 +1,165 @@
+.contact_guideline--image {
+  text-align: center;
+}
+.contact_guideline--wrapper {
+  position: relative;
+  z-index: 10;
+}
+.contact-guideline {
+  position: relative;
+}
+.contact-guideline .section-title {
+  font-size: 1.125rem;
+  color: var(--header-color);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.contact_guideline_inner--wrapper {
+  position: relative;
+  padding: 0rem 0rem 0.3125rem;
+}
+.contact_guideline--title .guideline--title {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 113%;
+  color: var(--content-dark-blue);
+  margin-bottom: 2rem;
+}
+.contact_guideline--details {
+  margin-bottom: 1.875rem;
+}
+.guideline_inner--box .guideline_inner--title {
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 52px;
+  color: var(--content-dark-blue);
+  margin-bottom: 0;
+}
+.guideline_inner--box {
+  background: var(--white);
+  box-shadow: 10px 10px 30px rgba(218, 233, 242, 0.7);
+  border-radius: 18px;
+  padding: 1rem 2.0625rem 1rem;
+  position: relative;
+}
+.guide-desc {
+  max-height: 120px;
+  overflow-y: auto;
+}
+.guideline_inner--box p {
+  font-size: 16px;
+  line-height: 27px;
+  color: var(--content-dark-blue);
+  margin-bottom: 0;
+}
+.contact_guideline--details:nth-child(2) .guideline_inner--box .guideline_index {
+  background: #C779D0;
+}
+.contact_guideline--details:nth-child(3) .guideline_inner--box .guideline_index {
+  background: #689D2D;
+}
+.contact_guideline--details:nth-child(4) .guideline_inner--box .guideline_index {
+  background: #68CAAD;
+}
+.contact_guideline--details:nth-child(5) .guideline_inner--box .guideline_index {
+  background: #49A6DB;
+}
+.contact_guideline--details:nth-child(6) .guideline_inner--box .guideline_index {
+  background: #FF928F;
+}
+.guideline_index {
+  display: block;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  position: absolute;
+  top: -1rem;
+  left: -15px;
+}
+.guideline_index .guideline_number {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 136%;
+  color: var(--white);
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+@media screen and (min-width: 768px) {
+  .contact-guideline .section-title {
+    font-size: 1.56rem;
+    margin-bottom: 50px;
+  }
+}
+@media ( min-width: 1200px ) {
+  .guideline_inner--box {
+    max-width: 475px;
+  }
+  .contact_guideline--details {
+    position: absolute;
+    margin-bottom: 0;
+  }
+  .contact_guideline--details:nth-child(2) {
+    top: -3%;
+    left: 0rem;
+    right: 0rem;
+  }
+  .contact_guideline--details:nth-child(3) {
+    top: 11rem;
+    left: 20px;
+  }
+  .contact_guideline--details:nth-child(4) {
+    right: 90px;
+    top: -22%;
+  }
+  .contact_guideline--details:nth-child(5) {
+    left: 0rem;
+    right: 0rem;
+    bottom: 42%;
+  }
+  .contact_guideline--details:nth-child(6) {
+    bottom: 0;
+    right: 2%;
+  }
+  .contact_guideline--details:nth-child(5) .guideline_inner--box  {
+    margin-left: auto;
+    margin-right: 0;
+  } 
+  .guideline_index {
+    top: 1rem;
+    left: -25px;
+  }
+  .contact-guideline .container {
+    max-width: 1400px;
+  }
+  .contact-guideline .section-title {
+    font-size: 2rem;
+    margin-bottom: 170px;
+  }
+  .guideline_index .guideline_number {
+    font-size: 20px;
+  }
+  .guideline_inner--box p {
+    font-size: 18px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .contact-guideline {
+    background: url(../../static/images/cirlce-blue.svg), url(../../static/images/dots-image.svg);
+    background-repeat: no-repeat, no-repeat;
+    background-position: 98% 27%, 99% 155%;
+    padding-bottom: 30px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .contact-guideline .section-title {
+    font-size: 2.5rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  .contact_guideline--image img {
+    max-width: 70%;
+  }
+}

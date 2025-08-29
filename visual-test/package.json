@@ -1,0 +1,14 @@
+{
+  "name": "visual-test",
+  "version": "1.0.0",
+  "description": "Visual Test",
+  "scripts": {
+    "snapshot": "export PERCY_TOKEN=e0709fcb75508b94207662c834a0be68d4b845434668a650cbebe4980d46fa71 && npx percy exec -- node snapshots.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@percy/script": "^1.1.0"
+  }
+}

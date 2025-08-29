@@ -1,0 +1,28 @@
+.latest_blogs--wrapper {
+  padding-bottom: 9.78875rem;
+}
+.latest_blog--heading {
+  margin-bottom: 1.875rem;
+}
+.latest_blog--heading .home_v1--title {
+  margin-bottom: 2.9375rem;
+}
+.latest_blog--heading .btn-home-v1 {
+  background: #174FA2;
+}
+.latest_blog--heading .btn-home-v1:hover {
+  color: var(--white);
+  background: var(--hover-color);
+}
+.latest_blog--cards {
+  border: 1px solid #CFE6F9;
+  border-radius: 20px;
+  background: var(--white);
+  margin-bottom: 1.875rem;
+}
+.blog_card--details {
+  padding: 3.8125rem 2.0625rem 3.125rem;
+}
+.blog_card--details .date_schedule {
+
+}

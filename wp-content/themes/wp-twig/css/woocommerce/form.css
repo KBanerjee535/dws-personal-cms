@@ -1,0 +1,70 @@
+.woocommerce form .form-row label{
+  font-size: 16px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: var(--header-color1);
+}
+.woocommerce form .form-row .input-text,
+.woocommerce form .form-row textarea,
+.woocommerce .select2-container--default .select2-selection--single {
+  background: #FCFCFC;
+  border: 1px solid #A2C6E4;
+  box-shadow: 10px 10px 30px rgb(218 233 242 / 25%);
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 16px;
+  height: auto;
+}
+.woocommerce-account .password-input{
+  width: 100%;
+}
+.woocommerce form .form-row input.input-text:-webkit-autofill,
+.woocommerce form .form-row input.input-text:-webkit-autofill:hover,
+.woocommerce form .form-row input.input-text:-webkit-autofill:focus,
+.woocommerce form .form-row input.input-text:-webkit-autofill:active{
+  border: 1px solid #A2C6E4;
+  -webkit-text-fill-color: #000;
+  -webkit-box-shadow: 0 0 0px 1000px #fff inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+.woocommerce form .form-row {
+  margin-bottom: 15px;
+}
+.woocommerce form .form-row-first,
+.woocommerce form .form-row-last{
+  width: 100%;
+}
+.woocommerce .select2-container .select2-selection--single .select2-selection__rendered{
+  padding: 0;
+  line-height: normal;
+}
+.woocommerce .select2-container--default .select2-selection--single .select2-selection__arrow{
+  height: auto;
+  top: 50%;
+  right: 14px;
+  width: auto;
+  transform: translateY(-50%);
+}
+@media ( min-width: 768px ) {
+  .woocommerce .select2-container--default .select2-selection--single .select2-selection__arrow{
+    right: 18px;
+  }
+}
+
+@media ( min-width: 1440px ) {
+  .woocommerce form .form-row label{ 
+    font-size: 18px;
+  }
+  .woocommerce form .form-row .input-text, 
+  .woocommerce form .form-row textarea,
+  .woocommerce .select2-container--default .select2-selection--single{
+    padding: 14px 18px;
+    font-size: 18px;
+  }
+  .woocommerce form .form-row {
+    margin-bottom: 20px;
+  }
+  .woocommerce .select2-container--default .select2-selection--single .select2-selection__arrow{
+    right: 20px;
+  }
+}

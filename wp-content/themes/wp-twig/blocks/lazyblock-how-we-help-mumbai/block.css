@@ -1,0 +1,142 @@
+.how-we-help__mumbai {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+  text-align: center;
+}
+.how-we-help__mumbai .heading {
+  color: var(--header-color);
+  font-weight: 700;
+  font-size: 1.325rem;
+  text-transform: capitalize;
+}
+.how-we-help__mumbai .desc {
+  color: var(--content-dark-blue);
+  margin: 0 auto;
+  max-width: 1110px;
+}
+.how-we-help__mumbai .item-box {
+  background: var(--box-bg14);
+  border-radius: 16px;
+  padding: 35px 25px;
+  margin: 20px 0;
+  transition: all 0.5s ease;
+}
+.how-we-help__mumbai .item-box:hover {
+  background: var(--box-hover-bg1);
+}
+.how-we-help__mumbai .item-title {
+  color: var(--content-dark-blue);
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+.how-we-help__mumbai  .item-detail {
+  color: var(--content-dark-blue);
+}
+.how-we-help__mumbai .before-image,
+.how-we-help__mumbai .dots,
+.how-we-help__mumbai .circle__3d {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .how-we-help__mumbai {
+    padding: 50px 0;
+  }
+  .how-we-help__mumbai .item-desc {
+    text-align: left;
+    flex: 1 1 70%;
+    -webkit-box: 1 1 70%;
+      -moz-box: 1 1 70%;
+      -webkit-flex: 1 1 70%;
+      -ms-flex: 1 1 70%;
+    max-width: 70%;
+  }
+  .how-we-help__mumbai .item-icon {
+    flex: 1 1 30%;
+    -webkit-box: 1 1 30%;
+      -moz-box: 1 1 30%;
+      -webkit-flex: 1 1 30%;
+      -ms-flex: 1 1 30%;
+    max-width: 30%;
+    text-align: right;
+  }
+  .how-we-help__mumbai .item-box {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    -webkit-box-pack: justify;
+    -moz-box-pack: justify;
+    -ms-flex-pack: justify;
+  }
+  .how-we-help__mumbai .list-items {
+    justify-content: center;
+    -webkit-box-pack: center;
+    -moz-box-pack: center;
+    -ms-flex-pack: center;
+    margin-top: 30px;
+  }
+  .how-we-help__mumbai .heading {
+    font-size: 2.75rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .how-we-help__mumbai {
+    padding: 90px 0;
+  }
+  .how-we-help__mumbai .item-box {
+    margin-bottom: 50px;
+  }
+  .how-we-help__mumbai .item-title {
+    font-size: 1.625rem;
+  }
+  .how-we-help__mumbai  .item-detail {
+    font-size: 1.125rem;
+  }
+  .how-we-help__mumbai .heading {
+    font-size: 3rem;
+  }
+  .how-we-help__mumbai .desc {
+    font-size: 1.125rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .how-we-help__mumbai {
+    position: relative;
+  }
+  .how-we-help__mumbai .before-image {
+    position: absolute;
+    top: 10%;
+    left: 2%;
+    display: block;
+    z-index: 0;
+  }
+  .how-we-help__mumbai .dots {
+    position: absolute;
+    bottom: 10%;
+    right: 0;
+    opacity: 0.5;
+    z-index: 0;
+    display: block;
+  }
+  .how-we-help__mumbai .circle__3d {
+    position: absolute;
+    top: -9%;
+    right: 10%;
+    display: block;
+    z-index: 0;
+  }
+  .how-we-help__mumbai .container {
+    position: inherit;
+    z-index: 1;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .how-we-help__mumbai .heading {
+    font-size: 3.75rem;
+  }
+  .how-we-help__mumbai .container {
+    max-width: 1300px;
+  }
+}

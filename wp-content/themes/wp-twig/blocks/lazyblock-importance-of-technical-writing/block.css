@@ -1,0 +1,188 @@
+.technical-writing {
+	position: relative;
+	background: linear-gradient(180deg, rgba(207, 230, 249, 0.5) 0%, rgba(207, 230, 249, 0) 78.93%);
+	padding: 40px 0;
+}
+
+
+.technical-writing__text {
+	position: absolute;
+	top: 226px;
+	right: 4px;
+}
+
+.technical-writing__header {
+	text-align: center;
+}
+
+.technical-writing__header h1 {
+	font-weight: bold;
+	font-size: 32px;
+	line-height: 1.5em!important;
+	text-align: center;
+	text-transform: capitalize;
+	color: #1E266D;
+}
+
+.technical-writing__header p {
+	padding: 0px; 
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: #0E2A72;
+	margin-top: 20px;
+}
+
+.technical-writing__half {
+	margin: 35px auto 0;
+	width: 100%;
+	max-width: 1284px;
+}
+
+.technical-writing__half--image {
+	margin-bottom: 40px;
+	text-align: center;
+}
+
+.technical-writing__half--image img {
+	display: inline-block;
+}
+
+.technical-writing__half--content {
+	width: 100%;
+	max-width: 500px;
+	margin: 0 auto 0 auto;
+}
+
+.technical-writing__half--content-box {
+	background: #D0F7FF;
+	margin-bottom: 30px;
+	padding: 20px 15px;
+}
+
+.technical-writing__half--content-box:last-child {
+	margin-bottom: 0;
+}
+
+.technical-writing__half--content-box__image-card {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.technical-writing__half--content-box__image-card img {
+	display: inline-block;
+}
+
+.technical-writing__half--content-box__content-card {
+	text-align: center;
+}
+
+.technical-writing__half--content-box__content-card p {
+	font-weight: 500;
+	color: #1E266D;
+	line-height: 1.3em;
+	font-size: 18px;
+}
+
+.technical-writing__footer {
+	margin-top: 30px;
+	text-align: center;
+}
+
+.technical-writing__footer p {
+	padding: 0px; 
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: #0E2A72;
+	margin-bottom: 18px;
+}
+
+.technical-writing__footer p:last-child {
+	margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+	.technical-writing__footer p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+	
+	.technical-writing {
+		padding: 60px 0 50px;
+	}
+
+	.technical-writing__header h1 {
+		font-size: 48px;
+	}
+
+	.technical-writing__header p {
+		font-size: 18px;
+	}
+}
+
+@media (min-width: 1025px) {
+	.technical-writing {
+		padding: 115px 0 80px;
+	}
+
+	.technical-writing__header h1 {
+		font-size: 60px;
+	}
+
+	.technical-writing__half--image {
+		text-align: left;
+		margin: 0;
+	}
+
+	.technical-writing__half--content {
+	    margin: 0 0 0 auto;
+	}
+
+	.technical-writing__half--content-box__image-card {
+		-ms-flex: 0 0 29%;
+		flex: 0 0 29%;
+		max-width: 29%;
+		margin: 0;
+		align-self: center;
+	}
+
+	.technical-writing__half--content-box__content-card {
+		text-align: left;
+		-ms-flex: 0 0 71%;
+		flex: 0 0 71%;
+		max-width: 71%;
+		align-self: center;
+		padding: 0 62px 0 10px;
+	}
+
+	.technical-writing__half--content-box {
+		display: -ms-flexbox;
+		display: flex;
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+		padding: 44px 0;
+	}
+
+	.technical-writing__half--content-box__content-card p {
+		font-size: 20px;
+	}
+
+	.technical-writing__footer {
+	    margin-top: 52px;
+	}
+
+	.technical-writing__header p {
+	    margin-top: 26px;
+	}
+}
+
+@media (min-width: 1700px) {
+  .technical-writing > .container {
+    max-width: 1499px;
+  }
+}

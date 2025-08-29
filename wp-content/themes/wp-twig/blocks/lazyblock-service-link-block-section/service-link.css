@@ -1,0 +1,65 @@
+.wp-block-lazyblock-service-link-block-section {
+  background: var(--content-bg-lighten);
+}
+.link-title {
+  font-weight: 400;
+  font-size: 1rem;
+  transition: all 0.4s ease;
+}
+.link-title a {
+  color: var(--header-color1);
+}
+.link-title:hover {
+  font-weight: 700;
+}
+.seo-article-writing .service-link-box img{
+  width: 75px;
+  max-width: 100px;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-service-link-block-section {
+    padding: 26px 0 58px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .link-title {
+    font-size: 1.145rem;
+  }
+  .wp-block-lazyblock-service-link-block-section {
+    padding: 42px 0 58px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .seo-article-writing .service-link-box img {
+    width: 90px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-service-link-block-section {
+    padding: 66px 0 87px;
+  }
+  .link-title {
+    font-size: 1.245rem;
+  }
+  .wp-block-lazyblock-service-link-block-section .container {
+    max-width: 1500px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .seo-article-writing .service-link-box img {
+    width: 100px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .wp-block-lazyblock-link-group .btn br {
+    display: none;
+  }
+}
+@media screen and (max-width: 767px) {
+  .service-link-box {
+    padding-top: 0 !important;
+  }
+  .link-title a br {
+    display: none;
+  }
+}

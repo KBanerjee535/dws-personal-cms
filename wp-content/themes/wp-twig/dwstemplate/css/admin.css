@@ -1,0 +1,110 @@
+table.wp-list-table.widefat.fixed.striped.table-view-list.users .row-actions .edit,table.wp-list-table.widefat.fixed.striped.table-view-list.users .row-actions .view,table.wp-list-table.widefat.fixed.striped.table-view-list.users .row-actions .resetpassword{
+    display: none;
+    padding: 10px 0;
+}
+.pagination li{
+display:inline-block;
+padding:10px
+}
+.pagination li.active{
+background: #2271b1;
+}
+
+.pagination li.active a{    color:#fff!important;
+}
+.action-block {
+    padding-bottom: 30px;
+}
+span.dashicons.dashicons-admin-page {
+    cursor: pointer;
+}
+.job-listing-table td>input[type=checkbox] {
+    margin-top: 0;
+    position: absolute;
+    left: 11px;
+    opacity: 0;
+}
+.ui-datepicker .ui-datepicker-prev,.ui-datepicker .ui-datepicker-next{background-color:#fff;}
+
+.ui-datepicker .ui-datepicker-prev span:before{
+content: "\f341";
+ font-family: "dashicons";
+}
+
+ul.pagination {
+    float: right;
+}
+.success-message {
+    color: green;
+    font-size: 15px;
+    padding-top: 11px;
+}
+.quiz-email-form {
+  width: 100%;
+  max-width: 300px;
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  margin: 20px auto;
+  padding: 30px 30px 40px;
+}
+.quiz-email-form .section-title {
+  text-align: center;
+  font-size: 22px;
+  line-height: 1.2;
+  margin: 0 0 25px;
+}
+.quiz-email-form label {
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+}
+.quiz-email-form .form-control {
+  width: 100%;
+  display: block;
+}
+.quiz-email-form form p {
+  margin-top: 5px;
+  font-style: italic;
+  font-size: 14px;
+}
+.quiz-email-form input[type="submit"] {
+  font-size: 14px;
+  line-height: 1.2;
+  background: #007cba;
+  border: 1px solid #007cba;
+  border-radius: 3px;
+  color: #fff;
+  margin: 25px 0 15px auto;
+  padding: 6px 20px;
+  box-shadow: 0 1px 0 rgb(120 200 230 / 50%) inset, 0 1px 0 rgb(0 0 0 / 15%);
+  cursor: pointer;
+  display: inherit;
+}
+.quiz-email-form input[type="submit"]:hover {
+  background: #0071a1;
+  border-color: #0071a1;
+}
+.quiz-email-form select.form-control {
+  margin-bottom: 10px;
+}
+.quiz-email-form .quizforms {
+  font-size: 14px;
+}
+.quiz-email-form .success-message {
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #0d8306;
+}
+.quiz-email-form .error-message {
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #dc3232;
+}
+/* #toplevel_page_c4wp-settings{display:none;} */
+.pw-weak + tr {
+  display:none;
+}

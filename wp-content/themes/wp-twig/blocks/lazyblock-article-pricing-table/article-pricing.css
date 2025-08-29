@@ -1,0 +1,181 @@
+.wp-block-lazyblock-article-pricing-table {
+  padding: 16px 0;
+}
+.wp-block-lazyblock-article-pricing-table .section-title {
+  font-weight: 700;
+  font-size: 2.241rem;
+  color: var(--header-color1);
+}
+.wp-block-lazyblock-article-pricing-table .pricing-box {
+  padding: 38px 5px 29px 42px;
+  background: var(--content-bg-lighten1);
+  border-radius: 19px;
+  margin: 0 0 16px;
+  transition: all 0.4s ease;
+}
+.wp-block-lazyblock-article-pricing-table .price-text {
+  font-weight: 700;
+  color: var(--header-color1);
+  position: relative;
+  padding-left: 16px;
+}
+.wp-block-lazyblock-article-pricing-table .currency {
+  font-size: 0.996rem;
+  display: inline-block;
+  position: absolute;
+  top: 16px;
+  left: 0;
+}
+.wp-block-lazyblock-article-pricing-table .price {
+  font-size: 1.992em;
+  display: inline-block;
+}
+.wp-block-lazyblock-article-pricing-table .box-title {
+  font-weight: 700;
+  font-size: 1.145rem;
+  color: var(--header-color1);
+}
+.wp-block-lazyblock-article-pricing-table .desc {
+  font-size: 0.996rem;
+  color: var(--header-color1);
+  margin-bottom: 0;
+}
+.wp-block-lazyblock-article-pricing-table .btn {
+  font-size: 0.996rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  border: 2px solid var(--header-color1);
+  border-radius: 5px;
+  margin: 32px 0;
+  padding: 10px 26px;
+}
+.wp-block-lazyblock-article-pricing-table .btn:hover {
+  background: var(--header-color1);
+  color: var(--white);
+}
+.wp-block-lazyblock-article-pricing-table .box-caption {
+  font-size: 0.996rem;
+  color: var(--header-color1);
+}
+.wp-block-lazyblock-article-pricing-table .box-caption svg {
+  margin-right: 5px;
+}
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .pricing-box {
+  background: linear-gradient(180deg, var(--bg-grad1) 0%, var(--bg-grad2) 106.69%);;
+}
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .price-text,
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .box-title,
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .desc,
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .box-caption {
+  color: var(--white);
+}
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .btn {
+  background: var(--white);
+  border-color: var(--white);
+}
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .box-caption svg path {
+  stroke: var(--white) !important;
+}
+.wp-block-lazyblock-article-pricing-table .pricing-col:nth-child(2) .btn:hover {
+  color: var(--white);
+  background: transparent;
+}
+.wp-block-lazyblock-article-pricing-table .pricing-box:hover {
+  box-shadow: 0px 13px 18px rgba(52, 62, 154, 0.5);
+  transform: translateY(-20px);
+}
+.wp-block-lazyblock-article-pricing-table .after-img {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-article-pricing-table {
+    padding: 32px 0;
+  }
+  .wp-block-lazyblock-article-pricing-table .section-title {
+    margin-top: 52px;
+  }
+  .wp-block-lazyblock-article-pricing-table .price {
+    font-size: 2.739rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-article-pricing-table .container {
+    position: relative;
+    z-index: 1;
+  }
+  .wp-block-lazyblock-article-pricing-table {
+    position: relative;
+  }
+  .wp-block-lazyblock-article-pricing-table .after-img {
+    text-align: right;
+    position: absolute;
+    right: 0;
+    top: 32px;
+    z-index: 0;
+    display: block;
+  }
+  .wp-block-lazyblock-article-pricing-table .after-img img {
+    max-width: 68%;
+  }
+  .wp-block-lazyblock-article-pricing-table .section-title {
+    font-size: 2.49rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .box-title {
+    font-size: 1.295rem;
+  }
+  .wp-block-lazyblock-article-pricing-table {
+    padding: 40px 0 60px;
+  }
+  .wp-block-lazyblock-article-pricing-table .currency {
+    font-size: 1.496rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .price {
+    font-size: 4.739rem;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-article-pricing-table {
+    padding: 78px 0 160px;
+  }
+  .wp-block-lazyblock-article-pricing-table .container {
+    max-width: 1550px;
+  }
+  .wp-block-lazyblock-article-pricing-table .section-title {
+    font-size: 3.735rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .pricing-box {
+    padding: 54px 20px 45px 58px;
+  }
+  .wp-block-lazyblock-article-pricing-table .price {
+    font-size: 5.985rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .currency {
+    font-size: 2.092rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .box-title {
+    font-size: 1.618rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .desc {
+    font-size: 1.12rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .btn {
+    font-size: 1.12rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .box-caption {
+    font-size: 1.12rem;
+  }
+  .wp-block-lazyblock-article-pricing-table .price-text {
+    padding-left: 24px;
+  }
+  .wp-block-lazyblock-article-pricing-table .after-img img {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .wp-block-lazyblock-article-pricing-table .section-title {
+    text-align: center;
+  }
+  .wp-block-lazyblock-article-pricing-table .section-title br {
+    display: none;
+  }
+}

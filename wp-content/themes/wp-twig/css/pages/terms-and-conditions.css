@@ -1,0 +1,449 @@
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.terms-and-conditions {
+  background: var(--light-bg1);
+}
+
+@media screen and (min-width: 1680px) { 
+  .terms-and-conditions .container {
+    max-width: 1520px;
+  }
+  .terms-and-conditions-banner .container, 
+  .navbar .container {
+    max-width: 1678px;
+  }
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+.terms-and-conditions-banner .banner-img {
+  margin-bottom: 20px;
+}
+.terms-and-conditions-banner .banner-content {
+  text-transform: capitalize;
+}
+.terms-and-conditions-banner {
+  margin-bottom: 50px;
+}
+
+@media screen and (min-width: 768px)  {
+  .terms-and-conditions-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+  .terms-and-conditions-banner {
+    margin-bottom: 70px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .terms-and-conditions-banner {
+    padding-bottom: 65px;
+    margin-bottom: 100px;
+  }
+  .terms-and-conditions-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .terms-and-conditions-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: 0px;
+  }
+  .terms-and-conditions-banner .banner-img {
+    left: 160px;
+    top: 0px;
+    max-width: 450px;
+  }
+  .terms-and-conditions-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .terms-and-conditions-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .terms-and-conditions-banner {
+    position: relative;
+    z-index: 0;
+  }
+  .terms-and-conditions-banner:after {
+      content: "";
+      background: url(../../../static/images/banner-dots.svg) no-repeat 0 0;
+      background-size: auto;
+      position: absolute;
+      right: 0;
+      top: -80px;
+      height: 252px;
+      width: 146px;
+      z-index: -1;
+      bottom: 0;
+      margin: auto;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .terms-and-conditions-banner {
+    margin-bottom: 130px;
+  }
+  .terms-and-conditions-banner .row {
+    max-height: 358px;
+  } 
+  .terms-and-conditions-banner .banner-img {
+    left: 160px;
+    top: -42px;
+    max-width: 663px;
+  }
+  .terms-and-conditions-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 710px;
+    letter-spacing: 0;
+    position: relative;
+    left: -35px;
+  }
+  .terms-and-conditions-banner .banner-title {
+    max-width: 530px;
+    line-height: 61px;
+    margin-bottom: 54px;
+  }
+  .terms-and-conditions-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 0px;
+    line-height: 61px;
+    margin-bottom: 54px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .terms-and-conditions-banner .banner-content {
+    margin-top: 40px;
+    letter-spacing: -1px;
+  }
+  .terms-and-conditions-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+/* ---------------------
+Reuse Section: page info
+--------------------- */
+.terms-and-conditions .page-info {
+  margin-bottom: 40px;
+}
+.terms-and-conditions .page-info .title {
+  margin-bottom: 12px;
+  text-transform: capitalize;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.terms-and-conditions .page-info .details {
+  max-width: 94%;
+  margin-bottom: 27px;
+}
+.terms-and-conditions .page-info .details:nth-last-of-type(1) {
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .terms-and-conditions .page-info {
+    margin-bottom: 50px;
+  }
+  .terms-and-conditions .page-info .title {
+    font-size: 2rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .terms-and-conditions .page-info {
+    margin-bottom: 70px;
+  }
+  .terms-and-conditions .page-info .title {
+    font-size: 3rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .terms-and-conditions .page-info {
+    position: relative;
+    z-index: 0;
+  }
+  .terms-and-conditions .page-info:after {
+    content: "";
+    background: url(../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    top: 254px;
+    right: -158px;
+    height: 190px;
+    width: 575;
+    z-index: -1;
+    transform: rotate(90deg);
+    opacity: 0.5;
+  }
+ 
+  .terms-and-conditions-list .list-item {
+    padding-left: 60px;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .terms-and-conditions .page-info {
+    margin-bottom: 90px;
+  }
+  .terms-and-conditions .page-info .title {
+    font-size: 3.75rem;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .terms-and-conditions .page-info {
+    margin-bottom: 114px;
+  }
+}
+
+/* Column Count 2 - cc2 */
+
+.cc2 .qa-block--title {
+  font-weight: bold;
+  font-size: 26px;
+  line-height: 130%;
+  color: #01196F;
+  margin-bottom: 24px;
+}
+.cc2 .qa-block__item {
+  margin-bottom: 33px;
+}
+@media (min-width: 768px) {
+  .cc2 .qa-block .row {
+    column-count: 2;
+    display: block;
+    column-gap: 0;
+  }
+  .cc2 .qa-block .qa-block__item {
+    padding: 0 15px;
+  }
+}
+/* --------------------------------------
+Reuse Section: Purpose, Revision, Placing
+-------------------------------------- */
+.purpose-revision-placing {
+  margin-bottom: 30px;
+}
+.purpose-revision-placing .qa-block__item:nth-last-of-type(2) {
+  margin-bottom: 50px;
+}
+@media (min-width: 768px) {
+  .purpose-revision-placing {
+    margin-bottom: 57px;
+  }
+}
+
+/* ------------------------------
+ Article Rewrite Rights Rejection
+------------------------------ */
+.article-rewrite-rights-rejection-poster .container {
+  position: relative;
+}
+.article-rewrite-rights-rejection-poster .section-image { 
+  margin-bottom: 30px;
+}
+.article-rewrite-rights-rejection-poster .section-image img {
+  width: 463px;
+}
+.article-rewrite-rights-rejection .qa-block__item:nth-of-type(1) {
+  margin-bottom: 70px;
+}
+.article-rewrite-rights-rejection .qa-block__item:nth-of-type(2) {
+  margin-bottom: 42px;
+}
+.article-rewrite-rights-rejection .qa-block__item:nth-of-type(3) {
+  margin-bottom: 42px;
+}
+@media (min-width: 768px) {
+  .article-rewrite-rights-rejection .qa-block__item:nth-last-of-type(1) {
+    margin-bottom: 400px;
+  }
+  .article-rewrite-rights-rejection-poster .section-image { 
+    margin-bottom: 0px;
+  }
+  .article-rewrite-rights-rejection-poster .section-image {
+    display: inline-block;
+    position: absolute;
+    bottom: 90px;
+    width: 50%;
+    right: 0;
+    text-align: center;
+  }
+  .article-rewrite-rights-rejection-poster {
+    margin-bottom: 50px;
+  }
+}
+@media (min-width: 992px) {
+  .article-rewrite-rights-rejection-poster .section-image {
+    bottom: 0;
+  }
+}
+@media (min-width: 1366px) { 
+  .article-rewrite-rights-rejection .qa-block__item:nth-of-type(3) {
+    margin-bottom: 80px;
+  }
+}
+@media (min-width: 1680px) {
+  .article-rewrite-rights-rejection {
+    margin-bottom: 90px;
+  }
+  .article-rewrite-rights-rejection-poster .section-image {
+    bottom: 107px;
+    right: 42px;
+    width: 50%;
+  }
+  .article-rewrite-rights-rejection .qa-block__item:nth-last-of-type(1) {
+    margin-bottom: 400px;
+  }
+}
+
+/* ------------------------------
+Copyright and trademark protection
+------------------------------ */
+.copyright-trademark {
+  text-align: center;
+}
+.copyright-trademark .page-info .details {
+  width: 100%;
+  max-width: 100%;
+}
+
+.copyright-trademark .page-info:after {
+  display: none;
+}
+.copyright-trademark  .page-info {
+  margin-bottom: 40px;
+}
+@media (min-width: 1366px) {
+  .copyright-trademark .page-info {
+    margin-bottom: 60px;
+  }
+}
+@media (min-width: 1440px) {
+  .copyright-trademark {
+    position: relative;
+    z-index: 0;
+  }
+  .copyright-trademark:after {
+    content: "";
+    background: url(../../../../uploads/2021/02/triangle.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    top: -188px;
+    right: -6px;
+    height: 1000px;
+    width: 680px;
+    z-index: -1;
+  }
+}
+@media (min-width: 768px) { 
+  .copyright-trademark-list .qa-block__item:nth-of-type(2) {
+    margin-bottom: 100px;
+  }
+}
+@media (min-width: 1200px) {  
+  .copyright-trademark-list .qa-block__item:nth-of-type(2) {
+    margin-bottom: 130px;
+  }
+  .copyright-trademark-list {
+    margin-bottom: 50px;
+  }
+}
+@media (min-width: 1680px) { 
+  .copyright-trademark-list .qa-block__item:nth-of-type(2) {
+    margin-bottom: 100px;
+  }
+  .copyright-trademark  .page-info {
+    margin-bottom: 80px;
+  }
+  .copyright-trademark-list {
+    margin-bottom: 20px;
+  }
+}
+
+
+
+/* -----------------------
+ Communication with author
+----------------------- */
+.communication-with-author {
+  margin-bottom: 50px;
+}
+.communication-with-author .dws-poster {
+  text-align: center;
+}
+.communication-with-author .dws-poster img {
+  max-width: 100%;
+  width: 420px;
+}
+@media (min-width: 768px) { 
+  .communication-with-author {
+    margin-bottom: 70px;
+  }
+}
+@media (min-width: 992px) { 
+  .communication-with-author {
+    margin-bottom: 90px;
+  }
+  .communication-with-author .dws-solution__wraper {
+    display: flex;
+  }
+  .communication-with-author .dws-solution__left,
+  .communication-with-author .dws-solution__right {
+    width: 50%;
+    padding: 0 15px;
+  }
+}
+@media (min-width: 1200px) { 
+  .communication-with-author {
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 1366px) { 
+  .communication-with-author {
+    margin-bottom: 100px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .communication-with-author {
+    position: relative;
+    z-index: 0;
+  }
+  .communication-with-author:after {
+    content: "";
+    background: url(../../../../uploads/2020/11/dots-img3.svg) no-repeat 0 0 transparent;
+    background-size: auto;
+    position: absolute;
+    top: -50px;
+    bottom: 0;
+    left: -51px;
+    margin: auto;
+    height: 380px;
+    width: 490px;
+    z-index: -1;
+    transform: rotate(-90deg);
+    right: auto;
+    margin-left: 0;
+  }
+}
+@media (min-width: 1680px) { 
+  .communication-with-author {
+    margin-bottom: 20px;
+  }
+  .communication-with-author .dws-poster img {
+    width: 530px;
+    position: relative;
+    left: -64px;
+    top: -4px;
+  }
+  .communication-with-author .dws-solution--title {
+    margin-top: 61px;
+    margin-bottom: 30px;
+  }
+}

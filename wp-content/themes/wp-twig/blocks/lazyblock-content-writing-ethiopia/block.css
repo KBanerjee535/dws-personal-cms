@@ -1,0 +1,56 @@
+.content-writing-ethopia {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+}
+.content-writing-ethopia .section-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.content-writing-ethopia .quote-tagline {
+  background: url(../../static/images/colon-im.svg) no-repeat top left;
+  padding-left: 45px;
+  background-size: 35px;
+  color: var(--header-color);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+@media screen and (min-width: 768px) {
+  .content-writing-ethopia .section-title {
+    font-size: 2rem;
+  }
+  .content-writing-ethopia {
+    padding: 50px 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .content-writing-ethopia .section-title {
+    font-size: 2.75rem;
+    margin-bottom: 50px;
+  }
+  .content-writing-ethopia .quote-tagline {
+    font-size: 1.625rem;
+    background-size: 178px;
+    padding-left: 190px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+  }
+  .content-writing-ethopia .details p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .content-writing-ethopia {
+    padding: 100px 0;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .content-writing-ethopia .section-title {
+    font-size: 3.75rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  .content-writing-ethopia .section-title br,
+  .content-writing-ethopia .quote-tagline br {
+    display: none;
+  }
+}

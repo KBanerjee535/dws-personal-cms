@@ -1,0 +1,331 @@
+.free-content {
+  background: var(--light-bg1);
+}
+/* banner */
+@media screen and (min-width: 768px) {
+  .banner-bottom-0 {
+    padding-bottom: 0;
+  }
+  .wp-block-lazyblock-about-banner .banner-content {
+    padding-left: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    margin-bottom: 30px;
+    line-height: 1.1;
+  }
+}
+/* company service block */
+.free-content .company-service-block {
+  margin-bottom: 0;
+}
+.free-content .service-jumbotron {
+  background: none;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+.free-content .service-jumbotron .company-service-block--title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.free-content .company-service-details p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--content-dark-blue);
+}
+.free-content .content-area .wpcf7-text {
+  color: var(--black1);
+  width: 100%;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0.5px solid var(--border-black);
+  border-radius: 0px;
+  background: transparent;
+}
+.free-content .content-area .wpcf7-text:focus,
+.free-content .content-area .wpcf7-select:focus,
+.free-content .content-area .wpcf7-submit:focus,
+.free-content .content-area .wpcf7-textarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+.free-content .content-area .wpcf7-select {
+  color: var(--black1);
+  width: 100%;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0.5px solid var(--border-black);
+  border-radius: 0px;
+  padding-bottom: 10px;
+  background: transparent;
+  background-image: url('../../static/images/drop-Vector.svg');
+  background-repeat: no-repeat;
+  background-position: 100% 5px;
+  -moz-appearance: none;
+  -webkit-appearance:none;
+  appearance: none;
+}
+.free-content .content-area .wpcf7-textarea{
+  color: var(--black1);
+  width: 100%;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0.5px solid var(--border-black);
+  border-radius: 0px;
+  background: transparent;
+  height: 100px;
+  resize: none;
+}
+.free-content .content-area .textarea-label{
+  margin-top: 1rem;
+}
+.free-content .content-area .your-textarea{
+  display: block;
+}
+.free-content .content-area .category {
+  width: 100%;
+  display: block;
+}
+.free-content .content-area label {
+  color: var(--black1);
+  font-size: 0.85rem;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.free-content .content-area label span {
+  color: var(--pink);
+}
+.free-content .content-area .wpcf7-submit {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--btn-grad3, #00b3dA), var(--btn-grad4, #00daa6) 51%, var(--btn-grad3, #00b3dA)) var(--x, 0)/ 200%;
+  border-radius: 6px;
+  padding: 15px 30px;
+  margin-top: 25px;
+  border: none;
+  display: inline-block;
+  transition: all 0.4s ease;
+}
+.free-content .content-area .wpcf7-submit:hover {
+  --x: 100%;
+  color: var(--white);
+}
+.free-content .content-area .wpcf7-not-valid-tip {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 27px;
+}
+.free-content .content-area .wpcf7 form.invalid .wpcf7-response-output, 
+.free-content .content-area .wpcf7 form.unaccepted .wpcf7-response-output {
+  border-color: #174FA2;
+}
+@media screen and (min-width: 768px) {
+  .free-content .service-jumbotron .company-service-block--title {
+    font-size: 2.2rem;
+  }
+  .free-content .service-jumbotron {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .free-content .service-jumbotron {
+    align-items: flex-start;
+  }
+  .free-content .service-jumbotron .company-service-block--title {
+    max-width: 35%;
+  }
+  .free-content .service-jumbotron .company-service-details {
+    max-width: 65%;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .free-content .service-jumbotron .company-service-block--title {
+    font-size: 3rem;
+  }
+  .free-content .company-service-details p {
+    font-size: 1.125rem;
+  }
+  .free-content .service-jumbotron {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .free-content .content-area label {
+    font-size: 1.125rem;
+    margin-bottom: 25px;
+  }
+  .free-content .content-area .wpcf7-submit {
+    font-size: 1.25rem;
+    padding-left: 70px;
+    padding-right: 70px;
+    margin: 40px 0 20px; 
+  }
+}
+@media screen and (min-width: 1700px) {
+  .free-content .service-jumbotron .company-service-block--title {
+    font-size: 3.75rem;
+  }
+  .free-content .service-jumbotron {
+    padding-top: 130px;
+    width: 1473px;
+  }
+}
+/* sample-form-content */
+.sample-form-content .before-image {
+  display: none;
+}
+.sample-form-content .content-image {
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  .sample-form-content .content-image {
+    order: 2;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .sample-form-content .image-with-content {
+    position: relative;
+  }
+  .sample-form-content .before-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .sample-form-content .container {
+    max-width: 1473px;
+  }
+}
+/* website speak itself section */
+.free-content .speak-itself__website-speak {
+  display: none;
+}
+.free-content .speak-itself {
+  background: transparent;
+}
+@media screen and (min-width: 768px) {
+  .free-content .speak-itself {
+    padding-bottom: 10px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .free-content .speak-itself {
+    padding: 20px 0;
+  }
+}
+/* service-4 Product Description */
+.free-content .product__essential {
+  display: none;
+}
+.free-content .product__slide-image {
+  display: none !important;
+}
+.free-content .product__description--cta-content h1 {
+  font-size: 32px;
+  text-transform: none;
+  font-weight: 500;
+}
+.free-content .product__description--cta-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+.free-content .product__dots-image {
+  top: 80%;
+}
+.free-content .product__ball-image {
+  top: 0;
+}
+@media screen and (min-width: 768px) {
+  .free-content .product__description--cta-content h1 {
+    font-size: 40px;
+  }
+  .free-content .product__description--cta-content p {
+    font-size: 18px;
+    font-style: normal;
+  }
+  .free-content .product__description--cta-content__link a {
+    font-size: 16px;
+  }
+  .free-content .product__description--cta-content {
+    padding: 40px 35px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .free-content .product__description--cta-content h3 {
+    font-size: 26px;
+  }
+  .free-content .product__description--cta-content__link a {
+    font-size: 20px;
+  }
+  .free-content .product__description--cta-content {
+    padding: 60px 45px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .free-content .product__description--cta-content__link a {
+    font-size: 26px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .free-content .product__description--cta-content h3 {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 389px) {
+  .free-content .product__description--cta-content__link a:last-child {
+    font-size: 13px;
+  }
+}
+/* technical writing services */
+.free-content .technical-service .technical-service__slide-text,
+.free-content .technical-service__dotted {
+  display: none !important;
+}
+.free-content .technical-service__header,
+.free-content .technical-service__banner,
+.free-content .technical-service .btn  {
+  display: none;
+}
+.free-content .technical-service__content--info h3 {
+  font-size: 1.234rem;
+  font-weight: 700;
+  color: var(--header-color);
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.free-content .technical-service__content--button {
+  margin-top: 0;
+}
+.free-content .technical-service__content--info {
+  margin-bottom: 20px;
+}
+.free-content .technical-service {
+  padding-bottom: 0;
+}
+@media screen and (min-width: 1200px) {
+  .free-content .technical-service__content--info h3 {
+    font-size: 1.625rem;
+  }
+  .free-content .technical-service {
+    padding-bottom: 60px;
+  }
+}
+/* website why choose us section */
+.free-content .choose-us__header,
+.free-content .choose-us__column {
+  display: none;
+}
+.free-content .choose-us__footer {
+  padding-top: 0;
+}

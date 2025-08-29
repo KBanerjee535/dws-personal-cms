@@ -1,0 +1,12 @@
+{% if comment.approved %}
+<div class="blog-comment media mb-4 {{comment.comment_type}}" id="blog-comment-{{comment.ID}}">
+	<img class="rounded-circle" src="{{comment.author.avatar}}" alt="rounded circle">
+	<div class="media-body">
+		<h5 class="mt-0 comment-author">
+			{{comment.author.name}}
+			
+		</h5>
+		<div class="comment-desc">{{comment.comment_content|wpautop}}</div>
+	</div>
+</div>
+{% endif %}

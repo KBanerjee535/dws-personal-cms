@@ -1,0 +1,42 @@
+
+/* banner */
+
+.service-page-6 .portfolio-banner--poster img {
+  width: 40%;
+}
+@media screen and (min-width: 768px) {
+  .service-page-6 .portfolio-banner--poster img {
+    width: 77%;
+  }
+  .service-page-6 .portfolio-banner{
+    align-items: center;
+  }
+}
+@media screen and (min-width: 992px) {
+  .service-page-6 .portfolio-banner{
+    padding-top: 12rem;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 1199px) {
+  .service-page-6 .portfolio-banner--poster img {
+    width: 60%;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .service-page-6 .portfolio-banner {
+    padding-top: 11rem;
+    padding-bottom: 4rem;
+  }
+  
+}
+
+/* link block section  */
+
+@media (min-width: 1680px) {
+  .service-page-6 .portfolio-banner .banner-title {
+    margin-top: 0;
+  }
+}
+
+

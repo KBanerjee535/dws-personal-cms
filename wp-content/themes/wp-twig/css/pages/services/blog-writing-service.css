@@ -1,0 +1,35 @@
+/* Banner */
+@media screen and (min-width: 1199px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 40px;
+    margin-bottom: 32px;
+  }
+  .wp-block-lazyblock-about-banner {
+    padding-bottom: 40px;
+    padding-top: 150px;
+  }
+  .wp-block-lazyblock-about-banner img {
+    max-width: 461px;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 50px;
+  }
+  .wp-block-lazyblock-about-banner img {
+    max-width: 506px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .wp-block-lazyblock-about-banner img {
+    max-width: 555px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .wp-block-lazyblock-about-banner img {
+    max-width: 712px;
+  }
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 60px;
+  }
+}

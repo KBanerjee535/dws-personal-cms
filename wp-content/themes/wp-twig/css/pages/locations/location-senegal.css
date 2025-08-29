@@ -1,0 +1,428 @@
+.location-senegal .media-content .btn-row {
+  display: none;
+}
+
+.location-senegal .choose-us__footer--box{
+  display: none;
+}
+
+.location-senegal .whatblog__content h4, .location-senegal .whatblog__content--button, .pune-website-content .whatblog__triangle {
+  display: none;
+}
+.location-senegal {
+  background: var(--light-bg1);
+}
+@media screen and (min-width: 1366px) {
+  .location-senegal .header-social {
+    display: block !important;
+    left: 13px;
+    top: 206px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-senegal .header-social {
+    top: 246px;
+  }
+}
+/* banner */
+.location-senegal .wp-block-lazyblock-about-banner {
+  text-align: center;
+}
+.location-senegal .wp-block-lazyblock-about-banner img {
+  max-width: 70%;
+}
+@media screen and (min-width: 1200px) {
+  .location-senegal .wp-block-lazyblock-about-banner {
+    padding-top: 150px;
+    padding-bottom: 40px;
+    position: relative;
+    z-index: 0;
+  }
+  .location-senegal .wp-block-lazyblock-about-banner:after {
+    content: "";
+    position: absolute;
+    background: url('../../../../../uploads/2021/01/inner-banner-bg-dots.svg') no-repeat 0 0;
+    background-size: auto;
+    width: 130px;
+    height: 252px;
+    top: 0;
+    right: 0;
+    padding-top: 4rem;
+    z-index: 1;
+    opacity: 1;
+    bottom: 0;
+    margin: auto;
+  }
+}
+
+/* industry slider */
+.location-senegal .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-senegal .home-industry__slider {
+  margin: 0rem;
+  background: var(--white);
+  padding: 2rem 0 1rem;
+}
+/* real stories real customer */
+.location-senegal .real-stories-real-customers .dws-bounce-ball {
+  display: none;
+}
+.location-senegal .real-stories-real-customers .avter-1 {
+  display: none;
+}
+.location-senegal .real-stories-real-customers .avter-2 {
+  right: auto;
+  left: -5%;
+}
+.location-senegal .real-stories-real-customers--title {
+  text-align: center;
+}
+.location-senegal .real-stories-real-customers {
+  padding-top: 30px;
+}
+.safari .location-senegal .real-stories-real-customers .swiper-container {
+  height: 482px;
+}
+@media screen and (min-width: 768px) {
+  .location-senegal .real-stories-real-customers {
+    padding: 50px 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-senegal .real-stories-real-customers {
+    padding: 100px 0;
+  }
+  .safari .location-senegal .real-stories-real-customers .swiper-container {
+    height: 412px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-senegal .real-stories-real-customers .bg-text-image {
+    top: -2%;
+    bottom: auto;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-senegal .real-stories-real-customers .avter-2 {
+    left: -10%;
+  }
+}
+/* registered at */
+.location-senegal .registered-company {
+  background-color: transparent;
+  padding-top: 0;
+}
+.location-senegal .registered-company .swiper-container {
+  height: 126px;
+}
+@media screen and (max-width: 767px) {
+  .location-senegal .registered-company {
+    padding-bottom: 25px;
+  }
+}
+/* check out our services images */
+.location-senegal .check-out-our-services-image--item {
+  flex-direction: column;
+}
+.location-senegal .check-out-our-services-image--item:after,
+.location-senegal .check-out-our-services-image:before,
+.location-senegal .check-out-our-services-image:after,
+.location-senegal .check-out-our-services-image .dws-bounce-ball,
+.location-senegal .check-out-our-services-image--watermark,
+.location-senegal .wp-block-lazyblock-check-out-our-services-image:after {
+  display: none;
+}
+.location-senegal .check-out-our-services-image {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+}
+.location-senegal .check-out-our-services-image--item-title {
+  text-align: center;
+}
+.location-senegal .check-out-our-services-image--item-title img {
+  max-width: 100%;
+}
+@media screen and (min-width: 768px) {
+  .location-senegal .check-out-our-services-image {
+    padding: 50px 0 0;
+  }
+  .location-senegal .check-out-our-services-image .btn-knowmore {
+    margin-top: 25px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-senegal .check-out-our-services-image {
+    padding-top: 100px;
+  }
+  .location-senegal .check-out-our-services-image .btn-knowmore {
+    margin-top: 55px;
+  }
+  
+}
+/* website content writing services */
+.location-senegal .content-writing__right-image-box img,
+.location-senegal .content-writing__left-image-box img {
+  width: 80%;
+}
+.location-senegal .content-writing__right-text--box-header {
+  padding-left: 0;
+  margin-top: 20px;
+}
+.location-senegal .content-writing__right-text--box-header:after,
+.location-senegal .content-writing .content-writing__slider--text {
+  display: none !important;
+}
+.location-senegal .content-writing__right-text--box h2 {
+  font-size: 1.32rem;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.location-senegal .content-writing {
+  padding-top: 0;
+}
+@media screen and (min-width: 768px) {
+  .location-senegal .content-writing__right-text--box h2 {
+    font-size: 2rem;
+  }
+  .location-senegal .content-writing__right-image-box img,
+  .location-senegal .content-writing__left-image-box img {
+    width: auto;
+  }
+}
+@media screen and (min-width: 992px) {
+  .location-senegal .content-writing__right-text-left-image .col-lg-5,
+  .location-senegal .content-writing__left-text-box {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+  .location-senegal .content-writing__right-text-left-image .col-lg-7,
+  .location-senegal .content-writing__right-image-box {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+  .location-senegal .content-writing__left-text-right-image {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+@media screen and (min-width: 1025px) {
+  .location-senegal .content-writing__right-image-box {
+    text-align: right;
+  }
+  .location-senegal .content-writing__left-text-box--wrapper {
+    padding-top: 0;
+    display: flex;
+    align-items: center;
+  }
+  .location-senegal .content-writing__left-text-right-image,
+  .location-senegal .content-writing__right-text-left-image .row {
+    display: flex;
+    align-items: center;
+  }
+  .location-senegal .content-writing__right-text--box-header {
+    margin-top: 30px;
+  }
+  .location-senegal .content-writing__right-text--box h2 {
+    font-size: 2.75rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-senegal .content-writing__right-text--box h2 {
+    font-size: 3rem;
+  }
+  .location-senegal .content-writing {
+    position: relative;
+  }
+  .location-senegal .content-writing:after {
+    content: '';
+    position: absolute;
+    bottom: -20%;
+    left: 0;
+    width: 217px;
+    height: 205px;
+    background: url('../../../static/images/dots1.png') no-repeat top left;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-senegal .content-writing__right-text--box h2 {
+    font-size: 3.75rem;
+  }
+  .location-senegal .content-writing__left-text-right-image:nth-child(odd) .content-writing__right-image-box {
+    max-width: 580px;
+    margin-right: auto;
+  }
+  .location-senegal .content-writing__left-image-box {
+    padding-left: 90px;
+  }
+  .location-senegal .content-writing__header--box {
+    max-width: 1160px;
+  }
+  .location-senegal .content-writing__header--box .section-title {
+    font-size: 60px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .location-senegal .content-writing {
+    text-align: center;
+  }
+  .location-senegal .content-writing img {
+    max-width: 48%;
+  }
+}
+/* button block */
+.after-content-writing {
+  padding: 25px 0;
+}
+.after-type-of-list {
+  padding-bottom: 25px;
+}
+@media screen and (min-width: 768px) {
+  .after-content-writing {
+    padding: 60px 0;
+  }
+  .after-type-of-list {
+    padding-bottom: 60px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .after-content-writing {
+    padding: 70px 0 110px;
+  }
+  .after-type-of-list {
+    padding-bottom: 100px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .after-content-writing {
+    padding: 110px 0 160px; 
+  }
+}
+/* what is blog */
+.location-senegal .whatblog__content .title {
+  font-weight: 500;
+}
+@media screen and (max-width: 767px) {
+  .location-senegal .whatblog__content .title {
+    font-size: 25px;
+  }
+}
+/* type of list */
+.location-senegal .type-of-list__item-wrapper {
+  transition: all 0.4s ease;
+}
+@media screen and (min-width: 1200px) {
+  .location-senegal .type-of-list__item-wrapper {
+    align-items: center;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .location-senegal .type-of-list__item {
+    padding: 15px 22px;
+  }
+}
+/* scope of senegal */
+.scope-of-senegal.scope-of-senegal-1 {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.23) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 25px;
+}
+.scope-of-senegal .image-with-content {
+  position: relative;
+  padding-bottom: 25px;
+}
+.scope-of-senegal .image-with-content .before-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 213px;
+  width: 213px;
+  overflow: hidden;
+}
+.scope-of-senegal-22.scope-of-senegal .image-with-content .before-image {
+  display: none;
+}
+.scope-of-senegal .content-area h2 {
+  font-size: 1.35rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--header-color);
+  margin-bottom: 20px;
+}
+.scope-of-senegal .content-image {
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .scope-of-senegal.scope-of-senegal-1 {
+    padding-top: 50px;
+  }
+  .scope-of-senegal .image-with-content {
+    padding-bottom: 50px;
+  }
+  .scope-of-senegal .image-with-content .content-image {
+    order: 2;
+    text-align: right;
+  }
+  .scope-of-senegal .content-area h2 {
+    font-size: 2rem;
+  }
+  .scope-of-senegal .image-with-content .row {
+    align-items: center;
+  }
+  .scope-of-senegal .content-image {
+    margin-bottom: 0px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .scope-of-senegal.scope-of-senegal-1 {
+    padding-top: 100px;
+  }
+  .scope-of-senegal .content-area h2 {
+    font-size: 2.75rem;
+    margin-bottom: 30px;
+  }
+  .scope-of-senegal .content-area p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .scope-of-senegal .image-with-content {
+    padding-bottom: 100px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .scope-of-senegal .content-area h2 {
+    font-size: 3.75rem;
+  }
+  .scope-of-senegal .image-with-content {
+    padding-bottom: 130px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .scope-of-senegal .content-image {
+    text-align: center;
+  }
+  .scope-of-senegal .content-image img {
+    max-width: 80%;
+  }
+}
+/* why choose us section */
+@media screen and (min-width: 1025px) {
+  .location-senegal .choose-us {
+    padding-bottom: 0;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-senegal .choose-us__header > .container {
+    max-width: 1492px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .location-senegal .choose-us__header--wrapper h1 {
+    font-size: 26px;
+  }
+  .location-senegal .choose-us__footer {
+    padding-top: 0;
+  }
+}

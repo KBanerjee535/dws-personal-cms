@@ -1,0 +1,13 @@
+.yekaterinburg-content .content-writing__left-text-box--wrapper {
+  flex-direction: column;
+}
+@media (min-width: 768px) {
+  .yekaterinburg-content .content-writing__left-text-box--wrapper {
+    padding: 25px 30px 40px;
+  }
+}
+@media (min-width: 1199px) {
+  .yekaterinburg-content .content-writing__left-text-box--wrapper {
+    padding: 0 10px 0 15px;
+  }
+}

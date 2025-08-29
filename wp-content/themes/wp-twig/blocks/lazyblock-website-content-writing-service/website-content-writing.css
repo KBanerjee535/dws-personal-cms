@@ -1,0 +1,219 @@
+
+.content-writing p {
+	padding: 0px; 
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: var(--content-dark-blue);
+	margin-bottom: 18px;
+}
+
+.content-writing p:last-child {
+	margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+	.content-writing p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+}
+.content-writing {
+	padding: 40px 0 20px;
+	position: relative;
+}
+
+.content-writing__header--box {
+	width: 100%;
+	max-width: 950px;
+	margin: 0 auto 40px;
+	text-align: center;
+}
+
+.content-writing__header--box h4 {
+	font-weight: bold;
+	font-size: 20px;
+	text-align: center;
+	text-transform: uppercase;
+	color: var(--header-color1);
+	margin: 0 0 10px;
+}
+
+.content-writing__header--box .section-title {
+	font-weight: bold;
+	font-size: 32px;
+	text-transform: capitalize;
+	color: var(--header-color1);
+	margin: 0 0 20px;
+}
+
+.content-writing__left-text-box--wrapper {
+	padding: 10px 15px 20px;
+}
+
+.content-writing__left-image-box {
+	margin-bottom: 20px;
+}
+.content-writing__right-text--box-header {
+	position: relative;
+	padding-left: 54px;
+}
+
+.content-writing__right-text--box-header:after {
+	content: "";
+	width: 35px;
+	height: 35px;
+	background: url(../../static/images/after-image.png) center center no-repeat transparent;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.content-writing__right-text--box-header h3 {
+	font-weight: bold;
+	font-size: 22px;
+	color: #1E266D;
+	line-height: 1.3em;
+	margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+	.content-writing {
+	    padding: 60px 0 20px;
+	}
+
+	.content-writing__header--box .section-title {
+		font-size: 48px;
+		margin: 0 0 32px;
+	}
+
+	.content-writing__right-text--box-header {
+		padding-left: 64px;
+	}
+
+	.content-writing__left-text-box--wrapper {
+	    padding: 10px 15px 40px;
+	}
+
+	.content-writing__left-image-box {
+	    margin-bottom: 40px;
+  }
+  
+}
+
+@media (min-width: 1025px) {
+	.content-writing {
+	    padding: 120px 0 20px;
+	}
+
+	.content-writing__header--box {
+	    margin: 0 auto 50px;
+	}
+
+	.content-writing__header--box h1 {
+		font-size: 60px;
+	}
+
+	.content-writing__right-text--box-header h3 {
+		font-size: 26px;
+		margin-bottom: 24px;
+	}
+
+	.content-writing__slider--text {
+		width: 211px;
+		height: 1193px;
+		position: absolute;
+		top: 0;
+		left: 0;
+	}
+
+	.content-writing__slider--text img {
+		width: 100%;
+		height: 100%;
+	}
+
+	.content-writing__left-text-box {
+		width: 50%;
+		float: left;
+	}
+
+	.content-writing__left-text-box--wrapper {
+		padding: 80px 10px 0px 15px;
+		width: 100%;
+		max-width: 724px;
+		margin: 0 0 0 auto;
+	}
+
+	.content-writing__right-image-box {
+		width: 50%;
+		float: left;
+	}
+
+	.content-writing__right-image-box img {
+		width: 100%;
+	}
+
+	.content-writing__right-text-left-image > .container {
+		max-width: 1592px;
+	}
+
+	.content-writing__right-text--box > p {
+		padding-left: 64px;
+	}
+
+	.content-writing__right-text--box-header {
+		margin-top: 84px;
+	}
+
+	.content-writing__right-text--box {
+		margin-top: 92px;
+	}
+
+	.content-writing__left-image-box img {
+		width: 100%;
+	}
+
+	.content-writing__left-image-box {
+      margin-bottom: 0px;
+      margin-top: 40px;
+  }
+  .content-writing__left-text-right-image:nth-child(odd) .content-writing__right-image-box {
+    float: right;
+  }
+  .content-writing__left-text-box--wrapper h4 {
+    padding-left: 0;
+  }
+  .content-writing__left-text-box--wrapper h4:after {
+    left: -54px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .content-writing__left-text-right-image,
+  .content-writing__right-text-left-image {
+    max-width: 1170px;
+    margin: auto;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .content-writing__left-text-right-image,
+  .content-writing__right-text-left-image {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .content-writing__left-text-box--wrapper {
+    text-align: center;
+  }
+  .content-writing__right-text--box {
+    text-align: center;
+  }
+  .content-writing__right-text--box-header {
+    padding-left: 0;
+  }
+  .content-writing__right-text--box-header:after {
+    background: none;
+  }
+}

@@ -1,0 +1,31 @@
+<article
+  id="tease-{{post.ID}}"
+  class="tease tease-{{post.post_type}} row align-items-center
+  {% if post.page_meta_gallery_image  %} post-format-gallary  {% endif %} article-content {{post.page_meta_unic_class}}" >
+
+
+  <div class="col-4">
+    <h2 class="h2">{{post.title}}</h2>
+      
+    {{post.content}}
+  </div>
+
+  {% if post.page_meta_gallery_image %}
+    <div class="col-md-8">
+      <div class="shape-graphics">
+        <div class="event-gallery swiper-container gallery-image-slider">
+          <div class="swiper-wrapper">
+            {% for image in post.page_meta_gallery_image %}
+              <div class="swiper-slide">
+                <div class="gallery-image-slider-box">
+                  <img data-src="{{image}}" src="{{image}}" alt="slider image"/>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+  {% endif %}
+  </div>
+</article>

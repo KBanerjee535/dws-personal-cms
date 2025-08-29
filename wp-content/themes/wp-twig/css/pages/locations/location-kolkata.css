@@ -1,0 +1,392 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-kolkata {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+ @media screen and (min-width: 768px)  {
+  .location-kolkata-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+ }
+@media screen and (min-width: 1366px)  {
+  .location-kolkata .header-social {
+    display: block;
+    left: 13px;
+    top: 246px;
+   }
+  .location-kolkata-banner {
+    padding-bottom: 65px;
+  }
+  .location-kolkata-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-kolkata-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+  }
+  .location-kolkata-banner .banner-img {
+    left: 140px;
+    top: -50px;
+    max-width: 480px;
+  }
+  .location-kolkata-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-kolkata-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-delhi .header-social {
+    top: 246px
+   }
+  .location-kolkata-banner .row {
+    max-height: 460px;
+  } 
+  .location-kolkata-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 650px;
+    letter-spacing: 0;
+    margin-top: -64px;
+    position: relative;
+    left: -105px;
+  }
+  .location-kolkata-banner .banner-img {
+    left: 137px;
+    top: -103px;
+    max-width: 690px;
+    max-height: 650px;
+  }
+  .location-kolkata-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-kolkata .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.location-kolkata .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-kolkata .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+
+
+/* -------------------
+Check Out Our Services
+------------------  */
+.location-kolkata .check-out-our-services-image {
+  padding-top: 50px;
+}
+.location-kolkata .check-out-our-services-image--item {
+  flex-direction: column;
+}
+@media  (min-width: 768px) {
+  .location-kolkata .check-out-our-services-image {
+    padding-top: 70px;
+  }
+}
+@media  (min-width: 992x) {
+  .location-kolkata .check-out-our-services-image {
+    padding-top: 90px;
+  }
+}
+@media  (min-width: 1344px) {
+  .location-kolkata .check-out-our-services-image {
+    padding-top: 110px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-kolkata .check-out-our-services-image {
+    position: relative;
+    z-index: 0;
+  }
+  .location-kolkata .check-out-our-services-image--watermark {
+    top: 25%;
+    bottom: auto;
+    max-width: 120px;
+    right: 0;
+  }
+  .location-kolkata .wp-block-lazyblock-check-out-our-services-image:after {
+    display: none;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-kolkata .check-out-our-services-image {
+    padding-top: 119px;
+  }
+  .location-kolkata .check-out-our-services-image--item-icon {
+    min-width: 190px;
+  }
+}
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-kolkata .prominent_companies-image--wrapper {
+  background: linear-gradient(180deg, rgba(208, 230, 249, 1) 0%, rgba(207, 230, 249, 0) 83.91%);
+  position: relative;
+} 
+.location-kolkata .prominent_companies-image--wrapper:before {
+  content: "";
+  /* background: url(../../static/images/checkout-dots.svg) no-repeat 0 0; */
+  background-size: auto;
+  position: absolute;
+  right: 130px;
+  top: -50px;
+  height: 555px;
+  width: 250px;
+  transform: rotate(90deg);
+  opacity: 0.6;
+} 
+@media (min-width: 1680px) { 
+  .location-kolkata .prominent_companies-image--wrapper .company-wrapper__after {
+    width: 295px;
+    height: 350px;
+    bottom: 95px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-kolkata .prominent_companies-image--wrapper {
+      padding: 109px 0 90px;
+  }
+  .location-kolkata .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+  .location-kolkata .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+  .location-kolkata .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -50px;
+  } 
+}
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service 
+-------------------------------------------------- */
+@media  (min-width: 1680px) {
+  .location-kolkata .location-wise-content-writing-service .container {
+    max-width: 1390px;
+  }
+}
+
+.location-kolkata .location-wise-content-writing-service__detailsbox {
+  margin-bottom: 20px;
+}
+.location-kolkata .location-wise-content-writing-service--subtitle {
+  max-width: 1295px;
+  margin: auto;
+  margin-bottom: 30px;
+ }
+
+
+@media  (min-width: 992px) {
+  .location-kolkata .location-wise-content-writing-service--subtitle {
+    margin-bottom: 30px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-kolkata .location-wise-content-writing-service  {
+    padding-top: 83px;
+  }
+  .location-kolkata .location-wise-content-writing-service__detailsbox {
+    justify-content: space-between;
+    margin-bottom: 25px;
+  }
+  .location-kolkata .location-wise-content-writing-service--title {
+    margin-bottom: 20px;
+  } 
+  .location-kolkata .location-wise-content-writing-service--subtitle {
+    margin-bottom: 50px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-kolkata .location-wise-content-writing-service {
+    padding-bottom: 40px;
+  }
+  .location-kolkata .location-wise-content-writing-service--subtitle {
+    margin-bottom: 60px;
+  }
+  .location-kolkata .location-wise-content-writing-service__poster {
+    top: -4px;
+    max-width: 367px;
+    max-height: 330px;
+    left: 27px;
+  }
+  .location-kolkata .score-percentage {
+    margin-bottom: 25px;
+  }
+  .location-kolkata .service-scoreboard-item {
+    margin-bottom: 67px;
+  }
+}
+
+/*  ---------------
+ Registered Company 
+----------------- */
+.location-kolkata  .registered-company {
+  background-color: transparent;
+}
+@media (min-width: 1680px) {
+  .location-kolkata  .registered-company {
+    padding-bottom: 95px;
+  }
+}
+
+/* why choose kolkata */
+@media screen and (min-width: 1440px) {
+  .why-choose-dws-kolkata .whychoose {
+    position: relative;
+  }
+  .why-choose-dws-kolkata .whychoose:before {
+    content: '';
+    position: absolute;
+    top: 80px;
+    left: 0;
+    background: url('../../../static/images/rectangle277.svg') no-repeat top left;
+    width: 556px;
+    height: 1021px;
+  }
+  .why-choose-dws-kolkata .whychoose:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 105%;
+    background: url('../../../static/images/reach-us.svg') no-repeat top right;
+    width: 106px;
+    height: 586px;
+  }
+}
+@media screen and (min-width: 1820px) {
+  .why-choose-dws-kolkata .whychoose:before {
+    top: 150px;
+  }
+}
+
+/* ------------ 
+ Footer control
+------------ */
+.location-kolkata .footer_top--wrapper {
+  padding-top: 50px;
+}
+
+@media (min-width: 768px) {
+  .location-kolkata .footer_top--wrapper {
+    padding-top: 175px;
+  }
+}
+@media (min-width: 768px) {
+  .location-kolkata .footer_top--wrapper {
+    padding-top: 190px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-kolkata .footer_top--wrapper {
+    padding-top: 205px;
+  }
+  .location-kolkata .contact_form--img .img-before {
+    left: -12rem;
+  }
+}
+
+
+/* bounce ball animation */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-kolkata .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+.location-kolkata .check-out-our-services-image .dws-bounce-ball {
+  display: none;
+}
+@media ( min-width: 1440px ) {
+  .location-kolkata .check-out-our-services-image .dws-bounce-ball {
+    width: 200px;
+    margin: auto;
+    position: absolute;
+    right: 145px;
+    bottom: -70px;
+    display: inline-block;
+  }
+  .location-kolkata .check-out-our-services-image .dws-bounce-ball svg {
+    width: 120px;
+  }
+  .location-kolkata .wp-block-lazyblock-contact-section-v1 {
+    bottom: -4.5rem;
+  }
+  .location-kolkata .whychoose {
+    padding-bottom: 0;
+  }
+}
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+ .btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 280px;
+  max-height: 100%;
+}
+/* Real stories from real customers */
+.avater {
+  display: none;
+}
+@media screen and (min-width: 1440px) {
+  .avater {
+    display: inline-block;
+  }
+}

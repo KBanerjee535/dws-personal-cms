@@ -1,0 +1,104 @@
+{% extends "base.twig" %}
+{% set site_wrapper_class = 'light-header' %}
+
+{% set page_specific_style_sheets = [
+  '/css/pages/events/events.css'
+]  %}
+
+{% set page_specific_scripts = [
+  '/static/scripts/events.js'
+]
+%}
+
+{% block content %}
+<section class="events-banner">
+<div class="container">
+  <div class="row banner-event">
+    <div class="col-12 col-md-6">
+    <div class="event-year">
+      <img src="{{site.link}}/wp-content/uploads/2021/03/triangle-image-events.svg" alt="triangle image" />
+    </div>
+    
+    <div class="events-banner-image-box-hidden">
+    <div class="events-banner-image-box">
+      <img src="{{event_banner_left_image.url}}" alt="event banner" />
+      <div class="events-banner-image-box-overlay">
+        <h2>{{event_banner_left_text}}</h2>
+      </div>
+      </div>
+      <div class="double-shape-image">
+        <img src="{{site.link}}/wp-content/uploads/2021/03/bgImg-doubleNoodle.svg" width="409" height="258" class="lazy" alt="doubleNoodle" />
+      </div>
+      <div class="double-dotted-shape-image">
+        <img src="{{site.link}}/wp-content/uploads/2021/03/dott-box.svg" width="253" height="148" class="lazy" alt="dott box" />
+      </div>
+      </div>
+  </div>
+
+  
+
+    <div class="col-12 col-md-6 banner-event-descriptions d-flex">
+      <div class="events-banner-right-box">
+        <div class="dotted-sky-image">
+          <img src="{{site.link}}/wp-content/uploads/2021/03/dottsky.svg" width="186" height="72" class="lazy" alt="dottsky" />
+        </div>
+        <h2>{{event_title}}</h2>
+        <p>{{event_content}}</p>
+        <a class="btn btn-green" href="{{event_button_url}}">{{event_button_text}}</a>
+      </div>
+    </div>
+  </div>
+  </div>
+  <div class="banner-right-image">
+    <img src="{{event_banner_image.url}}" width="589" height="308" class="lazy" alt="Image" />
+  </div>
+</section>
+
+  <section class="year-category">
+    <div class="container">
+      <div class="swiper-year-container year-category-slider">
+         <div class="swiper-wrapper">
+           {% for item in events_category %}
+             <div class="swiper-slide">
+               <div class="year-category-item">
+                <a class="{% if item == term_page.name %} active {% endif %}" href="{{ item.link }}">{{ item }}</a>
+               </div>
+             </div>
+           {% endfor %}
+         </div>
+         <div class="swiper-button-prev"></div>
+         <div class="swiper-button-next"></div>
+      </div>
+    </div>
+	</section>
+
+
+  <section class="all-events">
+  <div class="container">
+    <div class="page-title">
+      <h1>{{event_page_title}}</h1>
+    </div>
+  </div>
+  <img src="{{site.link}}/wp-content/uploads/2021/03/dot-verticle.png" alt="dot verticle" />
+    <div class="container">
+      <div class="row">
+        <div class="content-wrapper col-12">
+          {% for post in posts %}
+            {% include ['components/tease-'~post.post_type~'.twig', 'components/tease.twig'] %}
+          {% endfor %}
+
+          {% include 'components/pagination.twig' with { pagination: posts.pagination({show_all: false, mid_size: 3, end_size: 2}) } %}
+        </div>
+      </div>
+      <div class="flowers-graphics">
+        <img data-src="{{site.link}}/wp-content/uploads/2021/03/tree.png" width="228" height="409" class="lazy"  alt="tree" />
+      </div>
+      {# <div class="back-to-events">
+        <a class="btn btn-green" href="#">Back To All Events</a>
+      </div> #}
+    </section>
+		<!-- /content-wrapper -->
+	</div>
+
+{% endblock %}
+

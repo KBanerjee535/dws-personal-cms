@@ -1,0 +1,85 @@
+{% extends "base.twig" %}
+
+{% block content %}
+	<div class="content-wrapper">
+		<article class="post-type-{{ post.post_type }}" id="post-{{ post.ID }}">
+      <div class="single-post__banner">
+        <div class="container">
+          <h1 class="article-h1">{{ post.title }}</h1>
+          <p>{{ post.post_excerpt }}</p>
+			    <img src="{{ post.thumbnail.src|resize(10) }}" data-src="{{ post.thumbnail.src|resize(1200) }}" width="1200" height="760" class="lazy" alt="thumbnail">
+        </div>
+      </div>
+			<section class="article-content">
+       <div class="container">
+				<p class="blog-author">
+          <span class="categories">
+            {% for term in post.terms('category') %}
+              <a href="{{term.link}}">{{term.name}}</a>
+            {% endfor %}
+          </span>
+          <time datetime="{{ post.date|date('Y-m-d H:i:s') }}">{{ post.date }}</time>
+          <span class="comment">
+						<a href="{{post.link}}#comments">{{post.comment_count}} comments</a>
+					</span>
+        </p>
+
+				<div class="article-body">
+					{{post.content}}
+        </div>
+
+       </div>
+      </section>
+      <div class="single-social-share">
+        <div class="container">
+          <p>Share</p>
+          <ul class="social-links">
+            <li><a class="social-links__link social-links__link--facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ post.link|e('url') }}&t={{ post.title|e('url') }}" title="Share on Facebook" target="_blank">Facebook</a></li>
+            <li><a class="social-links__link social-links__link--twitter" href="https://twitter.com/intent/tweet?source={{ post.link|e('url') }}&text={{ post.title|e('url') }}:{{ post.link|e('url') }}" target="_blank" title="Tweet">Twitter</a></li>
+            <li><a class="social-links__link social-links__link--pinterest" href="https://www.pinterest.com/pin/create/button/?url={{ post.link  }}&media={{ post.thumbnail.src|e('url') }}&description={{ post.title|e('url') }}" target="_blank" title="Share on Pinterest">Pinterest</a></li>
+          </ul>
+          </div>
+        </div>
+      <div class="blog-page-links">
+       <div class="container">
+        <div class="row">
+         <div class="col-12 col-md-6 previous">
+          {% if post.prev %}
+              <a href="{{ post.prev.link }}" class="previous-page"><div class="post-desc"><span class="prev">Previous</span><span class="post-title">{{ post.prev.title }}</span></div><img src="{{ post.prev.thumbnail.src}}" width="100" height="100" alt="thumbnail"></a>
+          {% endif %}
+          </div>
+          <div class="col-12 col-md-6 next">
+            {% if post.next %}
+                <a href="{{ post.next.link }}" class="next-page"><div class="post-desc"><span class="next">Next</span><span class="post-title">{{ post.next.title }}</span></div><img src="{{ post.next.thumbnail.src}}" width="100" height="100" alt="thumbnail"></a>
+            {% endif %}
+          </div>
+        </div>
+        </div>
+      </div>
+
+			<!-- comment box -->
+			<section class="comment-box" id="comments">
+        <div class="container">
+        {% if post.comment_status == "closed" %}
+					<p> comments for this post are closed </p>
+				{% else %}
+				    <!-- comment form -->
+				    {% include "components/comment-form.twig" %}
+				{% endif %}
+
+				<!-- comments -->
+				<div class="comments">
+				  {% if post.comments %}
+              {% for cmt in post.comments %}
+                  {% if loop.index == 1 %}
+                      <h3>All comments </h3>
+                  {% endif %}
+                  {% include "components/comment.twig" with {comment:cmt} %}
+              {% endfor %}
+				    {% endif %}
+        </div>
+        </div>
+			</section>
+		</article>
+	</div><!-- /content-wrapper -->
+{% endblock %}

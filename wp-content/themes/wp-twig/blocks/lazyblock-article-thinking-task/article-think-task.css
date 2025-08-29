@@ -1,0 +1,217 @@
+.wp-block-lazyblock-article-thinking-task {
+  padding: 32px 0 0;
+  position: relative;
+}
+.wp-block-lazyblock-article-thinking-task .left-column {
+  background: var(--blue) url(../../static/images/blue-gradient.png) no-repeat 0 0;
+  background-size: cover;
+  border-radius: 16px;
+  padding: 37px 24px;
+}
+.wp-block-lazyblock-article-thinking-task .left-column .section-heading {
+  font-size: 1.245rem;
+  font-weight: 700;
+  color: var(--white);
+}
+.wp-block-lazyblock-article-thinking-task .left-column .section-desc p {
+  font-size: 0.996rem;
+  font-style: italic;
+  color: var(--white);
+}
+.wp-block-lazyblock-article-thinking-task .left-column .phone,
+.wp-block-lazyblock-article-thinking-task .left-column .email {
+  position: relative;
+  padding: 16px 0 16px 64px;
+}
+.wp-block-lazyblock-article-thinking-task .left-column .phone a,
+.wp-block-lazyblock-article-thinking-task .left-column .email a {
+  font-size: 1.046rem;
+  font-weight: 700;
+  color: var(--white);
+  word-wrap: break-word;
+}
+.wp-block-lazyblock-article-thinking-task .left-column .phone:before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  background: url(../../static/images/phone-redbg.svg) no-repeat 0 0;
+  width: 44px;
+  height: 44px;
+}
+.wp-block-lazyblock-article-thinking-task .left-column .email:before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  background: url(../../static/images/mail-redbg.svg) no-repeat 0 0;
+  width: 44px;
+  height: 44px;
+}
+.wp-block-lazyblock-article-thinking-task .right-column .section-heading {
+  font-size: 1.145rem;
+  font-weight: 500;
+  color: var(--header-color1);
+  margin: 32px 0 24px;
+}
+.wp-block-lazyblock-article-thinking-task .right-column .section-desc {
+  font-size: 0.996rem;
+  color: var(--header-color1);
+  margin: 32px 0;
+}
+.wp-block-lazyblock-article-thinking-task .task-box {
+  padding: 25px 30px;
+  background: var(--content-bg-lighten);
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: flex;
+}
+.wp-block-lazyblock-article-thinking-task .task-icon {
+  width: 40px;
+  display: inline-block;
+  margin-right: 30px;
+}
+.wp-block-lazyblock-article-thinking-task .task-title {
+  font-weight: 700;
+  font-size: 1.145rem;
+  color: var(--header-color1);
+  width: calc(100% - 75px);
+  display: inline-block;
+}
+.wp-block-lazyblock-article-thinking-task .circle {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-article-thinking-task .task-box {
+    height: calc(100% - 25px);
+    height: --webkit-calc(100% - 25px);
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .safari .wp-block-lazyblock-article-thinking-task .task-box {
+    max-height: 150px;
+    height: auto;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-desc p {
+    margin-bottom: 40px;
+  }
+
+  .wp-block-lazyblock-article-thinking-task {
+    padding: 56px 0 64px;
+  }
+  .wp-block-lazyblock-article-thinking-task .circle {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: block;
+  }
+  .wp-block-lazyblock-article-thinking-task .circle svg {
+    max-width: 80px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-icon {
+    margin-right: 8px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-icon svg {
+    max-width: 28px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-title {
+    font-size: 0.946rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-article-thinking-task .left-column .section-heading {
+    font-size: 2.49rem;
+    margin-bottom: 32px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-desc p {
+    font-size: 1.17rem;
+    margin-bottom: 56px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column {
+    padding: 48px 32px;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column {
+    padding-left: 60px;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column .section-heading {
+    font-size: 1.942rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column .section-desc {
+    margin-bottom: 48px;
+  }
+  .wp-block-lazyblock-article-thinking-task {
+    padding: 72px 0 80px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-box {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-icon {
+    margin-right: 30px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-icon svg {
+    max-width: 41px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-title {
+    font-size: 1.145rem;
+  }
+  
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-article-thinking-task .container {
+    max-width: 1400px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column {
+    padding: 80px 56px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-heading {
+    font-size: 3.735rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-desc p {
+    font-size: 1.369rem;
+    margin-bottom: 96px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .phone a,
+  .wp-block-lazyblock-article-thinking-task .left-column .email a {
+    font-size: 1.618rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column .section-heading {
+    font-size: 2.49rem;
+    margin-top: 80px;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column .section-desc {
+    font-size: 1.12rem;
+    margin-bottom: 70px;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-title {
+    font-size: 1.245rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .circle svg {
+    max-width: 134px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .wp-block-lazyblock-article-thinking-task .right-column .section-heading {
+    margin-bottom: 8px;
+  }
+  .wp-block-lazyblock-article-thinking-task .right-column .section-desc {
+    margin-top: 16px;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .phone a, 
+  .wp-block-lazyblock-article-thinking-task .left-column .email a {
+    font-size: 0.946rem;
+  }
+  .wp-block-lazyblock-article-thinking-task .left-column .section-heading br {
+    display: none;
+  }
+  .wp-block-lazyblock-article-thinking-task .task-title br {
+    display: none;
+  }
+}

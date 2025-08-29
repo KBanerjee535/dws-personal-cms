@@ -1,0 +1,1165 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.video-article {
+    width: 100%;
+    max-width: 1110px;
+    height: 0;
+    margin: 0 auto 40px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+    padding-bottom: 37.25%;
+}
+
+
+.video-article iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.site-wrapper.container {
+    max-width: unset;
+    width: 100%;
+}
+
+.events-banner {
+  background: #E4FCFC;
+  padding-top: 200px;
+  position: relative;
+  height: 736px;
+
+}
+
+.events-banner > .container {
+    max-width: unset;
+    padding-left: 100px;
+}
+
+.events-banner-image-box-hidden {
+    position: relative;
+    width: 100%;
+    max-width: 758px;
+    height: 577px;
+    padding-left: 99px;
+    margin-top: 42px;
+}
+
+.events-banner-image-box {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 16px solid #CFE6F9;
+    border-radius: 30px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.events-banner-image-box > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.events-banner-image-box-overlay  {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    padding: 50px 16px 28px 52px;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(54.17%, rgba(4, 17, 34, 0)), to(rgba(0, 15, 34, 0.87)));
+    background: -o-linear-gradient(top, rgba(4, 17, 34, 0) 54.17%, rgba(0, 15, 34, 0.87) 100%);
+    background: linear-gradient(180deg, rgba(4, 17, 34, 0) 54.17%, rgba(0, 15, 34, 0.87) 100%);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: flex-end;
+    color: #ffffff;
+}
+
+.events-banner-image-box-overlay h2  {
+    font-weight: 500;
+    font-size: 40px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.events-banner-right-box {
+    padding-top: 180px;;
+}
+
+.events-banner-right-box h2 {
+    font-weight: 800;
+    font-size: 60px;
+    text-transform: capitalize;
+    color: #1E266D;
+    margin: 0 0 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.events-banner-right-box p {
+    font-family: 'Rubik', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    margin: 0;
+}
+
+.events-banner-right-box .btn-green {
+    margin: 40px 0 0;
+    background: linear-gradient(91.22deg, #00DAA6 0.23%, #00B3DA 104.64%);
+}
+
+.events-banner-right-box .btn-green:hover {
+    background: linear-gradient(91.22deg, #00B3DA 104.64%, #00DAA6 0.23%);
+}
+
+.banner-right-image {
+    position: absolute;
+    bottom: -78px;
+    right: 0;
+}
+
+.event-year {
+    transform: rotate( -90deg);
+    margin: 0;
+    display: table;
+    position: absolute;
+    z-index:6;
+    left: -99px;
+    top: 266px;
+    width: auto;
+    height: auto;
+}
+
+.event-year h3 {
+    font-weight: 900;
+    font-size: 150px;
+    line-height: 0.63em;
+    letter-spacing: -0.015em;
+    color: #CFE6F9;
+    margin: 0;
+}
+
+.double-shape-image {
+    position: absolute;
+    top: -60px;
+    right: -120px;
+}
+
+.double-dotted-shape-image {
+    position: absolute;
+    bottom: 92px;
+    right: -130px;
+}
+
+.dotted-sky-image {
+    position: absolute;
+    top: 180px;
+    right: 82px;
+}
+
+.event-year > img {
+    transform: rotate( 90deg);
+    position: absolute;
+    top: -60px;
+    right: 6px;
+}
+
+.year-category {
+  padding-top: 130px;
+  padding-bottom: 44px;
+}
+
+.year-category-slider {
+    position: relative;
+    height: auto;
+    overflow: hidden;
+    padding: 35px 0;
+}
+.year-category-slider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 135px;
+    left: 135px;
+    border: 1px dashed #969BAB;
+}
+.year-category-slider .swiper-wrapper {
+    height: auto;
+}
+.year-category-slider .swiper-slide {
+    text-align: center;
+}
+.year-category-slider a{
+    font-size: 16px;
+    width: 75px;
+    height: 75px;
+    position: relative;
+    box-shadow: 0px 20px 40px rgb(38 5 5 / 0%);
+    z-index: 99;
+    border-radius: 50%;
+    text-align: center;
+    font-weight: 500;
+    color: #1e266d;
+    background: #fff;
+    border: 10px solid transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    margin: 0 auto;
+    transition: all .4s ease-in-out;
+}
+.year-category-item a:hover,
+.year-category-item a.active
+{
+    background: #86acfa;
+    border-color: #f4f4f4;
+    box-shadow: 0 20px 40px rgb(38 5 5 / 20%);
+    color: #fff;
+}
+.year-category-slider .swiper-button-next {
+    background-image: url(../../../static/images/next-arrow-active-svg-blue.svg);
+    background-color: #ECF0F6;
+    right: 0;
+}
+.year-category-slider .swiper-button-prev {
+    background-image: url(../../../static/images/prev-arrow-active-svg-blue.svg);
+    background-color: #ECF0F6;
+    left: 0;
+}
+.year-category-slider .swiper-button-prev.swiper-button-disabled {
+    background-image: url(../../../static/images/prev-arrow.svg);
+    background-color: rgba(255, 255, 255, 1);
+    left: 0;
+    opacity: 1;
+}
+.year-category-slider .swiper-button-next.swiper-button-disabled {
+    background-image: url(../../../static/images/next-arrow.svg); 
+    background-color: rgba(255, 255, 255, 1);
+    right: 0;
+    opacity: 1;
+}
+.year-category-slider .swiper-button-next,
+.year-category-slider .swiper-button-prev,
+.year-category-slider .swiper-button-prev.swiper-button-disabled,
+.year-category-slider .swiper-button-next.swiper-button-disabled {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    transform: translateY(-50%);
+    margin: 0;
+}
+.all-events .page-title h1{
+    font-weight: 800;
+    font-size: 28px;
+    text-transform: capitalize;
+    color: #1E266D;
+    margin: 0 0 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+.all-events article {
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+.shape-graphics {
+    display: table;
+    margin: 40px auto 0;
+}
+.back-to-events {
+    text-align: center;
+    position: relative;
+}
+@media screen and (min-width: 576px) {
+    .year-category-slider .swiper-button-next,
+    .year-category-slider .swiper-button-prev,
+    .year-category-slider .swiper-button-prev.swiper-button-disabled,
+    .year-category-slider .swiper-button-next.swiper-button-disabled {
+        width: 35px;
+        height: 35px;
+    }
+}
+@media screen and (min-width: 768px) {
+    .all-events .page-title h1 {
+        font-size: 34px;
+    }
+}
+@media screen and (min-width: 992px) {
+    .year-category-item a {
+        font-size: 18px;
+        width: 100px;
+        height: 100px;
+    }
+    .year-category-slider .swiper-button-next,
+    .year-category-slider .swiper-button-prev,
+    .year-category-slider .swiper-button-prev.swiper-button-disabled,
+    .year-category-slider .swiper-button-next.swiper-button-disabled {
+        width: 45px;
+        height: 45px;
+    }
+}
+@media screen and (min-width: 1199px) {
+    .year-category-item a {
+        font-size: 30px;
+        width: 125px;
+        height: 125px;
+    }
+    .all-events .page-title h1 {
+        font-size: 50px;
+    }
+    .year-category-slider {
+        padding: 54px 0;
+    }
+    .shape-graphics {
+        margin: 0 auto;
+    }
+    .all-events article {
+        padding-bottom: 100px;
+    }
+}
+@media screen and (min-width: 1680px) {
+    .year-category-item a{
+        width: 134px;
+        height: 134px;
+        font-size: 40px;
+    }
+    .all-events .page-title h1{
+        font-size: 60px;
+        margin: 0 0 10px;
+    }
+    .biswakarma-puja {
+        padding-top: 80px;
+    }
+    .year-category-slider {
+        padding: 50px 0;
+    }
+    .year-category-slider .swiper-button-next,
+    .year-category-slider .swiper-button-prev,
+    .year-category-slider .swiper-button-prev.swiper-button-disabled,
+    .year-category-slider .swiper-button-next.swiper-button-disabled {
+        width: 55px;
+        height: 55px;
+    }
+}
+
+.events-tag {
+  padding-top: 44px;
+  padding-bottom: 36px;
+}
+
+.events-tag > .container {
+    max-width: 1500px;
+}
+
+.events-tag-nav {
+    text-align: center;
+}
+
+.events-tag-nav a {
+    display: inline-block;
+    background: #CFE6F9;
+    border-radius: 10px;
+    padding: 10px 40px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 14px;
+    transition: all .4s ease-in-out;
+    color: #1E266D;
+    margin-bottom: 24px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.events-tag-nav a:hover,
+.events-tag-nav a.active {
+    background: #1E266D;
+    color: #ffffff;
+}
+
+.events-tag-nav a:last-child {
+    margin-right: 0;
+}
+
+.all-events article {
+    position: relative;
+}
+
+.all-events h2 {
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 1.13em;
+    font-family: 'Roboto', sans-serif;
+    color: #1E266D;
+    margin: 0 0 14px;
+}
+
+.all-events p {
+    font-weight: normal;
+    font-size: 18px;
+    color: #0E2A72;
+    font-family: 'Roboto', sans-serif;
+    margin: 0 0 16px;
+}
+
+.all-events article:not(.post-format-gallary) p {
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.all-events p:last-child {
+    margin-bottom: 0;
+}
+
+.gallery-image-slider {
+    width: 726px;
+    height: 590px;
+    margin: 0 auto 0 0;
+    padding: 0 0 32px;
+}
+
+.gallery-image-slider-box {
+    width: 100%;
+    height: 100%;
+    border: 10px solid #CFE6F9;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-image-slider-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-format-gallary:nth-child(odd) .gallery-image-slider {
+    margin: 0 0 0 auto;
+}
+
+.gallery-image-slider .swiper-pagination {
+    bottom: 0;
+}
+
+.gallery-image-slider .swiper-pagination-bullet {
+    width: 15px;
+    height: 15px;
+    opacity: 1;
+    background: #CFE6F9;
+    margin: 0!important;
+    margin-right: 14px!important;
+    outline: none;
+}
+
+.gallery-image-slider .swiper-pagination-bullet:last-child {
+    margin-right: 0px!important;
+}
+
+.gallery-image-slider .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: #1E266D;
+}
+
+.shape-graphics {
+    position: relative;
+}
+
+.post-format-gallary:nth-child(1) .shape-graphics::after {
+    display: none;
+}
+
+.post-format-gallary:nth-child(1) .shape-graphics::before {
+    display: none;
+}
+
+.independence-day.post-format-gallary .shape-graphics::after {
+    display: none;
+}
+
+.independence-day.post-format-gallary .shape-graphics::before {
+    display: none;
+}
+
+.lunch-dinner.post-format-gallary .shape-graphics::after {
+    display: none;
+}
+
+.biswakarma-puja.post-format-gallary .shape-graphics::before {
+    display: none;
+}
+
+.biswakarma-puja.post-format-gallary .shape-graphics::after {
+    display: none;
+}
+
+.all-events {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0 300px;
+}
+
+.flowers-graphics {
+    position: absolute;
+    bottom: -100px;
+    right: 0;
+}
+
+.all-events > img {
+    position: absolute;
+    top: 0;
+    right: 28px;
+}
+
+.durga-puja {
+    width: 100%;
+    max-width: 1476px;
+    margin: 0 auto;
+    padding: 0 0 200px;
+}
+
+.durga-puja::after {
+    display: none;
+}
+
+.independence-day {
+    width: 100%;
+    max-width: 1456px;
+    margin: 0 auto;
+    padding: 120px 0 150px;
+}
+
+.independence-day::after {
+  display: none;
+}
+
+
+.lunch-dinner::after {
+    display: none;
+}
+
+.lunch-dinner::before {
+    display: none;
+}
+
+.knowledge-sharing {
+    margin-top: 140px;
+}
+
+.knowledge-sharing::after {
+    display: none;
+}
+
+.knowledge-sharing::before {
+    display: none;
+}
+
+
+.biswakarma-puja::before {
+    display: none;
+}
+
+.biswakarma-puja::after {
+    display: none;
+}
+
+@media (min-width: 1025px) {
+  .post-format-gallary:nth-child(even) .col-4 {
+      order: 1
+  }
+}
+@media screen and (min-width: 1199px) {
+    .all-events {
+        padding: 0 0 300px;
+    }
+}
+@media (max-width: 1680px) {
+  .event-year h3 {
+    font-size: 90px;
+  }
+
+  .event-year > img {
+      top: -45px;
+      width: 32px;
+  }
+
+  .events-banner-image-box-hidden {
+    padding-left: 16px;
+  }
+
+  .banner-right-image img {
+      width: 400px;
+  }
+
+  .events-banner-right-box h2 {
+      font-size: 50px;
+  }
+
+  .events-banner-right-box p {
+      font-size: 22px;
+  }
+
+  .events-banner-right-box .btn-green {
+    margin: 18px 0 0;
+  }
+
+  .dotted-sky-image img {
+    width: 112px;
+  }
+
+  .year-category-item li a {
+      font-size: 26px;
+      margin-right: 124px;
+  }
+
+  .gallery-image-slider {
+    width: 560px;
+    height: 500px;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::before {
+      top: -84px;
+      left: 26%;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::after {
+      right: 484px;
+      width: 260px;
+      height: 286px;
+  }
+
+  .independence-day.post-format-gallary .shape-graphics::after {
+      left: 428px;
+      width: 246px;
+      height: 242px;
+  }
+
+  .lunch-dinner.post-format-gallary .shape-graphics::after {
+      bottom: 16px;
+      left: 443px;
+      width: 320px;
+      height: 290px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::before {
+    right: 342px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::after {
+      right: 500px;
+      width: 252px;
+      height: 310px;
+  }
+
+}
+
+@media (max-width: 1440px) {
+  .durga-puja::after {
+      left: -90px;
+      z-index: -9;
+  }
+
+  .independence-day::after {
+      right: -32px;
+      height: 866px;
+      z-index: -9;
+  }
+
+  .lunch-dinner::before {
+    top: 86px;
+  }
+
+  .lunch-dinner::after {
+      right: -65px;
+      z-index: -9;
+  }
+
+  .biswakarma-puja::before {
+      left: -58px;
+      width: 176px;
+      height: 770px;
+      z-index: -9;
+  }
+}
+
+@media (max-width: 1280px) {
+    .year-category-item li a {
+        margin-right: 90px;
+    }
+}
+
+@media (max-width: 1024px) {
+  .durga-puja::after,
+  .independence-day::after,
+  .lunch-dinner::before,
+  .lunch-dinner::after,
+  .biswakarma-puja::before {
+    display: none;
+  }
+
+  .events-banner-image-box-overlay h2 {
+      font-size: 30px;
+  }
+
+  .events-banner-right-box h2 {
+      font-size: 34px;
+  }
+
+  .events-banner-right-box p {
+    font-size: 18px;
+  }
+
+  .banner-right-image img {
+    width: 270px;
+  }
+
+  .banner-right-image {
+      bottom: -44px;
+  }
+
+  .event-year h3 {
+    font-size: 48px;
+  }
+
+  .events-banner-image-box-hidden {
+    padding-left: 0;
+    height: 508px;
+  }
+
+  .event-year {
+    left: -54px;
+  }
+
+  .event-year > img {
+      top: -24px;
+      width: 18px;
+  }
+
+  .events-banner {
+      padding-top: 200px;
+      height: 680px;
+  }
+
+  .double-shape-image {
+      top: -26px;
+      right: -76px;
+  }
+
+  .double-shape-image img {
+    width: 252px;
+  }
+
+  .dotted-sky-image {
+      top: 82px;
+      right: 28px;
+  }
+
+  .year-category-item li a {
+      font-size: 22px;
+      width: 120px;
+      height: 120px;
+      margin-right: 62px;
+  }
+
+  .year-category {
+    padding-top: 74px;
+    padding-bottom: 0;
+  }
+
+  .events-tag-nav a {
+      padding: 10px 30px;
+      font-size: 18px;
+  }
+
+  .all-events article [class*="col-"] {
+      -ms-flex: 0 0 100%;
+      flex: 0 0 100%;
+      max-width: 100%;
+  }
+
+  .all-events .content-wrapper.col-12 {
+      padding: 0;
+  }
+
+  .all-events {
+      padding: 0px 0 100px;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::before {
+      top: -50px;
+      right: 346px;
+     
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::after {
+      right: 498px;
+      width: 230px;
+      height: 240px;
+  }
+
+
+  .durga-puja .shape-graphics {
+      margin: 100px auto 0;
+  }
+
+  .durga-puja {
+      padding: 0 0 30px;
+  }
+
+  .independence-day {
+      padding: 30px 0 60px;
+  }
+
+  .independence-day .shape-graphics {
+      margin: 158px auto 0;
+  }
+
+  .knowledge-sharing::after,
+  .knowledge-sharing::before,
+  .biswakarma-puja::after {
+    display: none;
+  }
+
+  .lunch-dinner {
+      padding: 40px 0 60px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::before {
+      top: -42px;
+      width: 226px;
+      right: 400px;
+      height: 160px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::after {
+      width: 146px;
+      height: 185px;
+  }
+
+  .biswakarma-puja .shape-graphics {
+      margin: 78px auto 0;
+  }
+
+  .all-events h2 {
+    font-size: 32px;
+  }
+
+  .all-events p {
+    font-size: 16px;
+  }
+
+  .lunch-dinner.post-format-gallary .shape-graphics::after {
+      left: 429px;
+      width: 215px;
+      height: 210px;
+  }
+
+  .lunch-dinner .shape-graphics {
+      margin: 38px auto 0;
+  }
+
+  .independence-day.post-format-gallary .shape-graphics::after {
+      width: 190px;
+      height: 190px;
+  }
+
+  .knowledge-sharing {
+      margin-top: 0;
+  }
+
+  .all-events article:not(.post-format-gallary) p {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 991px) {
+  .gallery-image-slider {
+      height: 350px;
+  }
+
+  .year-category-item li a {
+      font-size: 18px;
+      width: 100px;
+      height: 100px;
+      margin-right: 30px;
+  }
+
+  .events-tag {
+      padding-top: 0;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::before {
+      top: -35px;
+      right: 396px;
+     
+  }
+
+}
+
+@media (max-width: 767px) {
+  .events-banner > .container {
+      padding-left: 15px;
+  }
+
+  .event-year {
+      left: 50%;
+      transform: rotate( 0deg) translate(-50%, 0);
+      top: 0;
+  }
+
+  .events-banner {
+      padding-top: 230px;
+      height: auto;
+      padding-bottom: 124px;
+  }
+
+  .events-banner-image-box-hidden {
+      height: 350px;
+  }
+
+  .events-banner-image-box-overlay {
+      padding: 15px;
+  }
+
+  .events-banner-image-box-overlay h2 {
+      font-size: 22px;
+      text-align: center;
+  }
+
+  .dotted-sky-image {
+      top: 26px;
+      right: 15px;
+  }
+
+  .events-banner-right-box {
+      padding-top: 88px;
+  }
+
+  .events-banner-right-box h2 {
+      font-size: 28px;
+  }
+
+  .events-banner-right-box p {
+      font-size: 16px;
+  }
+
+  .banner-right-image img {
+      width: 210px;
+  }
+
+  .banner-right-image {
+      bottom: -30px;
+  }
+
+  .year-category-item:after {
+      display: none;
+  }
+
+  .year-category-item {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .year-category-item li a {
+      font-size: 16px;
+      width: 75px;
+      height: 75px;
+      position: relative;
+    -webkit-box-shadow: 0px 20px 40px rgb(38 5 5 / 20%);
+    box-shadow: 0px 20px 40px rgb(38 5 5 / 20%);
+    margin: 0 6px 15px;
+  }
+
+  .year-category-item li::before {
+      display: none;
+  }
+
+  .year-category {
+      padding-top: 54px;
+      padding-bottom: 28px;
+  }
+
+  .events-tag-nav a {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-right: 6px;
+      margin-bottom: 10px;
+  }
+
+  .all-events > img {
+      display: none;
+  }
+
+  .all-events h2 {
+      font-size: 26px;
+  }
+
+  .gallery-image-slider {
+    width: 300px;
+    height: 280px;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::before {
+      right: unset;
+      left: 0px;
+  }
+
+  .post-format-gallary:nth-child(1) .shape-graphics::after {
+      right: unset;
+      width: 115px;
+      height: 160px;
+      left: -46px;
+      bottom: -25px;
+  }
+
+  .durga-puja .shape-graphics {
+      margin: 58px auto 0;
+  }
+
+  .video-article {
+      margin: 0 auto 22px;
+      padding-bottom: 47.25%;
+  }
+
+  .lunch-dinner.post-format-gallary .shape-graphics::after {
+      left: -72px;
+      width: 162px;
+      height: 152px;
+      z-index: 9;
+  }
+
+  .lunch-dinner {
+      padding: 40px 0 40px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::before {
+      right: unset;
+      left: -65px;
+  }
+
+  .biswakarma-puja.post-format-gallary .shape-graphics::after {
+      right: unset;
+      left: -78px;
+  }
+
+  .independence-day {
+      padding: 30px 0 30px;
+  }
+}
+
+
+.pagination-block {
+  width: 100%;
+  margin: 60px 0 0;
+  position: relative;
+  z-index: 99;
+}
+
+.pagination {
+  justify-content: center;
+}
+
+.page-item.disabled .page-link,
+.page-link {
+  border-color: var(--border-blue3);
+  color: var(--link-color);
+  font-size: 1rem;
+  padding: 3px 14px;
+  width: 42px;
+  height: 32px;
+  transition: all 0.4s ease;
+}
+
+.page-item:first-child .page-link {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.page-item:last-child .page-link {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.page-link:hover,
+.page-item.current .page-link {
+  background: var(--red);
+  color: var(--white);
+}
+
+.page-link:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.prev .page-link {
+  background: url(../../../../../../wp-content/uploads/2021/03/left-arrow.svg) no-repeat center center #ffffff;
+  display: inline-block;
+  text-indent: -9999px;
+}
+
+.next .page-link {
+  background: url(../../../../../../wp-content/uploads/2021/03/right-arrow.svg) no-repeat center center #ffffff;
+  display: inline-block;
+  text-indent: -9999px;
+}
+.post-format-gallary:nth-child(1) .shape-graphics::after {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .pagination {
+    justify-content: center;
+  }
+  .independence-day.post-format-gallary .shape-graphics::before {
+    left: 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .page-item.disabled .page-link,
+  .page-link {
+    font-size: 1.25rem;
+  }
+
+  .pagination-block {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .independence-day.post-format-gallary .shape-graphics::before {
+    left: 26%;
+  }
+}
+
+.tax-events_category .independence-day.post-format-gallary .shape-graphics::before {
+  content: "";
+  position: absolute;
+  top: -131px;
+  left: unset;
+  right: 646px;
+  width: 85px;
+  height: 239px;
+}
+
+@media (max-width: 1680px) {
+  .tax-events_category .independence-day.post-format-gallary .shape-graphics::before {
+    right: 488px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tax-events_category .independence-day.post-format-gallary .shape-graphics::before {
+    right: 219px;
+    width: 56px;
+    height: 160px;
+    top: -94px;
+  }
+}

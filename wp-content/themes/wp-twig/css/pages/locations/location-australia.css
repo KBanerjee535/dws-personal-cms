@@ -1,0 +1,1012 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-australia {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+  .location-australia .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-australia .header-social {
+    display: block !important;
+    left: 13px;
+    top: 246px;
+  }
+  .location-australia-banner {
+    padding-bottom: 65px;
+  }
+  .location-australia-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-australia-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-australia-banner .banner-img {
+    left: 140px;
+    top: -45px;
+    max-width: 400px;
+  }
+  .location-australia-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-australia-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .cws-vietnam .header-social {
+    top: 246px
+  }
+  .location-australia-banner .row {
+    max-height: 460px;
+  } 
+  .location-australia-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 732px;
+    letter-spacing: 0;
+    margin-top: -40px;
+    position: relative;
+    left: -13px;
+  }
+  .location-australia-banner .banner-img {
+    left: 100px;
+    max-width: 687px;
+    max-height: 580px;
+    top: -18px;
+  }
+  .location-australia-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 100px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-australia-banner .banner-img {
+    left: 242px;
+    top: -12px;
+  }
+  .location-australia-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-australia .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 44px;
+  padding-bottom: 25px;
+}
+.location-australia .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-australia .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+@media  (min-width: 768px) {
+  .location-australia .home-industry__slider .section-title {
+   font-size: 26px;
+  }
+}
+
+/*  ---------------
+ Registered Company 
+----------------- */
+.location-australia .registered-company {
+  background-color: transparent;
+}
+@media (min-width: 1680px) {
+  .location-australia .registered-company {
+    padding-bottom: 57px;
+    padding-top: 130px;
+  }
+}
+
+/*  ----------------------------
+Real Stories From Real Customers 
+----------------------------- */
+.location-australia .real-stories-real-customers {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+}
+.location-australia .real-stories-real-customers .dws-bounce-ball {
+  display: none;
+}
+@media (min-width: 768px) {
+  .location-australia .real-stories-real-customers {
+    padding-top: 70px;
+  }
+}
+@media (min-width: 1200px) {
+  .location-australia .real-stories-real-customers {
+    padding-top: 100px;
+  }
+}
+@media (min-width: 1440px) { 
+  .location-australia .real-stories-real-customers .container::before {
+    top: calc(100% - 142px);
+  }
+  .location-australia .real-stories-real-customers .avter-2 {
+    top: calc(100% - 73px);
+  }
+  .location-australia .real-stories-real-customers .bg-text-image {
+    height: 815px;
+    width: 215px;
+    top: 0;
+  }
+  .location-australia .real-stories-real-customers .dws-bounce-ball {
+    display: block;
+    position: absolute;
+    top: 54%;
+    left: 5px;
+  }
+  .location-australia .real-stories-real-customers .dws-bounce-ball svg{
+    width: 115px;
+    height: 115px;
+  }
+  .location-australia .real-stories-real-customers {
+    position: relative;
+    z-index: 0;
+    padding-top: 120px;
+  }
+  .location-australia .real-stories-real-customers:before {
+    content: "";
+    background: url(../../../static/images/da.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    height: 500px;
+    width: 660px;
+    z-index: -1;
+    bottom: -200px;
+    left: -30px;
+  }
+  
+}
+@media (min-width: 1680px) { 
+  .location-australia .real-stories-real-customers {
+    padding-top: 126px;
+  }
+}
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-australia .prominent_companies-image--wrapper {
+  background: transparent;
+  position: relative;
+} 
+.location-australia .prominent_companies-image--wrapper:before {
+  content: "";
+  background-size: auto;
+  position: absolute;
+  right: 130px;
+  top: -50px;
+  height: 555px;
+  width: 250px;
+  transform: rotate(90deg);
+  opacity: 0.6;
+} 
+.location-australia .company-wrapper__after.after-image {
+  display: none;
+}
+@media (min-width: 768px) {
+  .location-australia .prominent_companies-image--wrapper {
+   padding-top: 50px;
+   padding-bottom: 50px;
+  } 
+}
+@media (min-width: 1440px) { 
+  .location-australia .prominent_companies-image--wrapper .company-wrapper__after {
+    width: 295px;
+    height: 350px;
+    bottom: 95px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-australia .prominent_companies-image--wrapper {
+    padding: 175px 0 90px;
+  }
+  .location-australia .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+  .location-australia .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+  .location-australia .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -50px;
+  } 
+  .location-australia .prominent_companies-image--wrapper  .companies_cols:last-child {
+    margin-left: -70px;
+  }
+}
+
+/* -------------------------------------
+Reuse Section: check-out-our-services
+-------------------------------------- */
+
+.location-australia .check-out-our-services-image--item-icon {
+  width: 100%;
+  margin-bottom: 0;
+}
+.location-australia .check-out-our-services-image:before,
+.location-australia .wp-block-lazyblock-check-out-our-services-image:after,
+.location-australia .check-out-our-services-image--watermark,
+.location-australia .check-out-our-services-image .dws-bounce-ball,
+.location-australia .check-out-our-services-image:after {
+  display: none;
+}
+.location-australia .check-out-our-services-image--item-title {
+  max-width: 120px;
+}
+.location-australia .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title {
+  max-width: 105px;
+}
+.location-australia .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+  max-width: 90px;
+}
+
+@media (min-width: 1440px) { 
+  .location-australia .check-out-our-services-image {
+    margin-bottom: 120px;
+    padding-top: 110px;
+  }
+  .location-australia  .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .location-australia .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title,
+  .location-australia .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .location-australia .check-out-our-services-image--title {
+    margin-bottom: 60px;
+  }
+  .location-australia .check-out-our-services-image .btn-knowmore {
+    margin-top: 48px;
+  }
+}
+@media (min-width: 1500px) {
+  .location-australia .check-out-our-services-image--watermark {
+    display: block;
+  }
+}
+
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service 
+-------------------------------------------------- */
+.location-australia .location-wise-content-writing-service .watermark {
+  display: none;
+}
+.location-australia .location-wise-content-writing-service__details p:nth-of-type(1) {
+  margin-bottom: 20px;
+} 
+.location-australia .location-wise-content-writing-service__details p:nth-last-of-type(1),
+.location-australia .location-wise-content-writing-service__details p:nth-last-of-type(2) {
+  display: none;
+} 
+.location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 130%;
+  color: #01196F;
+  position: relative;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle:before {
+  content: "";
+  background: url(../../../static/images/big-quote.svg) no-repeat 0 0;
+  background-size: contain;
+  position: absolute;
+  top: -7px;
+  left: 0;
+  height: 50px;
+  width: 50px;
+  z-index: -1;
+}
+@media  (min-width: 768px) {
+  .location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle {
+    font-size: 24px;
+    margin-left: 45%;
+    margin-bottom: 0px;
+    padding-left: 115px;
+    z-index: 0;
+    width: 390px;
+    height: 75px;
+    text-align: left;
+  }
+  .location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle:before {
+    top: 0;
+    height: 90px;
+    width: 90px;
+  }
+}
+@media  (min-width: 1200px) {
+  .location-australia .location-wise-content-writing-service__detailsbox {
+    position: relative;
+  }
+  .location-australia .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    max-width: 400px;
+    max-height: 310px;
+  }
+  .location-australia .location-wise-content-writing-service__details {
+    margin-left: 45%;
+    top: 0;
+  }
+  .location-australia .location-wise-content-writing-service__details p {
+    margin-bottom: 40px;
+  }
+  .location-australia .location-wise-content-writing-service--title {
+    font-size: 50px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-australia .service-facts-and-scores {
+    margin-bottom: 145px;
+  }
+  .location-australia .location-wise-content-writing-service {
+    position: relative;
+    z-index: 0;
+    padding-top: 115px;
+  }
+  .location-australia .location-wise-content-writing-service:before {
+    content: "";
+    position: absolute;
+    top: -98px;
+    right: 195px;
+    width: 127px;
+    height: 127px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+  }
+  .location-australia .location-wise-content-writing-service::after {
+    content: "";
+    background: url(../../../static/images/our-moto.svg) no-repeat 0 0;
+    background-size: contain;
+    position: absolute;
+    top: 75%;
+    right: 0px;
+    left: auto;
+    height: 710px;
+    width: 210px;
+    z-index: -1;
+    display: block;
+  }
+  .location-australia .location-wise-content-writing-service--title {
+    font-size: 60px;
+  }
+  .location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle {
+    font-size: 26px;
+    color: #01196F;
+    position: relative;
+    align-items: center;
+    display: flex;
+    text-align: left;
+    margin-left: 45%;
+    margin-bottom: 0px;
+    padding-left: 205px;
+    z-index: 0;
+    width: 420px;
+    height: 155px;
+  }
+  .location-australia .location-wise-content-writing-service .location-wise-content-writing-service--subtitle:before {
+    top: 0;
+    left: 0;
+    height: 151px;
+    width: 178px;
+  }
+  .location-australia .location-wise-content-writing-service__detailsbox {
+    position: relative;
+  }
+  .location-australia .location-wise-content-writing-service__poster {
+    position: absolute;
+    top: auto;
+    bottom: -35px;
+    left: 93px;
+    max-width: 496px;
+    max-height: 417px;
+  }
+  .location-australia .location-wise-content-writing-service__details {
+    margin-left: 45%;
+    top: 0;
+  }
+  .location-australia .location-wise-content-writing-service__details p {
+    margin-bottom: 20px;
+  }
+}
+/* -------
+ Our motto 
+ ------- */
+.location-australia .two-column-content .container {
+  max-width: 1120px;
+}
+.location-australia .two-column-content,
+.location-australia .two-column-content .container {
+  margin-bottom: 0;
+}
+.location-australia .two-column-content--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 32px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #01196F;
+}
+.location-australia .two-column-content__right h4 {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 130%;
+  color: #0E2A72;
+}
+
+.location-australia .two-column-content--details p:nth-last-of-type(1),
+.location-australia .two-column-content--details p:nth-last-of-type(2), 
+.location-australia .two-column-content--details {
+  display: none;
+}
+@media  (min-width: 768px) {
+  .two-column-content__left {
+    width: 45%;
+  }
+  .two-column-content__right {
+    width: 55%;
+  }
+  .location-australia .two-column-content--title {
+    font-size: 40px;
+  }
+  .location-australia .two-column-content__right h4 {
+    font-size: 20px;
+  }
+  .location-australia .two-column-content {
+    margin-bottom: 30px;
+  }
+}
+@media  (min-width: 1200px) {
+  .two-column-content__right {
+    width: 53%;
+  }
+}
+@media  (min-width: 1440px) {
+  
+  .location-australia .two-column-content__left {
+    max-width: 450px;
+  }
+  .location-australia .two-column-content__right {
+    width: 57%;
+  }
+  .location-australia .two-column-content--title {
+    font-size: 50px;
+    line-height: 105%;
+  }
+  .location-australia .two-column-content__right h4 {
+    font-size: 26px;
+    line-height: 130%;
+  }
+  .location-australia .two-column-content--title {
+    font-size: 50px;
+    line-height: 105%;
+  }
+  .location-australia .two-column-content {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 110px;
+  }
+  .location-australia .two-column-content::after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    top: -140px;
+    left: 0;
+    height: 550px;
+    width: 250px;
+    opacity: 0.6;
+    z-index: -1;
+    display: block;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-australia .two-column-content--title {
+    font-size: 60px;
+    line-height: 105%;
+  }
+}
+
+
+/* -----------------------------------------------
+ What makes us exceptional!  Know Why to Choose Us
+ ---------------------------------------------- */
+.location-australia .service-list-with-poster .service-list--title {
+font-style: normal;
+font-weight: bold;
+font-size: 32px;
+line-height: 105%;
+text-transform: capitalize;
+color: #01196F;
+display: inline-block;
+width: 100%;
+text-align: center;
+margin-bottom: 40px;
+}
+.location-australia .service-list-with-poster .service-list-with-poster__wraper {
+  display: flex;
+  flex-wrap: wrap;
+}
+.location-australia .service-list-with-poster__wraper .content-area {
+  margin-bottom: 30px;
+}
+.location-australia .service-list-with-poster__wraper .content-area p {
+font-size: 16px;
+line-height: 24px;
+}
+.location-australia .service-list-with-poster__wraper .service-poster {
+  display: inline-block;
+  max-width: 300px;
+  margin-bottom: 30px;
+}
+.location-australia .service-list__wraper .service-list-item {
+  font-size: 16px;
+}
+.location-australia .left-side-content-area {
+  text-align: center;
+}
+.location-australia .service-list-with-poster__wraper .content-area {
+  text-align: left;
+}
+.location-australia .service-list-with-poster {
+  margin-bottom: 40px;
+}
+@media  (min-width: 992px) {
+  .location-australia .service-list-with-poster .service-list-with-poster__wraper {
+    justify-content: space-between;
+  }
+  .location-australia .service-list-with-poster__wraper .left-side-content-area {
+      width: 50%;
+      max-width: 330px;
+  }
+  .location-australia .service-list-with-poster__wraper .service-list__wraper {
+  width: 50%;
+  max-width: 725px;
+  }
+  .location-australia .service-list-with-poster__wraper .left-side-content-area {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+  }
+  .location-australia .service-list__wraper .service-list-item {
+    margin-bottom: 30px;
+  }
+ }
+@media  (min-width: 1366px) {
+  .location-australia .service-list-with-poster__wraper .service-poster {
+    max-width: 483px;
+    max-height: 478px;
+    top: -13px;
+    position: relative;
+    left: 38px;
+  }
+.location-australia .service-list-with-poster .service-list--title {
+  font-size: 50px;
+  margin-bottom: 40px;
+  }
+.location-australia .service-list-with-poster__wraper .content-area {
+  margin-bottom: 65px;
+  display: inline-block;
+}
+.location-australia .left-side-content-area .content-area p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 27px;
+  color: #0E2A72;
+  }
+  .location-australia .service-list-with-poster__wraper .left-side-content-area {
+    max-width: 450px;
+} 
+  .location-australia .service-list__wraper .service-list-item {
+    margin-bottom: 45px;
+    padding-left: 65px;
+    font-size: 18px;
+  }
+  .location-australia .service-list__wraper .service-list-item:before {
+    width: 36px;
+    height: 36px;
+  }
+  .location-australia .service-list-with-poster {
+    margin-bottom: 16px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-australia .service-list-with-poster .container {
+    max-width: 1500px;
+  }
+  .location-australia .service-list-with-poster .service-list--title {
+    margin-bottom: 80px;
+    font-size: 60px;
+    }
+  .location-australia .service-list-with-poster__wraper .left-side-content-area {
+      max-width: 520px;
+  }
+  .location-australia .service-list-with-poster__wraper .service-list__wraper {
+    max-width: 725px;
+  }
+  .location-australia .service-list__wraper .service-list-item {
+    margin-bottom: 60px;
+  }
+}
+
+
+/* -----------------------------------------------------
+ A brief insight on the services that might benefit you!
+----------------------------------------------------- */
+.location-australia .a-brief-insight {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+  margin-bottom: 50px;
+}
+
+.location-australia .a-brief-insight .title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 113%;
+  text-align: center;
+  color: #0E2A72;
+  margin-bottom: 30px;
+}
+.a-brief-insight__list-item {
+ margin-bottom: 25px;
+}
+.location-australia .a-brief-insight__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.location-australia .a-brief-insight__header img {
+  width: 326px;
+  height: 398px;
+}
+.location-australia .a-brief-insight__list-item-wraper {
+  background: #CFE6F9;
+  border-radius: 16px;
+  padding: 25px 20px;
+}
+.location-australia .a-brief-insight__list-item--icon {
+  display: inline-block;
+  width: 50px;
+  height: 35px;
+  margin-bottom: 20px;
+}
+.location-australia .a-brief-insight__list--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 130%;
+  margin-bottom: 15px;
+}
+.location-australia .a-brief-insight__list--details p {
+  font-size: 16px;
+  line-height: 24px;
+  color: #0E2A72;
+}
+.location-australia .a-brief-insight .btn-center {
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  padding: 16px 39px;
+  border-radius: 6px;
+  text-transform: capitalize;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+.location-australia .a-brief-insight .btn-center:hover {
+  background: var(--content-dark-blue);
+}
+.location-australia .a-brief-insight .row.justify-content-center {
+  display: flex;
+  justify-content: center !important;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .location-australia .a-brief-insight__list-item-wraper {
+    padding: 35px 30px;
+    height: 100%;
+  }
+  .location-australia .a-brief-insight .row.justify-content-center {
+    margin-top: 30px;
+  }
+}
+@media (min-width: 992px) { 
+  .location-australia .a-brief-insight__header,
+  .a-brief-insight__list-item {
+    max-width: 33.33%;
+    flex: 0 0 33.33%;
+   }
+}
+
+@media (min-width: 1200px) {
+  
+  .location-australia .a-brief-insight .btn-center {
+    font-size: 18px;
+    line-height: 18px;
+    font-weight: 500;
+    padding: 22px 57px;
+  }
+  .location-australia .a-brief-insight__list--title {
+    font-size: 22px;
+    line-height: 130%;
+    min-height: 60px;
+    margin-bottom: 15px;
+  }
+  .location-australia .a-brief-insight__list--details p {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 27px;
+    color: #0E2A72;
+  }
+  .location-australia .a-brief-insight .title {
+    font-size: 40px;
+    margin-bottom: 50px;
+  }
+  .a-brief-insight__list-item {
+    margin-bottom: 50px;
+   }
+  .location-australia .a-brief-insight__list-item-wraper {
+    border-radius: 16px;
+    padding: 55px 35px;
+    height: 100%;
+  }
+  .location-australia .a-brief-insight__list-item--icon {
+    margin-bottom: 50px;
+  }
+  .location-australia .a-brief-insight__header,
+  .a-brief-insight__list-item {
+    max-width: 25%;
+    flex: 0 0 25%;
+   }
+}
+@media  (min-width: 1366px) {
+  .location-australia .a-brief-insight {
+    padding-top: 90px;
+    margin-bottom: 90px;
+  }
+  .location-australia .a-brief-insight__list--title {
+    font-size: 26px;
+    min-height: 60px;
+  }
+  .location-australia .a-brief-insight__list--details p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-australia .a-brief-insight .container {
+    max-width: 1510px;
+  }
+  .location-australia .a-brief-insight {
+    padding-top: 115px;
+    margin-bottom: 115px;
+  }
+  .location-australia .a-brief-insight__list-item-wraper {
+    min-height: 570px;
+  }
+  .location-australia .a-brief-insight .row.justify-content-center {
+    margin-top: 15px;
+  }
+}
+
+
+/* -----------------------------------------------------
+ A free sample before you choose us
+----------------------------------------------------- */
+.location-australia .free-sample-before {
+  position: relative;
+  background-image: url('../../../static/images/checkout-dots.svg');
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.location-australia .free-sample-before .section-title {
+  text-align: left;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 29px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #0E2A72;
+  margin-bottom: 30px;
+}
+.location-australia .free-sample-before .content-area {
+  max-width: 100%;
+  flex: auto;
+
+}
+.location-australia .free-sample-before .content-header ~ .row {
+  position: relative;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-direction: column-reverse;
+}
+.location-australia .free-sample-before .content-area ~ .col-12.col-md-6 {
+  max-width: 200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.location-australia .free-sample-before .btn-group{
+  flex-direction: column;
+    align-items: center;
+}
+.content-button-wrapper {
+  margin-top: 40px;
+}
+@media  (min-width: 768px) { 
+  .location-australia .free-sample-before .content-area {
+    max-width: 60%;
+    flex: auto;
+  }
+  .location-australia .free-sample-before .content-header ~ .row {
+    flex-direction: row;
+    min-height: 250px;
+  }
+  .location-australia .free-sample-before .content-area ~ .col-12.col-md-6 {
+    max-width: 200px;
+    position: absolute;
+    right: 60px;
+  }
+  .location-australia .free-sample-before .btn-group{
+    flex-direction: row;
+  }
+}
+@media  (min-width: 992px) { 
+  .location-australia .free-sample-before .content-header ~ .row {
+    min-height: 0px;
+  }
+  .location-australia .free-sample-before .content-area ~ .col-12.col-md-6 {
+    top: -80px;
+
+  }
+  .content-button-wrapper {
+    margin-top: 90px;
+  }
+}
+@media  (min-width: 1200px) {
+  .location-australia .free-sample-before .container {
+    max-width: 1130px;
+  }
+  .location-australia .free-sample-before .section-title {
+    font-size: 40px;
+    line-height: 105%;
+    max-width: 705px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-australia .free-sample-before::before {
+    content: "";
+    position: absolute;
+    top: -133px;
+    left: 104px;
+    width: 127px;
+    height: 127px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+  }
+  .location-australia .free-sample-before::after {
+    content: "";
+    background-image: url('../../../static/images/free-sample.svg');
+    background-position: top right;
+    background-repeat: no-repeat;
+    background-size: auto;
+    position: absolute;
+    top: -40%;
+    right: 0;
+    height: 848px;
+    width: 154px;
+    z-index: -1;
+    display: block;
+  }
+  .location-australia .free-sample-before .content-area {
+    max-width: 577px;
+  }
+  .location-australia .free-sample-before .content-area p {
+    margin-bottom: 25px;
+    line-height: 28px;
+    font-size: 18px;
+  }
+  .location-australia .free-sample-before .content-area ~ .col-12.col-md-6 {
+    bottom: -70px;
+    right: 0;
+    max-width: 300px;
+    top: -160px;
+  }
+  .location-australia .free-sample-before .content-header ~ .row {
+    margin-bottom: 100px;
+  }
+  .location-australia .free-sample-before .section-title {
+    font-size: 50px;
+    margin-bottom: 42px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-australia .free-sample-before .section-title {
+    font-size: 60px;
+  }
+  .location-australia .free-sample-before .content-area ~ .col-12.col-md-6 {
+    top: -204px;
+    right: -119px;
+    max-width: 340px;
+  }
+  .location-australia .free-sample-before .content-header ~ .row {
+    margin-bottom: 50px;
+  }
+}
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+.btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 280px;
+  max-height: 100%;
+}
+.safari .location-australia .a-brief-insight__list-item-wraper {
+  max-height: 570px;
+}

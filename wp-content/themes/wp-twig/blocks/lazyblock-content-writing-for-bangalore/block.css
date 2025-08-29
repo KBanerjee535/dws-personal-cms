@@ -1,0 +1,109 @@
+.content-writing-bangalore {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+}
+.content-writing-bangalore .section-title {
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.content-writing-bangalore .section-desc p {
+  color: var(--content-dark-blue);
+  margin-bottom: 20px;
+}
+.content-writing-bangalore .content-title {
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.content-writing-bangalore .content-desc p {
+  color: var(--content-dark-blue);
+}
+.content-writing-bangalore .content-desc li {
+  background: url(../../static/images/green-tick.svg) no-repeat 0px 5px;
+  color: var(--primary-color);
+  padding-left: 30px;
+  padding-bottom: 15px;
+}
+.content-writing-bangalore .button-section {
+  text-align: center;
+}
+.content-writing-bangalore .left-image {
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  .content-writing-bangalore {
+    padding: 50px 0;
+  }
+  .content-writing-bangalore .section-title {
+    font-size: 2.5rem;
+  }
+  .content-writing-bangalore .content-title {
+    font-size: 2.5rem;
+  }
+  .content-writing-bangalore .button-section {
+    padding-top: 30px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .content-writing-bangalore {
+    padding: 100px 0;
+  }
+  .content-writing-bangalore .section-title {
+    font-size: 3rem;
+    padding-left: 180px;
+  }
+  .content-writing-bangalore .section-desc p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .content-writing-bangalore .content-desc p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .content-writing-bangalore .content-desc li {
+    font-size: 1.125rem;
+  }
+  .content-writing-bangalore .content-desc ul {
+    margin-top: 50px;
+  }
+  .content-writing-bangalore .content-title {
+    font-size: 3rem;
+    margin-bottom: 25px;
+  }
+  .content-writing-bangalore .top-section {
+    margin-bottom: 100px;
+  }
+  .content-writing-bangalore .middle-section {
+    position: relative;
+  }
+  .content-writing-bangalore .left-image {
+    text-align: left;
+  }
+  .content-writing-bangalore .left-image img {
+    position: absolute;
+    top: -15%;
+    left: -5%;
+    max-width: 665px;
+  }
+  .content-writing-bangalore .button-section {
+    padding-top: 100px;
+    padding-bottom: 30px;
+  }
+  .content-writing-bangalore .btn-green {
+    margin-left: 25px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .content-writing-bangalore .section-title {
+    font-size: 3.75rem;
+    padding-left: 280px;
+  }
+  .content-writing-bangalore .content-title {
+    font-size: 3.75rem;
+  }
+  .content-writing-bangalore .left-image img {
+    top: -20%;
+    left: 0;
+  }
+}

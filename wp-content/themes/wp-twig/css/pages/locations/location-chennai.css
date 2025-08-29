@@ -1,0 +1,144 @@
+.location-chennai-pg {
+  background: var(--light-bg1);
+}
+.location-chennai-pg .home-industry__slider {
+  margin: 0;
+  padding: 2rem 0 1rem;
+  background: var(--white);
+}
+.location-chennai-pg .wp-block-lazyblock-about-banner {
+  background: url(../../../static/images/loc-bg.png) no-repeat top left;
+  background-size: cover;
+}
+@media screen and (min-width: 1200px) {
+  .location-chennai-pg .wp-block-lazyblock-about-banner {
+    text-align: center;
+  }
+  .location-chennai-pg .wp-block-lazyblock-about-banner img {
+    max-width: 80%;
+  }
+}
+/* Registered logos block style modify */
+.location-chennai-pg .registered-company {
+  background: var(--light-bg4);
+}
+.location-chennai-pg .prominent_companies-image--wrapper {
+  background: var(--light-bg4);
+}
+.location-chennai-pg .order-today-image {
+  background: rgba(207, 230, 249, 0.1);
+  padding-bottom: 30px;
+}
+.location-chennai-pg .order-today-image__wraper {
+  margin-bottom: 0;
+}
+.location-chennai-pg .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+@media screen and (min-width: 768px) {
+  .location-chennai-pg .order-today-image {
+    padding-bottom: 60px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-chennai-pg .order-today-image {
+    padding-bottom: 100px;
+  }
+  .location-chennai-pg .wp-block-lazyblock-about-banner {
+    padding-bottom: 0;
+  }
+}
+/* Media post content style modify */
+.location-chennai-pg .media-content {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+}
+.location-chennai-pg .media-content .btn-row {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .location-chennai-pg .media-content .dots {
+    display: none;
+  }
+  .location-chennai-pg .media-content .heading {
+    margin-bottom: 25px;
+  }
+
+}
+@media screen and (min-width: 1200px) {
+  .location-chennai-pg .media-content .content-image {
+    top: 0;
+    text-align: center;
+  }
+  .location-chennai-pg .media-content .content-row:nth-child(even) .content-image {
+    top: 0;
+    left: 0;
+    right: auto;
+    max-width: 50%;
+  }
+  .location-chennai-pg .media-content .content-row:nth-child(even) .content-area {
+    left: 50%;
+    padding-top: 50px;
+    padding-bottom: 30px;
+  }
+  .location-chennai-pg .media-content .content-row:nth-child(odd) .content-image {
+    left: auto;
+    right: 0;
+  }
+  .location-chennai-pg .media-content .content-row:nth-child(odd) .content-area {
+    left: 0;
+    padding-top: 80px;
+    padding-bottom: 30px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-chennai-pg .media-content .before-img,
+  .location-chennai-pg .media-content .after-img {
+    display: none;
+  }
+  .location-chennai-pg .prominent_companies-image--wrapper:after {
+    content: "";
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    left: -30px;
+    bottom: 35px;
+    height: 555px;
+    width: 250px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-chennai-pg .media-content .content-row:nth-child(even) .content-area {
+    padding-top: 0;
+  }
+  .location-chennai-pg .wp-block-lazyblock-about-banner {
+    padding-top: 120px;
+  }
+  .location-chennai-pg .header-social {
+    left: 0;
+    top: 240px;
+  }
+}
+/* footer style */
+.location-chennai-pg .footer_top--wrapper {
+  padding-top: 100px;
+}
+@media screen and (min-width: 768px) {
+  .location-chennai-pg .footer_top--wrapper {
+    padding-top: 180px;
+  }
+}
+
+.location-chennai-pg .registered-company {
+  padding-bottom: 0;
+}
+
+@media screen and (min-width: 1366px) {
+  .location-chennai-pg .header-social {
+    display: block;
+    left: 1rem;
+    top: 190px;
+  }
+  .registered-company__list .swiper-wrapper {
+    height: 250px;
+  }
+}

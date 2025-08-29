@@ -1,0 +1,108 @@
+.wp-block-lazyblock-article-writting-service {
+  padding: 32px 0;
+  position: relative;
+}
+
+.wp-block-lazyblock-article-writting-service .section-title {
+  font-weight: 700;
+  font-size: 1.245rem;
+  color: var(--header-color1);
+  margin: 0 0 32px;
+}
+.wp-block-lazyblock-article-writting-service .section-title span {
+  font-size: 50%;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.wp-block-lazyblock-article-writting-service .service-list {
+  position: relative;
+  padding-left: 40px;
+  text-align: left;
+  font-size: 0.996rem;
+  font-weight: 500;
+  color: var(--content-dark-blue);
+  padding-bottom: 16px;
+}
+.wp-block-lazyblock-article-writting-service .service-list svg {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.sectional-img {
+  text-align: center;
+}
+.wp-block-lazyblock-article-writting-service .dots {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .wp-block-lazyblock-article-writting-service .container {
+    position: relative;
+    z-index: 1;
+  }
+  .wp-block-lazyblock-article-writting-service .dots {
+    display: block;
+    position: absolute;
+    text-align: right;
+    right: 0;
+    bottom: 0rem;
+    z-index: 0;
+  }
+  .wp-block-lazyblock-article-writting-service .dots svg {
+    max-width: 50%;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-article-writting-service .section-title {
+    font-size: 2.49rem;
+    margin-bottom: 40px;
+  }
+  .wp-block-lazyblock-article-writting-service {
+    padding: 56px 0;
+  }
+  .wp-block-lazyblock-article-writting-service .service-list {
+    font-size: 1.295rem;
+    padding-bottom: 32px;
+  }
+  .wp-block-lazyblock-article-writting-service .sectional-img img {
+    max-width: 68%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-article-writting-service {
+    padding: 100px 0 0;
+  }
+  .wp-block-lazyblock-article-writting-service .section-title {
+    font-size: 3.735rem;
+    margin-bottom: 100px;
+  }
+  .wp-block-lazyblock-article-writting-service .service-list {
+    padding-left: 100px;
+    padding-right: 80px;
+    padding-bottom: 96px;
+    font-size: 1.556rem;
+  }
+  .wp-block-lazyblock-article-writting-service .service-list svg {
+    width: 78px;
+    height: 78px;
+  }
+  .wp-block-lazyblock-article-writting-service .sectional-img img {
+    max-width: 100%;
+  }
+  .wp-block-lazyblock-article-writting-service .dots {
+    bottom: 160px
+  }
+  .wp-block-lazyblock-article-writting-service .dots svg {
+    max-width: 100%;
+  }
+  .wp-block-lazyblock-article-writting-service .container {
+    max-width: 1370px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .sectional-img img {
+    max-width: 50%;
+  }
+}

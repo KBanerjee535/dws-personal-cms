@@ -1,0 +1,11 @@
+/* Why Digital Marketing? */
+@media screen and (min-width: 1199px) {
+  .service-poster {
+    max-width: 51%;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .location-pune .service-poster {
+    max-width: 51%;
+  }
+}

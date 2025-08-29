@@ -1,0 +1,50 @@
+<svg width="294" height="389" viewBox="0 0 294 389" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d)">
+<circle cx="67" cy="287" r="32" fill="url(#paint0_radial)"/>
+</g>
+<circle cx="290.056" cy="4.51717" r="3.52358" transform="rotate(90 290.056 4.51717)" fill="#3751FF"/>
+<circle cx="290.056" cy="56.1959" r="3.52358" transform="rotate(90 290.056 56.1959)" fill="#3751FF"/>
+<circle cx="290.056" cy="107.875" r="3.52358" transform="rotate(90 290.056 107.875)" fill="#3751FF"/>
+<circle cx="290.056" cy="159.554" r="3.52358" transform="rotate(90 290.056 159.554)" fill="#3751FF"/>
+<circle cx="290.056" cy="211.234" r="3.52358" transform="rotate(90 290.056 211.234)" fill="#3751FF"/>
+<circle cx="238.377" cy="4.51675" r="3.52358" transform="rotate(90 238.377 4.51675)" fill="#3751FF"/>
+<circle cx="238.377" cy="56.1959" r="3.52358" transform="rotate(90 238.377 56.1959)" fill="#3751FF"/>
+<circle cx="238.377" cy="107.875" r="3.52358" transform="rotate(90 238.377 107.875)" fill="#3751FF"/>
+<circle cx="238.377" cy="159.554" r="3.52358" transform="rotate(90 238.377 159.554)" fill="#3751FF"/>
+<circle cx="238.377" cy="211.234" r="3.52358" transform="rotate(90 238.377 211.234)" fill="#3751FF"/>
+<circle cx="186.698" cy="4.51675" r="3.52358" transform="rotate(90 186.698 4.51675)" fill="#3751FF"/>
+<circle cx="186.698" cy="56.1959" r="3.52358" transform="rotate(90 186.698 56.1959)" fill="#3751FF"/>
+<circle cx="186.698" cy="107.875" r="3.52358" transform="rotate(90 186.698 107.875)" fill="#3751FF"/>
+<circle cx="186.698" cy="159.554" r="3.52358" transform="rotate(90 186.698 159.554)" fill="#3751FF"/>
+<circle cx="186.698" cy="211.234" r="3.52358" transform="rotate(90 186.698 211.234)" fill="#3751FF"/>
+<circle cx="135.019" cy="4.51675" r="3.52358" transform="rotate(90 135.019 4.51675)" fill="#3751FF"/>
+<circle cx="135.019" cy="56.1959" r="3.52358" transform="rotate(90 135.019 56.1959)" fill="#3751FF"/>
+<circle cx="135.019" cy="107.875" r="3.52358" transform="rotate(90 135.019 107.875)" fill="#3751FF"/>
+<circle cx="135.019" cy="159.554" r="3.52358" transform="rotate(90 135.019 159.554)" fill="#3751FF"/>
+<circle cx="135.019" cy="211.234" r="3.52358" transform="rotate(90 135.019 211.234)" fill="#3751FF"/>
+<circle cx="83.3397" cy="4.51675" r="3.52358" transform="rotate(90 83.3397 4.51675)" fill="#3751FF"/>
+<circle cx="83.3397" cy="56.1959" r="3.52358" transform="rotate(90 83.3397 56.1959)" fill="#3751FF"/>
+<circle cx="83.3397" cy="107.875" r="3.52358" transform="rotate(90 83.3397 107.875)" fill="#3751FF"/>
+<circle cx="83.3397" cy="159.554" r="3.52358" transform="rotate(90 83.3397 159.554)" fill="#3751FF"/>
+<circle cx="83.3397" cy="211.234" r="3.52358" transform="rotate(90 83.3397 211.234)" fill="#3751FF"/>
+<circle cx="31.6605" cy="4.51675" r="3.52358" transform="rotate(90 31.6605 4.51675)" fill="#3751FF"/>
+<circle cx="31.6605" cy="56.1959" r="3.52358" transform="rotate(90 31.6605 56.1959)" fill="#3751FF"/>
+<circle cx="31.6605" cy="107.875" r="3.52358" transform="rotate(90 31.6605 107.875)" fill="#3751FF"/>
+<circle cx="31.6605" cy="159.554" r="3.52358" transform="rotate(90 31.6605 159.554)" fill="#3751FF"/>
+<circle cx="31.6605" cy="211.234" r="3.52358" transform="rotate(90 31.6605 211.234)" fill="#3751FF"/>
+<defs>
+<filter id="filter0_d" x="-45" y="245" width="144" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dx="-40" dy="30"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0776042 0 0 0 0 0.187406 0 0 0 0 0.620833 0 0 0 0.1 0"/>
+<feBlend mode="multiply" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(81.0146 262.241) rotate(103.87) scale(58.4637)">
+<stop stop-color="#62D0FF"/>
+<stop offset="1" stop-color="#3071AD"/>
+</radialGradient>
+</defs>
+</svg>

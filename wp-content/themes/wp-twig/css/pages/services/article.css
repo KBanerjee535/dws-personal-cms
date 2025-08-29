@@ -1,0 +1,96 @@
+.service-article {
+  overflow-x: hidden;
+  background: var(--light-bg3);
+}
+.article-writting-banner.wp-block-lazyblock-about-banner {
+  background: linear-gradient(180deg, var(--blue1) 0%, var(--blue2) 100%);
+}
+@media screen and (min-width: 768px) {
+  .article-writting-banner.wp-block-lazyblock-about-banner {
+    padding-bottom: 2rem;
+    padding-top: 9rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .article-writting-banner .banner-img img {
+    opacity: 0;
+    max-width: 674px;
+  }
+  .article-writting-banner .banner-img {
+    flex: 0 0 60%;
+    max-width: 60%;
+  }
+  .article-writting-banner .banner-content {
+    flex: 0 0 40%;
+    max-width: 40%;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+  }
+  .article-writting-banner .banner-content .banner-title  {
+    margin-bottom: 32px;
+    font-size: 40px;
+  }
+  .article-writting-banner.wp-block-lazyblock-about-banner {
+    padding-bottom: 0;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .article-writting-banner .banner-img img {
+    max-width: 734px;
+  }
+  .article-writting-banner .banner-content .banner-title {
+    font-size: 50px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .article-writting-banner .banner-img img {
+    max-width: 800px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .article-writting-banner .banner-content {
+    flex: 0 0 35%;
+    max-width: 35%;
+  }
+  .article-writting-banner .banner-img {
+    flex: 0 0 65%;
+    max-width: 65%;
+  }
+  .article-writting-banner .banner-img img {
+    max-width: 1004px;
+    width: 100%;
+  }
+  .article-writting-banner .banner-content {
+    margin-left: -5rem;
+  }
+  .article-writting-banner .banner-content .banner-title {
+    font-size: 60px;
+  }
+}
+/* service-link-block-section */
+.seo-article-writing .service-link-box img{
+  width: 75px;
+  max-width: 100px;
+}
+@media screen and (min-width: 1440px) {
+  .seo-article-writing .service-link-box img {
+    width: 90px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .seo-article-writing .service-link-box img {
+    width: 100px;
+  }
+}
+/* Article SEO voice service */
+.wp-block-lazyblock-article-seo-voice-service .list-desc li:last-child {
+  margin-bottom: 0;
+}
+.seo-voice-service-list .list-desc p:last-child {
+  margin-bottom: 0;
+}
+@media screen and (min-width: 768px) {
+  .seo-voice-service-list .list-desc {
+    margin-bottom: 25px;
+  }
+}

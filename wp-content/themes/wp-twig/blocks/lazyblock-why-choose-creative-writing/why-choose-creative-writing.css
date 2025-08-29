@@ -1,0 +1,196 @@
+.why-choose-creative-writing {
+  margin-bottom: 30px;
+}
+@media (min-width: 768px) {
+  .why-choose-creative-writing {
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 992px) {
+  .why-choose-creative-writing {
+    margin-bottom: 50px;
+  }
+}
+@media (min-width: 1366px) {
+  .why-choose-creative-writing {
+    margin-bottom: 60px;
+  }
+}
+@keyframes floater{
+  0%,100%{
+    transform:translateY(0)
+  }
+  50%{
+    transform:translateY(8%)
+  }
+}
+@-webkit-keyframes floater{
+  0%,100%{
+    -webkit-transform:translateY(0)
+  }
+  50%{
+    -webkit-transform:translateY(8%)
+  }
+}
+/* header */
+.why-choose-creative-writing__header {
+  padding: 0 15px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.why-choose-creative-writing--title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 113%;
+  text-align: center;
+  color: #1E266D;
+  margin-bottom: 20px;
+}
+.why-choose-creative-writing--subtitle {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 27px;
+  text-align: center;
+  color: #0E2A72;
+  max-width: 100%;
+}
+@media (min-width: 768px) {
+  .why-choose-creative-writing__header {
+    margin-bottom: 40px;
+  }
+  .why-choose-creative-writing--title {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+}
+@media (min-width: 1200px) {
+  .why-choose-creative-writing__header {
+    margin-bottom: 60px;
+  }
+  .why-choose-creative-writing--title {
+    font-size: 36px;
+  }
+  .why-choose-creative-writing--subtitle {
+    max-width: 960px;
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media (min-width: 1440px) {
+  .why-choose-creative-writing__header {
+    margin-bottom: 80px;
+  }
+  .why-choose-creative-writing--title {
+    font-size: 40px;
+  }
+}
+
+/* list */
+.why-choose-creative-writing__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+.why-choose-creative-writing__list-item {
+  padding: 0 15px;
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+.why-choose-creative-writing__list-item p {
+  font-size: 18px;
+  color: #1E266D;
+}
+.why-choose-creative-writing__list-item-wraper {
+  background: #FFFFFF;
+  box-shadow: 10px 10px 30px rgba(218, 233, 242, 0.7);
+  border-radius: 18px;
+  height: 100%;
+  padding: 40px 35px;
+}
+.why-choose-creative-writing__list-item-wraper:hover .icon {
+  visibility:visible!important;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+  animation-iteration-count:infinite;
+}
+.why-choose-creative-writing__list-item-wraper .icon {
+  margin-bottom: 35px;
+  display: inline-block;
+}
+@media (min-width: 480px) {
+  .why-choose-creative-writing__list-item {
+    max-width: 50%;
+  }
+}
+@media (min-width: 768px) {
+  .why-choose-creative-writing__list {
+    margin-bottom: 50px;
+  }
+
+}
+@media screen and (min-width: 1024px) {
+  .why-choose-creative-writing__list-item {
+    max-width: 33.33%;
+  }
+}
+@media (min-width: 1200px) {
+  .why-choose-creative-writing__list {
+    margin-bottom: 60px;
+  }
+  .why-choose-creative-writing__list-item {
+    max-width: 350px;
+    height: 280px;
+  }
+}
+@media (min-width: 1440px) {
+  .why-choose-creative-writing__list {
+    margin-bottom: 70px;
+  }
+}
+@media (min-width: 1780px) {
+  .why-choose-creative-writing__list {
+    flex-direction: row-reverse;
+    flex-wrap: wrap-reverse;
+  }
+  .why-choose-creative-writing__list-item:nth-child(1) {
+    order: 9;
+  }
+  .why-choose-creative-writing__list-item:nth-child(2) {
+    order: 8;
+  }
+  .why-choose-creative-writing__list-item:nth-child(3) {
+    order: 7;
+  }
+  .why-choose-creative-writing__list-item:nth-child(4) {
+    order: 6;
+  }
+  .why-choose-creative-writing__list-item:nth-child(5) {
+    order: 5;
+  }
+  .why-choose-creative-writing__list-item:nth-child(6) {
+    order: 4;
+  }
+  .why-choose-creative-writing__list-item:nth-child(7) {
+    order: 3;
+  }
+  .why-choose-creative-writing__list-item:nth-child(8) {
+    order: 2;
+  }
+  .why-choose-creative-writing__list-item:nth-child(9) {
+    order: 1;
+  }
+}
+
+/* footer */
+.why-choose-creative-writing__footer {
+  text-align: center;
+}

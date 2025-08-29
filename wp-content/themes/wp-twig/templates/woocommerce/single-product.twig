@@ -1,0 +1,38 @@
+{% extends "base.twig" %}
+{% set site_wrapper_class = 'container-fluid p-0' %}
+{% block content %}
+
+    {% do action('woocommerce_before_single_product') %}
+
+    <article itemscope itemtype="http://schema.org/Product" class="single-product-details {{ post.class }}">
+        <div class="product-details-content">
+            <div class="row product-details-box">
+                <div class="col-lg-6 col-md-12 p-0">
+                    <div class="entry-images">
+                        <img data-src="{{ post.thumbnail.src }}" width="303" height="254" class="m-auto d-block lazy" alt="{{ post.title}}" />
+                        <div class="d-flex">
+                            {% do action('woocommerce_product_thumbnails') %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 p-0">
+                    <div class="summary entry-summary">
+                        {% do action('woocommerce_single_product_summary') %}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+       <div class="mt-5 related-product-box">
+        {% do action('woocommerce_after_single_product_summary') %}
+       </div>
+
+        <meta itemprop="url" content="{{ post.link }}" />
+
+    </article>
+
+
+    {% do action('woocommerce_after_single_product') %}
+
+{% endblock  %}

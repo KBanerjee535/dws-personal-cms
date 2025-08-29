@@ -1,0 +1,895 @@
+
+.industry-hospitality {
+  background: #F5FAFF;
+}
+
+/* -------
+Banner
+-------- */
+.industry-hospitality-banner .banner-img {
+  margin-bottom: 30px;
+}
+.industry-hospitality-banner .banner-title {
+  text-transform: capitalize;
+}
+
+@media (min-width: 768px) { 
+  .industry-hospitality-banner .row {
+    z-index: 99;
+  }
+  .industry-hospitality-banner .banner-title {
+    text-transform: capitalize;
+    font-size: 30px;
+  }
+  .industry-hospitality-banner .banner-img {
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 1200px) { 
+  .industry-hospitality-banner .row {
+    max-height: 345px;
+    align-items: flex-start !important;
+    justify-content: space-evenly;
+  }
+  .industry-hospitality-banner .banner-img {
+    position: relative;
+    max-width: 400px;
+  }
+  .industry-hospitality-banner .banner-content {
+    max-width: 510px;
+    position: relative;
+    top: 42px;
+  }
+  .industry-hospitality-banner .banner-title {
+    font-size: 46px;
+    line-height: 48px;
+  }
+}
+@media (min-width: 1440px) {
+  .industry-hospitality-banner {
+    position: relative;
+    z-index: 0;
+  }
+ 
+  .industry-hospitality-banner .container {
+    max-width: 1230px;
+  }
+  .industry-hospitality-banner .row {
+    align-items: flex-start;
+  }
+  .industry-hospitality-banner .banner-title {
+    line-height: 60px;
+    font-size: 50px;
+    margin-bottom: 24px;
+  }
+  .industry-hospitality-banner .btn {
+    padding: 17px 36px;
+  }
+  .industry-hospitality-banner:after {
+    content: "";
+    background: url(../../static/images/banner-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    right: -17px;
+    top: 70px;
+    height: 252px;
+    width: 146px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto; 
+  }
+}
+@media (min-width: 1680px) {
+  .industry-hospitality-banner .row {
+    max-height: 345px;
+    align-items: flex-start !important;
+    justify-content: space-between;
+  }
+  .industry-hospitality-banner .banner-img {
+    position: relative;
+    left: -35px;
+    top: -59px;
+    max-width: 522px;
+  }
+  .industry-hospitality-banner .banner-content {
+    max-width: 510px;
+    position: relative;
+    top: 42px;
+    left: -10px;
+  }
+  .industry-hospitality-banner .banner-title {
+    font-size: 60px;
+  }
+}
+
+
+/* --------
+Hospitality 
+-------- */
+.hospitality .whatblog {
+  padding-top: 50px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.hospitality .whatblog .whatblog__triangle,
+.choose__half--content h1 {
+  display: none;
+}
+.hospitality .whatblog .desc {
+  padding: 0 20px;
+}
+.choose {
+  background: transparent;
+  padding-top: 0;
+}
+
+@media (min-width: 768px) {
+  .hospitality .whatblog {
+    padding-top: 60px;
+  }
+}
+@media (min-width: 1200px) {
+  .hospitality .whatblog {
+    padding-top: 80px;
+  }
+}
+@media (min-width: 1440px) {
+  .hospitality .whatblog {
+    padding-top: 100px;
+  }
+}
+@media (min-width: 1680px) {
+  .choose {
+    padding-bottom: 45px;
+  } 
+  .hospitality .whatblog {
+    padding-top: 120px;
+  }
+}
+
+
+/* --------------------
+Readers are the Rulers! 
+-------------------- */
+.readers-rulers {
+  position: relative;
+  z-index: 0;
+}
+.readers-rulers .choose__dots-image {
+  display: none !important;
+}
+.readers-rulers .choose__half--image {
+  text-align: left;
+  margin-bottom: 0;
+  width: 650px;
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+.choose__half--content p {
+  text-align: left;
+}
+.choose__half--content h3 {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 130%;
+  color: #1E266D;
+  position: relative;
+  padding-left: 60px;
+  margin-bottom: 40px;
+}
+.choose__half--content h3::before {
+  content: "";
+  position: absolute;
+  background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+  box-shadow: 56.27px 50px 56.27px rgba(178, 191, 211, 0.6);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  left: 0;
+}
+.choose__half--content ul,
+.choose__half--content h3 ~ p {
+  padding-left: 60px;
+  margin-bottom: 50px;
+}
+.choose__half--content ul li:after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 21px;
+  height: 21px;
+  background: url(../../static/images/check.svg) center center no-repeat transparent;
+  background-size: 100% 100%;
+}
+.choose__half--content p ~ ul {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  .choose__column > .container {
+    max-width: 1165px;
+  }
+  .choose__half--content {
+    padding-left: 100px;
+  }
+  .readers-rulers::before {
+    content: '';
+    position: absolute;
+    left: 50px;
+    background: url(../../static/images/industry.svg) no-repeat top left;
+    background-size: auto;
+    width: 180px;
+    height: 600px;
+    z-index: -1;
+    top: -140px;
+  }
+  .readers-rulers .choose__half--image {
+    text-align: left;
+    margin-bottom: 0;
+    position: relative;
+    left: 60px;
+    top: 5px;
+    width: 650px;
+    max-width: 650px;
+  }
+}
+@media (min-width: 1680px) {
+  .choose__half--content {
+    margin-bottom: 30px;
+  }
+  .choose__half--content ul {
+    padding-left: 60px;
+    margin-bottom: 50px;
+  }
+  .choose__half--content h3 {
+    font-size: 26px;
+    padding-left: 65px;
+    margin-bottom: 34px;
+  }
+  .choose__half--content h3 ~ p {
+    padding-left: 65px;
+    margin-bottom: 0;
+  }
+  .readers-rulers .choose__column {
+    padding-top: 50px;
+  }
+}
+
+
+/* ------------
+SEO Rules
+------------ */
+.choose__column--item-box-wrapper h5 {
+  font-size: 16px;
+  word-wrap: break-word;
+}
+.choose__column--item .row {
+  justify-content: center;
+}
+
+@media (min-width: 360px) {
+  .choose__column--item-box {
+    max-width: 50%;
+  }
+}
+@media (min-width: 575px) { 
+  .choose__column--item-box-wrapper h5 {
+    font-size: 18px;
+  }
+}
+@media (min-width: 768px) {
+  .choose__column--item-box {
+    max-width: 33.33%;
+  } 
+  .choose__column--item-box-wrapper {
+    height: 180px;
+  }
+}
+@media (min-width: 992px) {
+  .choose__column--item-box {
+    max-width: 20%;
+  }
+}
+@media (min-width: 1680px) { 
+  .choose__column--item {
+    margin-bottom: 33px;
+  }
+ 
+}
+
+
+/* ------------
+Virtual Readers
+------------ */
+.virtual-readers {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.virtual-readers .marketing-list--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 26px;
+  line-height: 130%;
+  color: #1E266D;
+  position: relative;
+}
+.virtual-readers .marketing-list__wraper h3 {
+  display: none;
+}
+.virtual-readers .service-poster {
+  text-align: center;
+}
+
+@media (min-width: 768px) { 
+  .virtual-readers {
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+  .virtual-readers .service-poster {
+    text-align: left;
+  }
+}
+@media (min-width: 992px) { 
+  .virtual-readers .marketing-list--title {
+    font-size: 26px;
+    text-align: left;
+  }
+  .virtual-readers .marketing-list--title::before {
+    content: "";
+    position: absolute;
+    background: radial-gradient(88.69% 88.69% at 71.9% 11.31%, #62D0FF 0%, #3071AD 100%);
+    box-shadow: 56.27px 50px 56.27px rgb(178 191 211 / 60%);
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    left: -30px;
+  }
+  .virtual-readers .marketing-list__wraper  {
+    position: relative;
+    top: -39px;
+  }
+  .marketing-list-with-poster__wraper {
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 1336px) { 
+  .virtual-readers {
+    padding-top: 100px;
+    padding-bottom: 50px;
+  }
+  .virtual-readers .marketing-list--title::before {
+    width: 35px;
+    height: 35px;
+    left: -40px;
+  }
+  .virtual-readers .service-poster {
+    max-width: 58%;
+    flex: 0 0 58%;
+  }
+  .virtual-readers .marketing-list__wraper  {
+    max-width: 42%;
+    flex: 0 0 42%;
+    top: -39px;
+  }
+} 
+@media (min-width: 1440px) { 
+  .virtual-readers {
+    position: relative;
+    z-index: 0;
+  }
+  .virtual-readers .marketing-list-with-poster .container {
+    max-width: 1295px;
+  }
+  .virtual-readers .service-poster {
+    max-width: 58%;
+    flex: 0 0 58%;
+  }
+  .virtual-readers .marketing-list__wraper  {
+    max-width: 42%;
+    flex: 0 0 42%;
+    top: -39px;
+  }
+  .virtual-readers:after {
+    content: '';
+    position: absolute;
+    right: -200px;
+    top: 10px;
+    background: url(../../../../../wp-content/uploads/2020/11/dots-img3.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 490px;
+    height: 220px;
+    z-index: -1;
+    transform: rotate(90deg);
+  }
+}
+@media (min-width: 1680px) {
+  .virtual-readers {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+  .virtual-readers .service-poster {
+    padding-top: 12px;
+    padding-right: 70px;
+  }
+  .virtual-readers .marketing-list--title::before {
+    left: -60px;
+  }
+ 
+}
+@media (min-width: 1680px) {
+  .virtual-readers:after {
+    right: -120px;
+  }
+}
+
+
+/* -------------------
+Check Out Our Services
+------------------- */
+.industry-hospitality .check-out-our-services-image--watermark {
+  display: none;
+}
+.industry-hospitality .check-out-our-services-image {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+}
+
+@media (min-width: 1440px) {  
+  .industry-hospitality .dws-bounce-ball {
+    display: inline-block;
+    position: absolute;
+    top: 37px;
+    left: 10px;
+  }
+  .industry-hospitality .dws-bounce-ball svg {
+    width: 120px;
+    height: 120px;
+  }
+  .industry-hospitality .check-out-our-services-image:after {
+    content: "";
+    background: url(../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    left: -190px;
+    bottom: 200px;
+    height: 555px;
+    width: 250px;
+  }
+  .industry-hospitality .wp-block-lazyblock-check-out-our-services-image:after {
+    content: "";
+    background: url(../../static/images/our-service2.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    right: 10px;
+    top: 75px;
+    height: 645px;
+    width: 250px;
+    transform: rotate(0deg);
+  }
+}
+@media (min-width: 1680px) { 
+  .check-out-our-services-image--item {
+    margin-bottom: 0;
+  }
+  .check-out-our-services-image--title {
+    margin-bottom: 70px;
+  }
+  .check-out-our-services-image .btn-knowmore {
+    margin-top: 35px;
+  }
+  .industry-hospitality .check-out-our-services-image {
+    margin-bottom: 125px;
+    padding-top: 122px;
+  }
+}
+@media (min-width: 1920px) {
+  .industry-hospitality .check-out-our-services-image:after {
+    left: -29px;
+  }
+}
+
+
+/* -----------
+Why Choose Us?
+----------- */
+.whychoose {
+  padding: 50px 15px;
+  background: transparent;
+}
+.rewriting__item--wrapper {
+  display: flex;
+  padding: 30px;
+  height: 100%;
+}
+.rewriting__item--wrapper-image {
+  width: auto;
+  margin-right: 22px;
+  width: 30px;
+}
+.rewriting__item > .container > .row > [class*="col-"] {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.rewriting__item--button p {
+  max-width: 100%;
+  margin-bottom: 0;
+}
+.rewriting__item--button .btn.btn-secondary {
+  display: none;
+}
+.rewriting__item--wrapper-image {
+  margin-right: 0px;
+}
+
+@media (min-width: 768x) {
+  .whychoose {
+    padding: 50px 0px;
+  }
+}
+@media (min-width: 992px) { 
+  .rewriting__item > .container > .row > [class*="col-"] {
+    max-width: 25%;
+  }
+  
+  .rewriting__item--wrapper {
+    padding: 20px;
+  }
+}
+@media (min-width: 1025px) { 
+  .rewriting__item--wrapper h4 {
+    padding-left: 15px;
+  }
+}
+@media (min-width: 1366px) {
+  .rewriting__item--wrapper-image {
+    width: 40px;
+  }
+}
+@media (min-width: 1366px) {
+  .rewriting__item > .container > .row > [class*="col-"] {
+    padding-left: 15px;
+    padding-right: 15px;
+    max-width: 25%;
+    flex: 0 0 25%;
+  }
+}
+@media (min-width: 1440px) {
+  .whychoose {
+    padding: 50px 0 82px;
+  }
+  .rewriting__item > .container {
+    max-width: 1300px;
+  } 
+  .rewriting__item > .container .row {
+    max-width: 1136px;
+    margin-left: auto;
+    margin-right: auto;
+  }  
+  .whychoose__header .title {
+    margin-bottom: 40px;
+  }
+  .rewriting__item--button {
+    margin-top: 50px;
+  }
+  .rewriting__item--button p {
+    max-width: 100%;
+  }
+  .rewriting__item--wrapper {
+    padding: 40px 40px 40px 35px;
+  }
+}
+@media (min-width: 1680px) {
+  .whychoose {
+    padding: 50px 0 130px;
+  }
+  .rewriting__item--wrapper h4 {
+    padding-left: 22px;
+  }
+  .rewriting__item--wrapper-image {
+    width: 50px;
+  }
+}
+
+/* -------------------------------
+Why Das Writing Services Pvt Ltd.?
+------------------------------- */
+@media (min-width: 768px) {
+  .pvt__top .title {
+    font-size: 40px;
+  }
+  .pvt > .container > .row > [class*="col-"] {
+    max-width: 50%;
+  }
+}
+@media (min-width: 1366px) {
+  .pvt__top .title {
+    font-size: 60px;
+  }
+}
+@media (min-width: 1440px) {
+  .pvt {
+    position: relative;
+    z-index: 0;
+  }
+  .pvt:after {
+    content: '';
+    position: absolute;
+    right: 23px;
+    bottom: -83px;
+    background: url(../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: contain;
+    width: 250px;
+    height: 550px;
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) {
+  .pvt > .container {
+    max-width: 1515px;
+  }
+  .pvt .row {
+    margin-left: -40px;
+    margin-right: -40px;
+  }
+  .pvt .row .col-lg-4 {
+    max-width: 520px;
+  }
+  .pvt > .container > .row > [class*="col-"] {
+    margin-bottom: 62px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+
+/* -----------------------
+Frequently Asked Questions
+----------------------- */
+.location-faqs {
+  background: transparent;
+  margin-bottom: 40px;
+}
+.location-faqs-footer .buttons-block__wraper a {
+  margin-top: 0 !important;
+}
+.location-faqs-footer {
+  margin-bottom: 30px;
+}
+.location-faqs .list-title {
+  min-height: 35px;
+  background-position: 99% top;
+}
+@media (min-width: 1200px) {
+  .location-faqs-footer {
+    margin-bottom: 45px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-faqs .container {
+    max-width: 1515px;
+  }  
+  .location-faqs {
+    padding-top: 30px;
+    margin-bottom: 65px;
+  }
+  .location-faqs .top-header {
+    margin-bottom: 50px;
+  }
+  .location-faqs-footer {
+    margin-bottom: 60px;
+  }
+}
+
+
+/* ----------------------------------------------------------------
+How a professional content writing agency enriches website content?
+---------------------------------------------------------------- */
+.professional-content-writing-agency {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 50px 0;
+}
+.professional-content-writing-agency .agency__haeder--content {
+  margin-bottom: 30px;
+}
+.professional-content-writing-agency .agency__haeder--content h2 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 113%;
+  text-align: center;
+  color: #1E266D;
+  margin-bottom: 15px;
+}
+.professional-content-writing-agency .agency__haeder--content p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #1E266D;
+  margin-bottom: 0;
+}
+.professional-content-writing-agency .agency__column {
+  margin-bottom: 70px;
+}
+.professional-content-writing-agency .agency__column .row {
+  justify-content: center;
+}
+.agency__column .col-lg-4.col-md-6 {
+  max-width: 460px;
+  padding: 0;
+  border-right: 1px solid #C4C4C4;
+}
+.professional-content-writing-agency .agency__column--item {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  height: 100%;
+  width: 100%;
+  padding-right: 20px;
+  padding-left: 20px;
+  margin-bottom: 30px;
+}
+.professional-content-writing-agency .agency__column--item-icon {
+  margin-right: 15px;
+  width: 65px;
+  display: inline-block;
+}
+.professional-content-writing-agency .agency__column--item-icon img {
+  min-width: 65px;
+  max-width: 65px;
+}
+.professional-content-writing-agency .agency__footer--box {
+  text-align: center;
+}
+.professional-content-writing-agency .agency__footer--box h3 {
+  font-size: 20px;
+}
+.professional-content-writing-agency .agency__column--item-info h4 {
+  font-size: 20px;
+}
+
+@media (min-width: 576px) {
+  .buttons-block__wraper .btn {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+}
+@media (min-width: 768px) {
+  .professional-content-writing-agency {
+    padding: 70px 0;
+  }
+  .agency__column .col-lg-4.col-md-6:nth-of-type(2n) {
+    border-right: none;
+  }
+}
+@media (min-width:992px) {
+  .agency__column .col-lg-4.col-md-6:nth-of-type(2n) {
+    border-right: 1px solid #C4C4C4;
+  }
+  .agency__column .col-lg-4.col-md-6:nth-of-type(3n) {
+    border-right: none;
+  }
+}
+@media (min-width: 1200px) {
+  .professional-content-writing-agency {
+    padding: 100px 0;
+  }
+  .professional-content-writing-agency .agency__haeder--content {
+    margin-bottom: 50px;
+  }
+  .professional-content-writing-agency .agency__haeder--content h2 {
+    font-size: 36px;
+    max-width: 770px;
+    margin-bottom: 25px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .professional-content-writing-agency .agency__haeder--content p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+  .professional-content-writing-agency .agency__column--item-icon {
+    width: 80px;
+    height: 80px;
+    margin-right: 25px;
+  }
+  .professional-content-writing-agency .agency__column--item-icon img {
+    min-width: 80px;
+    max-width: 80px;
+  }
+  .professional-content-writing-agency .agency__column--item {
+    padding-right: 40px;
+    padding-left: 40px;
+    height: 105px;
+  }
+  .professional-content-writing-agency .agency__footer--box h3 {
+    font-size: 24x;
+  }
+  .professional-content-writing-agency .agency__column--item-info h4 {
+    font-size: 23px;
+  }
+}
+@media (min-width: 1366px) {
+  .professional-content-writing-agency {
+    padding: 100px 0 50px;
+  }
+  .professional-content-writing-agency .agency__footer--box h3 {
+    max-width: 1120px;
+    display: inline-block;
+  }
+}
+@media (min-width: 1440px) { 
+  .professional-content-writing-agency {
+    position: relative;
+    z-index: 0;
+  }
+  .professional-content-writing-agency:after {
+    content: '';
+    position: absolute;
+    right: 80px;
+    bottom: 215px;
+    background: url(../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: contain;
+    width: 213px;
+    height: 470px;
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) { 
+  .professional-content-writing-agency .agency__column .container {
+    max-width: 1320px;
+  }
+  .professional-content-writing-agency .agency__haeder--content h2 {
+    font-size: 40px;
+    max-width: 770px;
+   
+    margin-bottom: 20px;
+  }
+  .professional-content-writing-agency .agency__footer--box h3 {
+    font-size: 28px;
+    max-width: 1120px;
+    display: inline-block;
+  }
+}
+@media (min-width: 1920px) {
+  .professional-content-writing-agency {
+    padding: 120px 0 60px;
+  }
+  .professional-content-writing-agency .agency__haeder--content {
+    margin-bottom: 60px;
+  }
+}
+
+
+/* contact us */
+@media (min-width: 1440px) {
+  .wp-block-lazyblock-contact-section-v1:before {
+    content: '';
+    position: absolute;
+    top: auto;
+    right: -500px;
+    background: url(../../static/images/rectangle.svg) no-repeat center;
+    background-size: contain;
+    width: 1030px;
+    height: 1030px;
+    z-index: -1;
+    bottom: 240px;
+    margin: auto;
+  }
+  .wp-block-lazyblock-contact-section-v1:after {
+    content: '';
+    position: absolute;
+    top: auto;
+    right: -50px;
+    background: url(../../static/images/reach-us.svg) no-repeat center;
+    background-size: auto;
+    width: 290px;
+    height: 800px;
+    z-index: -1;
+    bottom: 100px;
+    margin: auto;
+  }
+}

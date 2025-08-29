@@ -1,0 +1,274 @@
+.location-ethiopia {
+  background: var(--light-bg1);
+}
+@media screen and (min-width: 1366px) {
+  .location-ethiopia .header-social {
+    display: block !important;
+    left: 13px;
+    top: 246px;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .location-ethiopia .header-social {
+    top: 246px;
+  }
+}
+/* banner */
+.location-ethiopia .wp-block-lazyblock-about-banner .banner-img {
+  text-align: center;
+}
+.location-ethiopia .wp-block-lazyblock-about-banner .banner-img img {
+  max-width: 80%;
+}
+@media screen and (min-width: 992px) {
+  .location-ethiopia .wp-block-lazyblock-about-banner {
+    padding-top: 100px;
+    padding-bottom: 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-ethiopia .wp-block-lazyblock-about-banner .banner-img img {
+    max-width: 75%;
+  }
+  .location-ethiopia .wp-block-lazyblock-about-banner {
+    padding-top: 180px;
+    padding-bottom: 80px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-ethiopia .wp-block-lazyblock-about-banner {
+    padding-top: 100px;
+    padding-bottom: 0px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-ethiopia .wp-block-lazyblock-about-banner .banner-img img {
+    max-width: 80%;
+  }
+  
+}
+/* industry slider */
+.location-ethiopia .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-ethiopia .home-industry__slider {
+  margin: 0rem;
+  background: var(--white);
+  padding: 2rem 0 1rem;
+}
+/* checkout service list l3 */
+@media screen and (min-width: 1200px) {
+  .location-ethiopia .check-out-service-l3 {
+    background: none;
+  }
+  .location-ethiopia .check-out-service-l3 .container {
+    position: relative;
+    z-index: 1;
+  }
+  .location-ethiopia .check-out-service-l3:after {
+    content: '';
+    position: absolute;
+    bottom: 20%;
+    right: 0;
+    background: url(../../../static/images/dots-image.svg) no-repeat top right;
+    width: 213px;
+    height: 213px;
+    z-index: 0;
+  }
+  .location-ethiopia .check-out-service-l3 .after-image {
+    display: none;
+  }
+  .location-ethiopia .check-out-service-l3 .before-image {
+    top: auto;
+    bottom: 0;
+  }
+}
+/* order today image */
+@media screen and (min-width: 1200px) {
+  .location-ethiopia .order-today-image {
+    position: relative;
+  }
+  .location-ethiopia .order-today-image:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    background: url(../../../static/images/dots-image.svg) no-repeat top right;
+    width: 213px;
+    height: 472px;
+    z-index: 0;
+  }
+  .location-ethiopia .order-today-image .container {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* registered at */
+.location-ethiopia .registered-company {
+  background: none;
+  padding-top: 0;
+}
+.safari .registered-company__list .swiper-container {
+  height: 126px;
+}
+/* content writing ethiopia */
+@media screen and (min-width: 768px) {
+  .content-area__left {
+    text-align: center;
+  }
+  .section-title {
+    text-align: left;
+  }
+  .quote-tagline {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 992px) {
+  .content-area__left {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-ethiopia .content-writing-ethopia {
+    position: relative;
+  }
+  .location-ethiopia .content-writing-ethopia .container {
+    position: relative;
+    z-index: 1;
+  }
+  .location-ethiopia .content-writing-ethopia::before {
+    content: '';
+    position: absolute;
+    top: 100px;
+    left: 0;
+    background: url(../../../static/images/dots-image.svg) no-repeat top left;
+    width: 400px;
+    height: 213px;
+    z-index: 0;
+  }
+  .location-ethiopia .content-writing-ethopia::after {
+    content: '';
+    position: absolute;
+    top: -7%;
+    right: 5%;
+    background: url(../../../../../uploads/2020/12/bounce-ball.svg) no-repeat top right;
+    width: 127px;
+    height: 127px;
+    background-size: 127px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-ethiopia .content-writing-ethopia .container {
+    max-width: 1475px;
+  }
+
+}
+/* prominent companies image wrapper */
+.location-ethiopia .prominent_companies-image--wrapper {
+  background: none;
+  padding-top: 0;
+}
+.location-ethiopia .prominent_companies-image--wrapper .company-wrapper__after {
+  display: none;
+}
+@media screen and (min-width: 1700px) {
+  .location-ethiopia .marketing-list-with-poster .container {
+    max-width: 1475px;
+  }
+}
+/* need for digital marketing */
+@media screen and (min-width: 1680px) {
+  .marketing-list-with-poster .container {
+    max-width: 1475px;
+  }
+}
+/* button block */
+.cws-hyderabad-button-block .buttons-block {
+  padding: 25px 0;
+}
+@media screen and (min-width: 768px) {
+  .cws-hyderabad-button-block .buttons-block {
+    padding-top: 0;
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .cws-hyderabad-button-block .buttons-block {
+    padding-bottom: 90px;
+  }
+}
+/* Why you need professional service? */
+.location-ethiopia .service-professional__content h2 {
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.location-ethiopia .service-professional__content h5 {
+  display: none;
+}
+.location-ethiopia .service-professional__content .btn-green {
+  display: none;
+}
+.location-ethiopia .service-professional__slide--text {
+  display: none !important;
+}
+@media screen and (min-width: 1200px) {
+  .location-ethiopia .service-professional__content h2 {
+    font-size: 2.75rem;
+  }
+  .location-ethiopia .service-professional__dottd img {
+    visibility: hidden;
+  }
+  .location-ethiopia .service-professional__dottd {
+    background: url(../../../static/images/dots-image.svg) no-repeat top left;
+    width: 400px;
+    height: 213px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-ethiopia .service-professional__content h2 {
+    font-size: 3.75rem;
+  }
+}
+/* agencies work */
+
+.location-ethiopia .agencies-work.template2 .container {
+  position: relative;
+}
+@media screen and (min-width: 768px) {
+  .location-ethiopia .template2 .agencies-work__poster {
+    text-align: right;
+    bottom: 10%;
+  }
+}
+@media screen and (min-width: 992px) {
+  .location-ethiopia .template2 .agencies-work__poster {
+    bottom: 20%;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .location-ethiopia .work-list-item {
+    margin-bottom: 70px;
+  }
+  .location-ethiopia .work-list-item:last-of-type {
+    max-width: 55%;
+  }
+  .location-ethiopia .agencies-work.template2 {
+    padding-bottom: 120px;
+    margin-bottom: 0;
+  }
+  .location-ethiopia .template2 .agencies-work__poster {
+    bottom: 0;
+    right: 10%;
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-ethiopia .template2 .agencies-work__poster {
+    bottom: -10%;
+  }
+}
+/* location faqs */
+.location-ethiopia .location-faqs {
+  background: none;
+}

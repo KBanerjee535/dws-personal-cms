@@ -1,0 +1,194 @@
+.location-japan {
+  background: var(--light-bg1);
+}
+@media screen and (min-width: 1366px) {
+  .location-japan .header-social {
+    display: block !important;
+    left: 13px;
+    top: 206px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-japan .header-social {
+    top: 246px;
+  }
+}
+/* banner */
+.location-japan .wp-block-lazyblock-about-banner {
+  text-align: center;
+}
+.location-japan .wp-block-lazyblock-about-banner img {
+  max-width: 70%;
+}
+@media screen and (min-width: 1200px) {
+  .location-japan .wp-block-lazyblock-about-banner {
+    padding-top: 150px;
+    padding-bottom: 40px;
+    position: relative;
+    z-index: 0;
+  }
+  .location-japan .wp-block-lazyblock-about-banner:after {
+    content: "";
+    position: absolute;
+    background: url('../../../../../uploads/2021/01/inner-banner-bg-dots.svg') no-repeat 0 0;
+    background-size: auto;
+    width: 130px;
+    height: 252px;
+    top: 0;
+    right: 0;
+    padding-top: 4rem;
+    z-index: 1;
+    opacity: 1;
+    bottom: 0;
+    margin: auto;
+  }
+  .location-japan .wp-block-lazyblock-about-banner img {
+    max-width: 80%;
+  }
+}
+
+/* industry slider */
+.location-japan .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-japan .home-industry__slider {
+  margin: 0rem;
+  background: var(--white);
+  padding: 2rem 0 1rem;
+}
+/* check-out-our-services-image */
+.location-japan .check-out-our-services-image {
+  padding-top: 25px;
+}
+.location-japan .check-out-our-services-image--item-icon {
+  margin-bottom: 0;
+}
+@media screen and (min-width: 768px) {
+  .location-japan .check-out-our-services-image {
+    padding-top: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-japan .check-out-our-services-image {
+    padding-top: 100px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-japan .wp-block-lazyblock-check-out-our-services-image:after,
+  .location-japan .check-out-our-services-image:before {
+    display: none;
+  }
+  .location-japan .check-out-our-services-image:after {
+    bottom: 0;
+  }
+  .location-japan .check-out-our-services-image .dws-bounce-ball {
+    position: absolute;
+    bottom: 10px;
+    left: 3%;
+  }
+  .location-japan .check-out-our-services-image .dws-bounce-ball svg {
+    width: 100px;
+    height: 100px;
+  }
+  .location-japan .check-out-our-services-image--watermark {
+    bottom: -40%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-japan .check-out-our-services-image {
+    margin-bottom: 100px;
+  }
+  .location-japan .check-out-our-services-image .dws-bounce-ball {
+    left: 60px;
+  }
+}
+/* content writing japan */
+@media screen and (min-width: 1200px) {
+  .location-japan .full-width-image .container img {
+    margin-top: -120px;
+  }
+  .location-japan .voice-optimize-assistance .wave {
+    position: relative;
+  }
+  .location-japan .voice-optimize-assistance .wave:before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    background: url('../../../static/images/dots1.png') no-repeat top left;
+    width: 217px;
+    height: 217px;
+  }
+  .location-japan .voice-optimize-assistance p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-japan .voice-optimize-assistance .title {
+    margin-bottom: 60px;
+  }
+}
+/* prominent companies images */
+.location-japan .prominent_companies-image--wrapper {
+  background: linear-gradient(180deg, rgba(0, 109, 162, 0.082) 0%, rgba(0, 109, 162, 0.02) 100%);
+}
+/* registered company */
+.location-japan .registered-company {
+  background: none;
+  padding-top: 0;
+}
+.safari .location-japan .registered-company .swiper-container {
+  height: 126px;
+}
+/* client speak  */
+.safari .location-japan .clients-chats .swiper-container {
+  height: 432px;
+}
+.safari .location-japan .clients-pic .swiper-container {
+  height: 72px;
+}
+@media screen and (min-width: 768px) {
+  .safari .location-japan .clients-chats .swiper-container {
+    height: 368px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .safari .location-japan .clients-chats .swiper-container {
+    height: 402px;
+  }
+}
+/* after-reasons-to-rely */
+.after-reasons-to-rely {
+  padding-bottom: 25px;
+}
+@media screen and (min-width: 768px) {
+  .after-reasons-to-rely {
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .after-reasons-to-rely {
+    padding-bottom: 105px;
+  }
+}
+/* dws motto - template2 */
+.location-japan .dws-motto {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+}
+@media screen and (min-width: 1440px) {
+  .location-japan .dws-motto {
+    position: relative;
+  }
+  .location-japan .dws-motto:before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    background: url(../../../static/images/dots-image.png) no-repeat top left;
+    width: 214px;
+    height: 472px;
+  }
+}

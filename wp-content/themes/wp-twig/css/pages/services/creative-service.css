@@ -1,0 +1,47 @@
+/* Banner */
+@media screen and (min-width: 1280px) {
+  .portfolio-banner .banner-title {
+    font-size: 40px;
+    margin-bottom: 32px;
+  }
+  .service-page-6 .portfolio-banner--poster img {
+    width: auto;
+    max-width: 342px;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .service-page-6 .portfolio-banner--poster img {
+    max-width: 381px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .portfolio-banner .banner-title {
+    font-size: 50px;
+  }
+  .service-page-6 .portfolio-banner--poster img {
+    max-width: 423px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .portfolio-banner .banner-title {
+    font-size: 60px;
+  }
+  .service-page-6 .portfolio-banner--poster img {
+    max-width: 557px;
+  }
+}
+
+/* List */
+.service-benefit__list-item:before { 
+  top: 3px;
+}
+@media screen and (min-width: 992px) {
+  .service-benefit__list-item:before { 
+    top: -2px;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .service-benefit__list-item:before { 
+    top: -4px;
+  }
+}

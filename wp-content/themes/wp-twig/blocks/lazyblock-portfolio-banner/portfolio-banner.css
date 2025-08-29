@@ -1,0 +1,88 @@
+.portfolio-banner {
+  background: url(../../static/images/about-banner-bg.jpg) no-repeat top left;
+  background-size: cover;
+  padding: 15rem 2rem 2rem;
+  position: relative;
+}
+.portfolio-banner--cntbox {
+  text-align: center;
+}
+.portfolio-banner .banner-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.6em;
+  line-height: 1.2;
+  color: #fff;
+  margin: 0 0 2rem;
+}
+.portfolio-banner--poster img {
+  width: 30%;
+}
+.portfolio-banner--poster {
+  text-align: center;
+}
+.portfolio-banner .btn {
+  font-size: 0.8em;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(90deg, var(--btn-grad3, #00b3dA), var(--btn-grad4, #00daa6) 51%, var(--btn-grad3, #00b3dA)) var(--x, 0)/ 200%;
+  border-radius: 6px;
+  padding: 16px 36px;
+  border: none;
+  display: inline-block;
+  transition: all 0.4s ease;
+}
+.portfolio-banner .btn:hover {
+  --x: 100%;
+  color: #fff;
+}
+@media screen and (min-width: 768px) {
+  .portfolio-banner--cntbox {
+    text-align: left;
+  }
+  .portfolio-banner .banner-title {
+    font-size: 2.5em;
+  }
+  .portfolio-banner--poster img {
+    width: 77%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .portfolio-banner .banner-title {
+    font-size: 3em;
+    margin-bottom: 4rem;
+  }
+  .portfolio-banner .btn {
+    font-size: 1em;
+  }
+  .portfolio-banner {
+    padding-bottom: 3rem;
+    padding-top: 12rem;
+  }
+  
+}
+@media screen and (min-width: 1700px) {
+  .portfolio-banner--cntbox {
+    padding-left: 40px;
+  }
+  .portfolio-banner .banner-title {
+    font-size: 3.75em;
+    max-width: 550px;
+    margin-top: 50px;
+    line-height: 60px;
+    letter-spacing: 0.4;
+    margin-bottom: 58px;
+  }
+  .portfolio-banner .btn {
+    font-size: 1.125em;
+  }
+
+  
+}
+
+@media screen and (min-width: 1920px) {
+  .portfolio-banner--poster img {
+    width: auto;
+  }
+}

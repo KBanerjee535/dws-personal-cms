@@ -1,0 +1,44 @@
+{% if posts.pagination.pages is not empty %}
+    <nav class="pagination-block">
+        <ul class="pagination">
+
+
+            {# Previous #}
+            {% if posts.pagination.prev %}
+                <li class="page-item prev">
+                    <a class="page-link" href="{{ posts.pagination.prev.link }}">Previous</a>
+                </li>
+            {% else %}
+                <li class="page-item prev disabled">
+                    <a class="page-link">Previous</a>
+                </li>
+            {% endif %}
+
+            {# Pages #}
+            {% for page in posts.pagination.pages %}
+                {% if page.link %}
+                    <li class="page-item">
+                        <a  href="{{ page.link }}" class="page-link {{ page.class }}">{{ page.title }}</a>
+                    </li>
+                {% else %}
+                    <li class="page-item current">
+                        <span class="page-link {{ page.class }}">{{ page.title }}</span>
+                    </li>
+                {% endif %}
+            {% endfor %}
+
+            {# Next #}
+            {% if posts.pagination.next %}
+                <li class="page-item next ">
+                    <a class="page-link" href="{{ posts.pagination.next.link }}">Next</a>
+                </li>
+            {% else %}
+                <li class="page-item next  disabled">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            {% endif %}
+
+
+        </ul>
+    </nav>
+{% endif %}

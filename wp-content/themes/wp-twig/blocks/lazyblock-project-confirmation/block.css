@@ -1,0 +1,344 @@
+.project-confirmation-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.project-confirmation-desc {
+  font-size: 1rem;
+  fill: var(--content-dark-blue);
+}
+.list-item1 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.list-item1 div {
+  text-align: center;
+}
+.list-item2 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.list-item2 div {
+  text-align: center;
+}
+.list-item3 {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  fill: var(--header-color1);
+}
+.list-item3 div {
+  text-align: center;
+}
+.list-item4 {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  fill: var(--header-color1);
+}
+.list-item4 div {
+  text-align: center;
+}
+.list-item5 {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 500;
+  fill: var(--header-color1);
+}
+.list-item5 div {
+  text-align: center;
+}
+.list-item6 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.list-item6 div {
+  text-align: center;
+}
+.list-item7 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.list-item7 div {
+  text-align: center;
+}
+.list-item8 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 500;
+  fill: var(--header-color1);
+}
+.list-item8 div {
+  text-align: center;
+}
+.list-item9 {
+  font-size: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+  fill: var(--header-color1);
+}
+.list-item9 div {
+  text-align: center;
+}
+.list-item10 {
+  font-size: 1rem;
+  line-height: 1.2;
+  font-weight: 500;
+  fill: var(--header-color1);
+}
+.list-item10 div {
+  text-align: center;
+}
+.project-confirmation-wrapper svg {
+  max-width: 100%;
+  height: auto;
+}
+.popup-modal {
+  background: var(--box-bg15);
+  border: 2px solid var(--border-blue3);
+  border-radius: 11.6766px;
+  filter: drop-shadow(-4.7066px 5.0299px 6.7066px rgba(20, 48, 158, 0.1));
+  padding: 30px 30px 10px;
+  width: 353px;
+  position: relative;
+}
+.popup-modal h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  margin-bottom: 30px;
+}
+.popup-modal p {
+  font-size: 1rem;
+  color: var(--header-color1);
+}
+.popup-modal .close {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  right: 10px;
+  top: 15px;
+}
+.popup-modal .close span {
+  width: 15px;
+  height: 15px;
+  position: relative;
+  display: inline-block;
+}
+.popup-modal .close span::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  border: 1px solid var(--blue1);
+  border-radius: 12px;
+  transform: rotate(45deg);
+}
+.popup-modal .close span::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  right: 0;
+  width: 100%;
+  height: 1px;
+  border: 1px solid var(--blue1);
+  border-radius: 12px;
+  transform: rotate(-45deg);
+}
+
+.popup-modal::before {
+  content: '';
+  position: absolute;
+  top: 35px;
+  left: -11px;
+  width: 16px;
+  height: 16px;
+  background: url(../../static/images/chat-arrow.png) no-repeat center left;
+}
+.object-wapper {
+  padding-left: 17px;
+  padding-right: 17px;
+  display: none;
+}
+.large-desktop {
+  display: none;
+}
+.small-version {
+  text-align: center;
+}
+.project-confirmation-wrapper .small-version svg {
+  max-width: 400px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.popup-modal .close:focus {
+  outline: none;
+  box-shadow: none;
+}
+.safari .popup-modal {
+  position: fixed;
+  filter: none;
+}
+@media screen and (min-width: 768px) {
+  .project-confirmation-title {
+    font-size: 1.25rem;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .project-confirmation-title {
+    font-size: 2.5rem;
+  }
+  .project-confirmation-desc {
+    font-size: 1.125rem;
+  }
+  .list-item1 {
+    font-size: 1.875rem;
+  }
+  .list-item2,
+  .list-item3,
+  .list-item6,
+  .list-item7,
+  .list-item9 {
+    font-size: 1.25rem;
+  }
+  .list-item4,
+  .list-item5,
+  .list-item8,
+  .list-item10 {
+    font-size: 1.5rem;
+  }
+  .project-confirmation-wrapper .container {
+    position: relative;
+  }
+  #chart-content4.popup-modal::before,
+  #chart-content8.popup-modal::before {
+    top: 98%;
+    left: 16px;
+    transform: rotate(-90deg);
+  }
+  .large-desktop {
+    display: block;
+  }
+  .small-version {
+    display: none;
+  }
+}
+@media screen and (min-width: 1550px) {
+  .project-confirmation-wrapper .container {
+    max-width: 1464px;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .list-item1 {
+    width: 125px;
+    font-weight: 500;
+    font-size: 14px;
+  }
+  .list-item2 {
+    font-weight: 500;
+    width: 84px;
+    font-size: 14px
+  }
+  .list-item3 {
+    width: 113px;
+    font-size: 14px;
+  }
+  .list-item4 {
+    width: 73px;
+    font-size: 14px;
+  }
+  .list-item5 {
+    width: 106px;
+    font-size: 14px;
+  }
+  .list-item7,
+  .list-item6,
+  .list-item9 {
+    width: 106px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .list-item8 {
+    width: 106px;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+  .list-item10 {
+    width: 215px;
+    font-size: 14px;
+  }
+  .project-confirmation-desc {
+    width: 125px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1;
+  }
+  .popup-modal {
+    width: 100%;
+    text-align: left;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .popup-modal h4,
+  .popup-modal p {
+    font-size: 14px;
+  }
+  .popup-modal h4 {
+    margin-bottom: 12px;
+  }
+  #chart-content2a.popup-modal::before {
+    top: 55px;
+    left: 100%;
+    margin-left: -5px;
+    transform: rotate(180deg);
+  }
+  #chart-content3a.popup-modal::before {
+    top: 98%;
+    left: 15px;
+    transform: rotate(-90deg);
+  }
+  #chart-content4a.popup-modal::before {
+    top: 88%;
+    left: 100%;
+    margin-left: -5px;
+    transform: rotate(180deg);
+  }
+  #chart-content5a.popup-modal::before {
+    top: 97%;
+    left: 15px;
+    transform: rotate(-90deg);
+  }
+  #chart-content6a.popup-modal::before {
+    top: 97%;
+    left: 15px;
+    transform: rotate(-90deg);
+  }
+  #chart-content8a.popup-modal::before {
+    top: 20%;
+    left: 100%;
+    margin-left: -5px;
+    transform: rotate(180deg);
+  }
+  #chart-content9a.popup-modal::before {
+    top: 50%;
+    left: 100%;
+    margin-left: -5px;
+    transform: rotate(180deg);
+  }
+  #chart-content10a.popup-modal::before {
+    top: 97%;
+    left: 30%;
+    transform: rotate(-90deg);
+  }
+}

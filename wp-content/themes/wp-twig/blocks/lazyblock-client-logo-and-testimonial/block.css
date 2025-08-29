@@ -1,0 +1,124 @@
+.client-logo--testimonials {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.5) 0%, rgba(207, 230, 249, 0) 78.93%);
+  padding: 25px;
+}
+.client-logo-sets ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  max-width: 640px;
+  width: 90%;
+  text-align: center;
+}
+.client-logo-sets ul li {
+  flex: 1 1 50%;
+  max-width: 50%;
+  padding: 15px;
+}
+.client-testimonail-sets .heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  margin-top: 25px;
+}
+.testimonial-box {
+  background: var(--white);
+  padding: 40px;
+}
+.testimonial-box .desc {
+  max-width: 780px;
+}
+.testimonial-box .name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  text-transform: uppercase;
+  margin: 0;
+}
+.testimonial-box .designation {
+  font-size: 1rem;
+  color: var(--header-color1);
+  margin-bottom: 0;
+}
+.testimonial-box .author {
+  display: flex;
+  align-items: center;
+}
+.testimonial-box .author img {
+  margin-right: 12px;
+}
+.case-study-btn .btn-green {
+  max-width: 150px;
+  font-size: 1rem;
+  padding: 10px 18px;
+}
+.testimonial-box .desc p {
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .client-logo--testimonials {
+    padding: 50px 15px;
+  }
+  .client-testimonail-sets .heading {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  .testimonial-box .bottom-section {
+    display: flex;
+    align-items: center;
+  }
+  .testimonial-box .author {
+    margin-right: 40px;
+  }
+  .client-logo-sets ul {
+    margin: 0 auto;
+  }
+}
+@media screen and (min-width: 992px) {
+  .client-testimonail-sets .heading {
+    margin-top: 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .client-logo-sets {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .client-logo--testimonials {
+    padding: 100px 0 80px;
+  }
+  .client-testimonail-sets .heading {
+    font-size: 3rem;
+    margin-bottom: 40px;
+  }
+  .testimonial-box .desc {
+    position: relative;
+    padding-left: 155px;
+  }
+  .testimonial-box .bottom-section {
+    padding-left: 155px;
+  }
+  .testimonial-box .desc:before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: url('../../static/images/quote-image.svg') no-repeat bottom left;
+    width: 142px;
+    height: 120px;
+  }
+  .testimonial-box .desc p {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    margin-bottom: 35px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .client-testimonail-sets .heading {
+    font-size: 3.75rem;
+  }
+  .testimonial-box .desc,
+  .testimonial-box .bottom-section {
+    padding-left: 185px;
+  }
+}

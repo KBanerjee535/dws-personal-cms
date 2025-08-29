@@ -1,0 +1,325 @@
+.website-blog {
+	padding: 40px 0 20px;
+	position: relative;
+}
+
+.website-blog__slide-text {
+	position: absolute;
+	top: 0px;
+	left: 0;
+}
+
+.website-blog__dotted--image {
+	position: absolute;
+	bottom: 84px;
+	right: 0;
+}
+
+.website-blog__top--content .title {
+    font-weight: bold;
+    font-size: 32px;
+    text-transform: capitalize;
+    color: #1E266D;
+    margin: 0 0 12px;
+}
+
+.website-blog__top--content p {
+	padding: 0px;
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: #0E2A72;
+	margin-bottom: 18px;
+}
+
+.website-blog__top--content p:last-child {
+	margin-bottom: 0;
+}
+.website-blog__top--image {
+  background: url(../../static/images/das-watermark-grad.svg) no-repeat top left;
+  background-size: auto;
+  padding-top: 65px;
+}
+.website-blog__top--content {
+	margin-bottom: 20px;
+}
+
+.website-blog__stock {
+	padding: 40px 0;
+}
+
+.website-blog__stock > .container {
+	max-width: 1108px;
+}
+
+.website-blog__stock-box h2 {
+	font-weight: 500;
+	font-size: 26px;
+	line-height: 1.13em;
+	color: #1E266D;
+	margin: 0 0 18px;
+}
+
+.website-blog__stock-box p {
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5em;
+    color: #0E2A72;
+    margin-bottom: 18px;
+}
+
+.website-blog__stock-box p:last-child {
+	margin-bottom: 0;
+}
+
+.website-blog__bottom > .container {
+	max-width: 1104px;
+}
+
+.website-blog__bottom > .container > .row > [class*="col-"] {
+	margin-bottom: 20px;
+}
+
+.website-blog__bottom--item {
+    background: rgba(207, 230, 249, 0.5);
+    border-radius: 6px;
+    padding: 16px 30px;
+}
+
+.website-blog__bottom-item-icon {
+	width: 60px;
+	float: left;
+}
+
+.website-blog__bottom-item-info {
+	float: left;
+	width: calc(100% - 60px);
+	padding-left: 16px;
+}
+
+.website-blog__bottom-item-info h5 {
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 1.35em;
+	color: #1E266D;
+	margin: 0;
+}
+
+.website-blog__bottom--content-wrapper {
+	text-align: center;
+	margin-top: 22px;
+}
+
+.website-blog__bottom--content-wrapper p {
+	padding: 0px;
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: #0E2A72;
+	margin-bottom: 18px;
+}
+
+.website-blog__bottom--content-wrapper p:last-child {
+	margin-bottom: 0;
+}
+
+.website-blog__bottom--content-wrapper__button { 
+    text-align: center;
+    margin-top: 54px;
+}
+
+.website-blog__bottom--content-wrapper__button .btn-secondary {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.388em;
+    text-align: center;
+    color: #1E266D;
+    display: block;
+    border: 2px solid #1E266D;
+    color: #1E266D;
+    padding: 18px 12px;
+    vertical-align: middle;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all .4s ease-in-out;
+}
+
+.website-blog__bottom--content-wrapper__button .btn-secondary:hover {
+	background: #1E266D;
+    color: #ffffff;
+}
+
+.website-blog__bottom--content-wrapper__button .btn-primary {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.388em;
+    text-align: center;
+    color: #1E266D;
+    display: block;
+    vertical-align: middle;
+    border-radius: 6px;
+    background: linear-gradient(91.22deg, #00DAA6 0.23%, #00B3DA 104.64%);
+    background-size: 200% 100%;
+    background-position: left bottom;
+    color: #ffffff;
+    padding: 18px 12px;
+    text-decoration: none;
+    transition: all .4s ease-in-out;
+}
+
+.website-blog__bottom--content-wrapper__button .btn-primary:hover {
+	background-position: right bottom;
+	color: #ffffff;
+}
+
+.website-blog__bottom--content-wrapper__button .btn + .btn {
+    margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+	.website-blog {
+		padding: 60px 0 40px;
+	}
+
+	.website-blog__top--content .title {
+		font-size: 48px;
+		margin: 0 0 18px;
+	}
+
+	.website-blog__top--content p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+
+	.website-blog__top--image {
+		text-align: center;
+	}
+
+	.website-blog__top--image img {
+		width: 100%;
+		max-width: 600px;
+		display: inline-block;
+	}
+
+	.website-blog__stock-box h2 {
+		font-size: 32px;
+		margin: 0 0 0;
+	}
+
+	.website-blog__stock-box p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+
+	.website-blog__stock {
+	    padding: 50px 0 60px;
+	}
+
+	.website-blog__bottom > .container > .row > [class*="col-"] {
+		margin-bottom: 30px;
+	}
+
+	.website-blog__bottom-item-info h5 {
+		font-size: 18px;
+	}
+
+	.website-blog__bottom--content-wrapper p {
+		font-size: 18px;
+		margin-bottom: 22px;
+	}
+
+	.website-blog__bottom--content-wrapper__button .btn-secondary {
+	    display: inline-block;
+	    padding: 16px 54px;
+	    font-size: 18px;
+	}
+
+	.website-blog__bottom--content-wrapper__button .btn-primary {
+		padding: 18px 44px;
+		font-size: 18px;
+		display: inline-block;
+	}
+
+	.website-blog__bottom--content-wrapper__button .btn + .btn {
+		margin-top: 0;
+		margin-left: 36px;
+	}
+}
+
+@media (min-width: 1025px) {
+	.website-blog {
+		padding: 116px 0 60px;
+	}
+
+	.website-blog__top--content .title {
+	    font-size: 60px;
+	    margin: 0 0 35px;
+	}
+
+	.website-blog__top--image {
+		text-align: right;
+	}
+
+	.website-blog__top--image {
+		padding-top: 90px;
+	}
+
+	.website-blog__top--content {
+		margin-bottom: 0;
+	}
+
+	.website-blog__stock-box h2 {
+		font-size: 40px;
+	}
+
+	.website-blog__stock {
+	    padding: 78px 0 84px;
+	}
+
+	.website-blog__bottom > .container > .row > [class*="col-"] {
+		margin-bottom: 52px;
+		padding-left: 21px;
+		padding-right: 21px;
+	}
+
+	.website-blog__bottom-item-info h5 {
+		font-size: 20px;
+	}
+
+	.website-blog__bottom-item-icon {
+	    width: 40px;
+	}
+
+	.website-blog__bottom-item-info {
+	    width: calc(100% - 40px);
+	}
+
+	.website-blog__bottom--item {
+	    padding: 29px 20px;
+	}
+
+	.website-blog__bottom--content-wrapper {
+		margin-top: 0;
+	}
+
+	.website-blog__bottom--content-wrapper__button {
+	    margin-top: 72px;
+	}
+}
+@media screen and (min-width: 1700px) {
+  .website-blog__top > .container {
+    max-width: 1524px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .website-blog__bottom-item-info h5 br {
+    display: none;
+  }
+}

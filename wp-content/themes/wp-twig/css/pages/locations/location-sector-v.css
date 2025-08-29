@@ -1,0 +1,44 @@
+
+.hiring-agency-sector-v .hcwa-header{
+  width: 100%;
+}
+
+@media screen and (min-width: 992px) {
+  .hiring-agency-sector-v .hcwa-list__wraper{
+    column-count: 1;
+  }
+  .hiring-agency-sector-v .list-blocks {
+    flex-direction: column-reverse;
+  }
+  .hiring-agency-sector-v .hcwa--poster {
+    margin-bottom: 0;
+  }
+  .hiring-agency-sector-v .hcwa-list-item:nth-of-type(1) {
+    margin-bottom: 70px;
+  }
+}
+
+@media screen and (min-width: 1199px) {
+  .hiring-agency-sector-v .hcwa-list__wraper{
+    column-count: 2;
+  }
+  .hiring-agency-sector-v .list-blocks {
+    flex-direction: column;
+  }
+  .hiring-agency-sector-v .hcwa--poster {
+    margin-bottom: 300px;
+  }
+  .hiring-agency-sector-v .hcwa-list-item:nth-of-type(1) {
+    margin-bottom: 240px;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .hiring-agency-sector-v .hcwa-list-item:nth-of-type(1) {
+    margin-bottom: 110px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .hiring-agency-sector-v .hcwa--poster {
+    margin-bottom: 150px;
+}
+}

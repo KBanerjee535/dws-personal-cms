@@ -1,0 +1,120 @@
+.service-list-with-poster{
+  padding-top: 40px;
+}
+.wp-block-lazyblock-marketing-aid-a-business .section-header {
+  text-align: center;
+}
+.wp-block-lazyblock-marketing-aid-a-business .service-list--title {
+  font-size: 1.5rem;
+  color: var(--header-color1);
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.wp-block-lazyblock-marketing-aid-a-business .section-header p {
+  color: var(--content-dark-blue);
+}
+.wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper {
+  background: var(--box-bg4);
+  border-radius: 16px;
+  box-shadow: 15px 20px 50px var(--shadow1);
+  padding: 40px 35px;
+  margin-top: 25px;
+  transition: all 0.4s ease;
+}
+.wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper:hover {
+  background: var(--border-blue1);
+}
+.wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper .type-of-list--icon {
+  margin-bottom: 25px;
+}
+.wp-block-lazyblock-marketing-aid-a-business .type-of-list--title {
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--header-color1);
+}
+.wp-block-lazyblock-marketing-aid-a-business .service-poster {
+  margin-top: 25px;
+  text-align: center;
+}
+@media screen and (min-width: 576px) {
+  .service-list-with-poster{
+    padding-top: 50px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .service-list-with-poster{
+    padding-top: 60px;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .service-list--title {
+    font-size: 2rem;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .service-list-with-poster__wraper {
+    margin-top: 40px;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .list-column {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+  }
+  .safari .wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper {
+    height: auto;
+  }
+  .safari .wp-block-lazyblock-marketing-aid-a-business .list-column:first-child .type-of-list__item-wrapper {
+    min-height: 400px;
+  }
+}
+@media screen and (min-width: 980px) {
+  .service-list-with-poster{
+    padding-top: 70px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .service-list-with-poster{
+    padding-top: 80px;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .service-list--title {
+    font-size: 2.75rem;
+    margin-bottom: 30px;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .section-header p {
+    font-size: 1.125rem;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .type-of-list--title {
+    font-size: 1.125rem;
+  }
+  .safari .wp-block-lazyblock-marketing-aid-a-business .list-column:first-child .type-of-list__item-wrapper {
+    min-height: 450px;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .service-poster {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .service-list-with-poster{
+    padding-top: 100px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-marketing-aid-a-business .service-list--title {
+    font-size: 3.75rem;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .service-list__wraper {
+    padding-right: 95px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .wp-block-lazyblock-marketing-aid-a-business .type-of-list--title br {
+    display: none;
+  }
+  .wp-block-lazyblock-marketing-aid-a-business .type-of-list__item-wrapper {
+    text-align: center;
+  }
+}

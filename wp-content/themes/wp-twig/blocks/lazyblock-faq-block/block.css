@@ -1,0 +1,92 @@
+.faq-block {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+}
+.faq-block .top-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.faq-block .heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.faq-block .item-wrapper {
+  position: relative;
+  padding-left: 50px;
+  padding-bottom: 20px;
+  padding-top: 15px;
+  background: url(../../static/images/faq-icon.svg) no-repeat 0 5px;
+  border-top: 1px solid rgba(156, 182, 255, 0.5);
+}
+.faq-block .list-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--header-color);
+  padding-right: 50px;
+  margin-bottom: 0;
+  cursor: pointer;
+  background: url(../../static/images/down-arrow-faq.svg) no-repeat right top;
+  background-size: 21px;
+}
+.faq-block .list-title.isClicked {
+  background: url(../../static/images/up-arrow-faq.svg) no-repeat right top;
+  background-size: 21px;
+}
+.faq-block .list-desc {
+  display: none;
+  padding-top: 20px;
+}
+.faq-block .list-desc p {
+  color: var(--header-color);
+}
+
+@media screen and (min-width: 768px) {
+  .faq-block .top-header {
+    margin-bottom: 30px;
+  }
+  .faq-block .heading {
+    font-size: 2.25rem;
+  }
+  .faq-block .list-item {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .faq-block .list-item:first-child .item-wrapper {
+    border-top: 0;
+  }
+  .faq-block .item-wrapper {
+    padding-top: 25px;
+    background-position: 0px 18px;
+  }
+  .faq-block {
+    padding: 50px 0;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .faq-block .top-header {
+    margin-bottom: 40px;
+  }
+  .faq-block .heading {
+    font-size: 2.75rem;
+  }
+  .faq-block .list-title {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    background-size: auto;
+  }
+  .faq-block .list-desc p {
+    font-size: 1.125rem;
+  }
+  .faq-block {
+    padding: 100px 0;
+  }
+  .faq-block .list-title.isClicked {
+    background-size: auto;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .faq-block .heading {
+    font-size: 3.75rem;
+  }
+}

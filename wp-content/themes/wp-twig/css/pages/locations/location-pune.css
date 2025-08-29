@@ -1,0 +1,770 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-pune {
+  background-color: #F3F7FE;
+}
+
+/* -----------------------------------
+Reuse Section: location banner section
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+.location-pune-banner.wp-block-lazyblock-about-banner .banner-title {
+  font-size: 32px;
+}
+}
+@media screen and (min-width: 1366px)  {
+  .location-pune .header-social {
+    display: block;
+    left: 13px;
+    top: 246px;
+   }
+  .location-pune-banner {
+    padding-bottom: 65px;
+  }
+  .location-pune-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  }
+  .location-pune-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-pune-banner .banner-img {
+    left: 140px;
+    top: -13px;
+    max-width: 480px;
+  }
+  .location-pune-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 120px;
+    line-height: 61px;
+    margin-bottom: 40px;
+    font-size: 50px;
+  }
+  .location-pune-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-pune-banner {
+    position: relative;
+    z-index: 0;
+  }
+  .location-pune-banner:after {
+    content: "";
+    background: url(../../../static/images/banner-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    right: 0;
+    top: -80px;
+    height: 252px;
+    width: 146px;
+    z-index: -1;
+    bottom: 0;
+    margin: auto;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-pune .header-social {
+    top: 246px
+   }
+  .location-pune-banner .row {
+    max-height: 460px;
+  }
+  .location-pune-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 640px;
+    letter-spacing: 0;
+    position: relative;
+    left: -13px;
+  }
+  .location-pune-banner .banner-img {
+    left: 150px;
+    max-width: 674px;
+    max-height: 650px;
+  }
+  .location-pune-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-pune .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 40px;
+  padding-bottom: 30px;
+}
+.location-pune .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-pune .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+@media screen and (min-width: 1440px) {
+  .location-pune .home-industry__slider .section-title {
+    margin-bottom: 52px;
+  }
+}
+/* -------------------
+Check Out Our Services
+------------------  */
+.location-pune .check-out-our-services-image {
+  padding-top: 50px;
+}
+.location-pune .check-out-our-services-image--item {
+  flex-direction: column;
+}
+.location-pune .check-out-our-services-image:after,
+.location-pune .check-out-our-services-image--watermark,
+.location-pune .check-out-our-services-image:before,
+.location-pune .check-out-our-services-image .dws-bounce-ball,
+.location-pune .check-out-our-services-image .dws-bounce-ball svg,
+.wp-block-lazyblock-check-out-our-services-image:after {
+  display: none;
+}
+@media  (min-width: 768px) {
+  .location-pune .check-out-our-services-image {
+    padding-top: 70px;
+  }
+}
+@media  (min-width: 992x) {
+  .location-pune .check-out-our-services-image {
+    padding-top: 90px;
+  }
+}
+@media  (min-width: 1344px) {
+  .location-pune .check-out-our-services-image {
+    padding-top: 100px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-pune .check-out-our-services-image {
+    position: relative;
+    z-index: 0;
+  }
+  .location-pune .check-out-our-services-image--title {
+    margin-bottom: 73px;
+  }
+  .location-pune .check-out-our-services-image .btn-knowmore {
+    margin-top: 50px;
+  }
+  .location-pune .wp-block-lazyblock-check-out-our-services-image:after {
+    top: -27px;
+  }
+  .location-pune .check-out-our-services-image:before {
+    top: 73px;  
+    background: url(../../../static/images/da_watermark.svg) no-repeat 0 0;
+  }
+}
+@media  (min-width: 1500px) {
+  .location-pune .check-out-our-services-image--watermark {
+    max-width: 120px;
+    left: 55px;
+    transform: rotate(180deg);
+    bottom: auto;
+    top: 50px;
+  }
+  .location-pune .check-out-our-services-image:before {
+    right: -100px;
+  }
+  .location-pune .check-out-our-services-image .dws-bounce-ball {
+    position: absolute;
+    right: 180px;
+    top: calc(100% + 490px);
+  }
+  .location-pune .check-out-our-services-image .dws-bounce-ball svg {
+    max-width: 110px;
+  }
+  
+  .location-pune .check-out-our-services-image--watermark,
+  .location-pune .check-out-our-services-image:before,
+  .location-pune .check-out-our-services-image .dws-bounce-ball,
+  .location-pune .check-out-our-services-image .dws-bounce-ball svg,
+  .wp-block-lazyblock-check-out-our-services-image:after {
+    display: block;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-pune .check-out-our-services-image--item-icon {
+    min-width: 190px;
+  }
+}
+
+/* --------------
+Our Clients Speak
+--------------- */
+.location-pune .avater {
+  display: none;
+}
+.location-pune .inspired-by {
+  text-align: center;
+}
+.our-clients-speak-2::after,
+.our-clients-speak-2 .container::before {
+  display: none;
+}
+
+@media  (min-width: 1440px) {
+  .location-pune .our-clients-speak-2 {
+    padding-bottom: 98px;
+  }
+  .location-pune .our-clients-speak-2 .swiper-container {
+    padding-bottom: 40px;
+  }
+  .location-pune .avater {
+    display: inline-block;
+  }
+  .location-pune .our-clients-speak-2__header {
+    margin-bottom: 35px;
+  }
+  .location-pune .our-clients-speak-2 {
+    padding-top: 40px;
+  }
+  .location-pune  .avter-1 {
+    top: -63px;
+    left: 228px;
+  }
+  .location-pune  .avter-2 {
+    top: 28px;
+    right: 90px;
+  }
+  .location-pune  .avter-3 {
+    top: -74px;
+    left: -110px;
+  }
+  .location-pune .our-clients-speak-2 {
+    position: relative;
+    z-index: 0;
+  }
+  .location-pune .our-clients-speak-2:before {
+    content: '';
+    position: absolute;
+    left: 53px;
+    top: 16px;
+    background: url(../../../static/images/checkout-dots.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 240px;
+    height: 570px;
+    z-index: -1;
+  }
+  .location-pune .our-clients-speak-2:after {
+    content: '';
+    position: absolute;
+    top: 150px;
+    right: 167px;
+    background: url(../../../static/images/dots1.png) no-repeat top left;
+    width: 216px;
+    height: 216px;
+    display: block;
+    left: auto;
+    opacity: 1;
+  }
+  .location-pune .our-clients-speak-2__list--item img {
+    width: 100%;
+  }
+}
+
+@media  (min-width: 1500px) {
+  .our-clients-speak-2::after,
+  .our-clients-speak-2 .container::before {
+    display: none;
+  }
+  .our-clients-speak-2 .container {
+    padding: 64px 110px;
+  }
+}
+
+/* ---------------------
+order today
+--------------------  */
+@media (min-width: 1680px) {
+  .location-pune .wp-block-lazyblock-order-today-image .order-today-image__wraper {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-pune .prominent_companies-image--wrapper {
+  background: transparent;
+  position: relative;
+}
+
+@media (min-width: 1440px) {
+  .location-pune .prominent_companies-image--wrapper .company-wrapper__after {
+    right: -66px;
+    bottom: -23px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-pune .prominent_companies-image--wrapper {
+      padding: 83px 0 0px;
+  }
+  .location-pune .prominent_companies-image--title {
+    margin-top: 72px;
+    max-width: 300px;
+  }
+  .location-pune .prominent_companies-image--wrapper .home_v1--title {
+    margin-bottom: 64px;
+  }
+  .location-pune .prominent_companies-image--wrapper .companies_cols:nth-of-type(2) {
+    margin-bottom: 0rem;
+    margin-left: -50px;
+  }
+  .location-pune .companies_cols:last-child {
+    margin-left: -60px;
+  }
+  .location-pune .prominent_companies-image--title {
+    margin-left: 14px;
+  }
+
+}
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service
+-------------------------------------------------- */
+
+/* container */
+@media  (min-width: 1680px) {
+  .location-pune .location-wise-content-writing-service .container {
+    max-width: 1510px;
+  }
+}
+/* container end */
+
+.location-pune .location-wise-content-writing-service .watermark {
+  display: none;
+}
+.location-pune .location-wise-content-writing-service__detailsbox {
+  margin-bottom: 20px;
+}
+.location-pune .location-wise-content-writing-service--subtitle {
+  display: none;
+ }
+.location-pune .location-wise-content-writing-service__details,
+.location-pune .location-wise-content-writing-service__poster {
+  width: 100%;
+}
+@media  (min-width: 992px) {
+  .location-pune .location-wise-content-writing-service__detailsbox {
+    flex-direction: row-reverse;
+  }
+  .location-pune .location-wise-content-writing-service__details {
+    width: 60%;
+  }
+  .location-pune .location-wise-content-writing-service__poster {
+    width: 40%;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-pune .location-wise-content-writing-service  {
+    padding-top: 113px;
+  }
+  .location-pune .location-wise-content-writing-service__detailsbox {
+    justify-content: space-between;
+    margin-bottom: 25px;
+  }
+  .location-pune .location-wise-content-writing-service--title {
+    margin-bottom: 20px;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-pune .location-wise-content-writing-service {
+    padding-bottom: 105px;
+  }
+  .location-pune .location-wise-content-writing-service__detailsbox {
+    align-items: flex-start;
+  }
+  .location-pune .location-wise-content-writing-service__poster {
+    top: 53px;
+    max-width: 497px;
+    max-height: 420px;
+    left: -26px;
+  }
+  .location-pune .score-percentage {
+    margin-bottom: 25px;
+  }
+  .location-pune .service-scoreboard-item {
+    margin-bottom: 67px;
+  }
+  .location-pune .location-wise-content-writing-service__details {
+    top: 70;
+    margin-left: 0;
+    width: 53%;
+  }
+  .location-wise-content-writing-service__details p {
+    line-height: 27px;
+  }
+}
+
+/*  ---------------
+ Registered Company
+----------------- */
+.location-pune  .registered-company {
+  background-color: transparent;
+}
+@media (min-width: 1680px) {
+  .location-pune  .registered-company {
+    padding-bottom: 54px;
+    padding-top: 75px;
+  }
+}
+
+
+/* ----------------------
+ What Is Website Content?
+----------------------- */
+.pune-website-content {
+  background: linear-gradient(
+180deg
+, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+  padding-bottom: 20px;
+  position: relative;
+  z-index: 0;
+}
+.pune-website-content .whatblog__content h4,
+.pune-website-content .whatblog__content--button,
+.pune-website-content .whatblog__triangle {
+  display: none;
+}
+.location-pune .buttons-block {
+  margin-bottom: 60px;
+}
+.location-pune .whatblog__content p br {
+  display: none;
+ }
+@media (min-width: 768px) {
+  .location-pune .buttons-block {
+    margin-bottom: 80px;
+  }
+}
+@media (min-width: 920px) {
+  .location-pune .buttons-block {
+    margin-bottom: 100px;
+  }
+}
+@media (min-width: 1366px) {
+  .location-pune .buttons-block {
+    margin-bottom: 120px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-pune .service-list-with-poster__wraper {
+    margin-bottom: 83px;
+  }
+  .location-pune .buttons-block {
+    margin-bottom: 140px;
+  }
+  .location-pune .pune-website-content {
+    padding-top: 102px;
+    padding-bottom: 0;
+  }
+  .location-pune .whatblog {
+    padding: 0 0 130px;
+  }
+  .location-pune .whatblog__content .title {
+    margin-bottom: 17px;
+  }
+  .location-pune .whatblog__content p {
+    padding: 0 140px;
+  }
+  .location-pune .service-poster {
+    max-width: 40%;
+    margin-top: 27px;
+  }
+  .location-pune .service-list__wraper {
+    max-width: 57%;
+  }
+  .location-pune .service-list--title {
+    margin-bottom: 44px;
+  }
+}
+
+
+/* -----------------------------------
+ How Do Content Writing Agencies Work?
+----------------------------------- */
+.pune-agencies-work .whatblog__content--button,
+.pune-agencies-work .whatblog__triangle,
+.pune-agencies-work .whatblog__content h4 {
+  display: none;
+}
+@media (min-width: 1680px) {
+  .pune-agencies-work .whatblog__content .title {
+    margin-bottom: 17px;
+  }
+  .pune-agencies-work .location-pune .whatblog__content p {
+    padding: 0 50px;
+  }
+  .location-pune .agencies-work {
+    margin-bottom: 30px;
+  }
+  .pune-agencies-work .whatblog {
+    padding-bottom: 75px;
+  }
+  .location-pune .agencies-work .work-list-item {
+    height: 380px;
+  }
+  .location-pune .agencies-work .work-list-item__wraper {
+    min-height: 380px;
+  }
+  .work-list-item:first-child .work-list-item__wraper::before {
+    height: 435px;
+  }
+  .location-pune .work-list--title {
+    margin-bottom: 14px;
+  }
+  .location-pune .work-list-item__wraper {
+    padding: 30px 27px;
+  }
+  .location-pune .agencies-work .btn-service {
+    font-size: 18px;
+    line-height: 18px;
+    padding: 21px 40px;
+    left: -15px;
+    position: relative;
+  }
+  .location-pune .agencies-work-button .btn-service {
+    padding: 21px 39px;
+    left: -16px;
+    position: relative;
+  }
+  .location-pune .agencies-work-button .buttons-block {
+    margin-bottom: 64px;
+  }
+}
+
+
+
+
+
+/* -------------------------
+ Why Should You Consider Us?
+-------------------------- */
+.why-consider-us {
+  margin-bottom: 40px;
+}
+.why-consider-us .location-wise-content-writing-service__details p br {
+  display: none;
+}
+.location-pune .why-consider-us .location-wise-content-writing-service {
+  padding-top: 110px;
+}
+.location-pune .why-consider-us .location-wise-content-writing-service__details {
+  text-align: center;
+}
+.location-wise-content-writing-service__poster img {
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .location-wise-content-writing-service__poster {
+    max-width: 80%;
+    margin: auto;
+  }
+}
+@media (min-width: 992px) {
+  .location-pune .why-consider-us .location-wise-content-writing-service__details {
+    text-align: left;
+  }
+}
+@media (min-width: 1366px) {
+  .location-wise-content-writing-service__poster {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1680px) {
+  .location-pune .why-consider-us .location-wise-content-writing-service {
+    padding-top: 115px;
+    padding-bottom: 0;
+  }
+  .location-pune .why-consider-us .location-wise-content-writing-service--title {
+    margin-bottom: 55px;
+  }
+  .location-pune .why-consider-us .location-wise-content-writing-service__details {
+    max-width: 700px;
+  }
+  .location-pune .why-consider-us .location-wise-content-writing-service__details {
+    top: -15px;
+  }
+  .why-consider-us .location-wise-content-writing-service__details p {
+    margin-bottom: 80px;
+  }
+  .why-consider-us .location-wise-content-writing-service__details p:nth-of-type(1) {
+    margin-bottom: 45px;
+  }
+  .why-consider-us .location-wise-content-writing-service__details p:nth-last-of-type(1) {
+    margin-bottom: 0;
+  }
+  .why-consider-us .location-wise-content-writing-service__details strong {
+    font-weight: bold;
+    font-size: 26px;
+    line-height: 130%;
+    color: #1E266D;
+    max-width: 430px;
+    display: inline-block;
+  }
+  .location-pune .why-consider-us .location-wise-content-writing-service__poster {
+    top: -8px;
+    left: -89px;
+    max-width: 539px;
+    max-height: 550px;
+    margin: 0;
+  }
+  .location-pune .location-wise-content-writing-service__detailsbox {
+    margin-bottom: 15px;
+  }
+  .why-consider-us-footer .footer-note-area--details p {
+    margin-bottom: 40px;
+  }
+  .location-pune .why-consider-us .footer-note-area--buttons .btn {
+    padding: 18px 60px;
+  }
+  .why-consider-us {
+    margin-bottom: -30px;
+  }
+}
+
+
+/* footer note area */
+.why-consider-us .footer-note-area {
+  text-align: center;
+}
+.why-consider-us .footer-note-area--details p {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 130%;
+  text-align: center;
+  color: #1E266D;
+  margin-bottom: 20px;
+}
+.why-consider-us .footer-note-area--buttons .btn {
+  font-size: 0.996rem;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--blue);
+  padding: 16px 39px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+.why-consider-us .footer-note-area--buttons .btn:hover {
+  background: var(--content-dark-blue);
+}
+.location-pune .wp-block-lazyblock-contact-section-v1 {
+  margin-top: 0rem;
+}
+
+@media (min-width: 768px) {
+  .why-consider-us .footer-note-area--details p {
+    font-size: 20px;
+  }
+}
+@media (min-width: 992px) {
+  .why-consider-us .footer-note-area--details p {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1200px) {
+  .why-consider-us .footer-note-area--details p {
+    font-size: 24px;
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+  }
+}
+@media (min-width: 1440px) {
+  .why-consider-us .footer-note-area--details p {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+}
+
+
+
+/* ------------
+ Footer control
+------------ */
+.location-pune .footer_top--wrapper {
+  padding-top: 50px;
+}
+
+@media (min-width: 768px) {
+  .location-pune .footer_top--wrapper {
+    padding-top: 175px;
+  }
+}
+@media (min-width: 768px) {
+  .location-pune .footer_top--wrapper {
+    padding-top: 190px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-pune .footer_top--wrapper {
+    padding-top: 205px;
+  }
+  .location-pune .contact_form--img .img-before {
+    left: -12rem;
+  }
+}
+@media ( min-width: 1440px ) {
+  .location-pune .wp-block-lazyblock-contact-section-v1 {
+    bottom: -4.5rem;
+    margin-bottom: 0;
+  }
+}
+
+
+/* bounce ball animation */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-pune .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+
+/* ----------------------------
+ All common button hover effect
+ ---------------------------- */
+ .btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .rewriting__item--wrapper {
+  height: auto;
+  min-height: 280px;
+  max-height: 100%;
+}

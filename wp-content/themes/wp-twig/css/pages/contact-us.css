@@ -1,0 +1,30 @@
+.contact-pg {
+  background: var(--light-bg1);
+}
+/* banner styling */
+@media screen and (min-width: 1200px) {
+  .contact-pg .wp-block-lazyblock-about-banner {
+    padding-top: 175px;
+    padding-bottom: 63px;
+  }
+}
+/* registered company */
+.contact-pg .registered-company {
+  background-color: transparent;
+}
+.contact-pg .registered-company--title {
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+  color: var(--header-color);
+}
+@media screen and (min-width: 1200px) {
+  .contact-pg .registered-company--title {
+    font-size: 2rem;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .contact-pg .registered-company--title {
+    font-size: 2.5rem;
+  }
+}

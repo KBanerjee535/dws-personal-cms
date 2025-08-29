@@ -1,0 +1,191 @@
+.wp-block-lazyblock-contact-section-v1 {
+  position: relative;
+  z-index: 10;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+.contact_form--wrapper .contact_row {
+  background: #CFE6F9;
+  border-radius: 20px;
+  padding: 4.4375rem 0rem 1.375rem;
+}
+.contact_title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 34px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #1E266D;
+}
+.contact_form label,
+.contact_form input,
+.contact_form textarea {
+  width: 100%;
+}
+.contact_form label {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 27px;
+  color: #1E266D;
+  margin-bottom: 18px;
+}
+.contact_form label input,
+.contact_form textarea {
+  background: #FCFCFC;
+  border: 1px solid #A2C6E4;
+  box-shadow: 10px 10px 30px rgba(218, 233, 242, 0.25);
+  border-radius: 6px;
+  margin-top: 9px;
+  padding: 10px 15px;
+}
+.contact_form textarea {
+  height: 125px;
+  resize: none;
+}
+.contact_form label input::placeholder {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 27px;
+  color: #969BAB;
+}
+.contact_btn--wrapper {
+  padding-top: 22px;
+  display: flex;
+  justify-content: flex-start;
+}
+.contact_btn--wrapper  .wpcf7-submit {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: var(--white);
+  border: 2px solid var(--blue);
+  background: #174FA2;
+  outline: none;
+  border-radius: 6px;
+  max-width: 250px;
+  width: 100%;
+  padding: 0.7rem;
+  transition: all 0.5s ease-in-out;
+}
+.contact_btn--wrapper  .wpcf7-submit:hover {
+  border-color: var(--content-dark-blue);
+  color: var(--content-dark-blue);
+  background: transparent;
+}
+.contact_btn--wrapper .ajax-loader {
+  width: 0px!important;
+  height: 0px!important;
+  margin-left: 0!important;
+}
+.contact_form input:focus,
+.contact_form textarea:focus{
+  border-color: #174FA2;
+}
+.contact_form .wpcf7-response-output {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 27px;
+  color: #1E266D;
+  margin-bottom: 18px;
+}
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.unaccepted .wpcf7-response-output {
+  border-color: #174FA2;
+}
+.contact_form .wpcf7-not-valid-tip {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 27px;
+}
+.contact_form  label br {
+  display: none;
+}
+.wpcf7-response-output {
+  margin-top: 1rem!important;
+}
+.contact_form--img .img-before {
+  display: none;
+}
+
+@media ( min-width: 768px ) {
+  .wp-block-lazyblock-contact-section-v1 {
+    margin-top: 7rem;
+    margin-bottom: 7rem;
+  }
+}
+
+@media ( min-width: 1200px ) {
+  .contact_form--wrapper .container {
+    max-width: 1110px;
+  }
+  .contact_form--wrapper .contact_row {
+    padding-left: 7rem;
+    padding-right: 5rem;
+  }
+  .contact_form--img {
+    position: relative;
+  }
+  .contact_form--img .img-before {
+    position: absolute;
+    width: 128px;
+    height: 494px;
+    top: 0rem;
+    left: -8rem;
+    display: block;
+  }
+
+}
+@media ( min-width: 1680px ) {
+  .contact_form--wrapper .container {
+    max-width: 1486px;
+  }
+  .contact_title {
+    font-size: 60px;
+  }
+  .contact_form label input,
+  .contact_form textarea  {
+    padding: 14px 18px;
+  }
+  .contact_btn--wrapper  .wpcf7-submit {
+    padding: 1.09375rem;
+  }
+  .contact_form--wrapper .contact_row {
+    padding-left: 13.5625rem;
+    padding-right: 11.75rem;
+  }
+  .contact_form--img::before {
+    left: -11rem;
+  }
+  .contact_form--img .contact_title {
+    padding-right: 3.1875rem;
+  }
+}
+@media screen and (max-width: 991px) {
+  .contact_form--img .img-before {
+    display: none;
+  }
+}
+
+
+.footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+  bottom: -2.5rem;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+@media screen and (min-width: 768px) {
+  .footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+    bottom: -3.5rem;
+  }
+}
+@media screen and (min-width: 1199px) {
+  .footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+    bottom: -7.5rem;
+  }
+}

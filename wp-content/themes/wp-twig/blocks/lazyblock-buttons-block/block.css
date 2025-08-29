@@ -1,0 +1,60 @@
+.buttons-block__wraper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.buttons-block__wraper .btn {
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+/* button hover effect*/
+.btn-contact-us {
+  background: transparent;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #1E266D;
+  border: 2px solid #1E266D !important;  
+  border-radius: 6px;
+  padding: 13px 50px;  
+}
+.btn-contact-us:hover {
+  background: #1E266D;
+  color: var(--white);
+}
+.btn-service {
+  background-image: linear-gradient(to right, #00DAA6, #00B3DA, #00B3DA, #00DAA6);
+  border-radius: 6px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #FFFFFF; 
+  padding: 15px 30px;  
+  border: none;
+}
+
+
+
+@media ( min-width: 768px ) {
+  .buttons-block__wraper .btn {
+    margin-bottom: 0;
+  }
+}
+@media ( min-width: 992px ) {
+  .btn-contact-us {
+    font-size: 18px;
+    padding: 21px 55px;
+  }
+  .btn-service {
+    font-size: 18px;
+    line-height: 18px;
+    padding: 21px 75px;
+  }
+}

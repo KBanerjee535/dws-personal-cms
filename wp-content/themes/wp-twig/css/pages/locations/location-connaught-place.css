@@ -1,0 +1,26 @@
+@media screen and (min-width: 1200px) {
+  .dws-motto .section-body{
+    flex-direction: initial;
+  }
+  .template2.dws-motto .section-body {
+    height: auto;
+  }
+  .template2.dws-motto .motto-col:first-child {
+    height: auto;
+  }
+  .motto-col:first-child{
+    flex-basis: auto;
+  }
+  .motto-col:nth-of-type(1) .motto-box {
+    height: auto;
+  }
+  .motto-box {
+    min-height: 390px;
+  }
+
+}
+@media screen and (min-width: 1900px) {
+  .motto-box {
+    min-height: 410px;
+  }
+}

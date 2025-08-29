@@ -1,0 +1,132 @@
+.speak-itself {
+	padding: 40px 0;
+	background: linear-gradient(180deg, rgba(207, 230, 249, 0.5) 0%, rgba(207, 230, 249, 0) 78.93%);
+}
+
+.speak-itself__website-speak > .container {
+	max-width: 1258px
+}
+
+
+
+.speak-itself__header {
+	text-align: center;
+}
+.speak-itself p {
+	padding: 0px; 
+	margin: 0px;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 1.5em;
+	color: var(--content-dark-blue);
+	margin-bottom: 18px;
+}
+.speak-itself p:last-child {
+	margin-bottom: 0;
+}
+.speak-itself__header h2 {
+	font-weight: 500;
+	font-size: 26px;
+	color: var(--header-color1);
+	margin-bottom: 18px;
+	line-height: 1.13em;
+}
+
+.speak-itself__header {
+	margin-bottom: 32px;
+}
+
+.speak-itself__website-speak--item {
+    background: var(--content-bg-lighten);
+    border-radius: 12px;
+    margin-bottom: 28px;
+    padding: 22px 56px 22px 36px;
+}
+
+.speak-itself__website-speak--item-title h3 {
+	font-weight: bold;
+	font-size: 18px;
+	color: var(--header-color1);
+	line-height: 1.35em;
+}
+
+.speak-itself__website-speak--item-icon {
+	margin-bottom: 15px;
+}
+
+.speak-bottom-content {
+	text-align: center;
+}
+
+@media (min-width: 768px) {
+	.speak-itself {
+		padding: 60px 0;
+	}
+  .speak-itself p {
+    font-size: 18px;
+		margin-bottom: 22px;
+  }
+	.speak-itself__header h2 {
+		font-size: 32px;
+		margin-bottom: 26px;
+	}
+
+	.speak-itself__header {
+		margin-bottom: 40px;
+	}
+
+	.speak-itself__website-speak--item-title h3 {
+		font-size: 20px;
+	}
+
+	.speak-itself__website-speak--item {
+		margin-bottom: 0;
+		height: 100%;
+	}
+  .safari .speak-itself__website-speak--item {
+    max-height: 200px;
+  }
+	.speak-itself__website-speak [class*="col-"] {
+		margin-bottom: 28px;
+	}
+}
+
+@media (min-width: 1025px) {
+	.speak-itself {
+		padding: 96px 0;
+	}
+
+	.speak-itself__header h2 {
+		font-size: 40px;
+		margin-bottom: 38px;
+	}
+
+	.speak-itself__header {
+		margin-bottom: 50px;
+	}
+
+	.speak-itself__website-speak [class*="col-"] {
+		padding-left: 24px;
+		padding-right: 24px;
+	}
+
+	.speak-itself__website-speak--item {
+	    padding: 22px 64px 22px 36px;
+	}
+}
+@media screen and (min-width: 1200px) {
+  .speak-itself > .container {
+    max-width: 1170px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .speak-itself > .container {
+    max-width: 1500px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .speak-itself__website-speak--item {
+    text-align: center;
+  }
+}

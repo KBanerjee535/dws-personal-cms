@@ -1,0 +1,55 @@
+<svg width="343" height="389" viewBox="0 0 343 389" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d)">
+<circle cx="115.58" cy="286.007" r="32" fill="url(#paint0_radial)"/>
+</g>
+<circle cx="338.636" cy="3.52407" r="3.52358" transform="rotate(90 338.636 3.52407)" fill="#3751FF"/>
+<circle cx="338.636" cy="55.2028" r="3.52358" transform="rotate(90 338.636 55.2028)" fill="#3751FF"/>
+<circle cx="338.636" cy="106.882" r="3.52358" transform="rotate(90 338.636 106.882)" fill="#3751FF"/>
+<circle cx="338.636" cy="158.561" r="3.52358" transform="rotate(90 338.636 158.561)" fill="#3751FF"/>
+<circle cx="338.636" cy="210.24" r="3.52358" transform="rotate(90 338.636 210.24)" fill="#3751FF"/>
+<circle cx="286.957" cy="3.52358" r="3.52358" transform="rotate(90 286.957 3.52358)" fill="#3751FF"/>
+<circle cx="286.957" cy="55.2028" r="3.52358" transform="rotate(90 286.957 55.2028)" fill="#3751FF"/>
+<circle cx="286.957" cy="106.882" r="3.52358" transform="rotate(90 286.957 106.882)" fill="#3751FF"/>
+<circle cx="286.957" cy="158.561" r="3.52358" transform="rotate(90 286.957 158.561)" fill="#3751FF"/>
+<circle cx="286.957" cy="210.24" r="3.52358" transform="rotate(90 286.957 210.24)" fill="#3751FF"/>
+<circle cx="235.278" cy="3.52358" r="3.52358" transform="rotate(90 235.278 3.52358)" fill="#3751FF"/>
+<circle cx="235.278" cy="55.2028" r="3.52358" transform="rotate(90 235.278 55.2028)" fill="#3751FF"/>
+<circle cx="235.278" cy="106.882" r="3.52358" transform="rotate(90 235.278 106.882)" fill="#3751FF"/>
+<circle cx="235.278" cy="158.561" r="3.52358" transform="rotate(90 235.278 158.561)" fill="#3751FF"/>
+<circle cx="235.278" cy="210.24" r="3.52358" transform="rotate(90 235.278 210.24)" fill="#3751FF"/>
+<circle cx="183.598" cy="3.52358" r="3.52358" transform="rotate(90 183.598 3.52358)" fill="#3751FF"/>
+<circle cx="183.598" cy="55.2028" r="3.52358" transform="rotate(90 183.598 55.2028)" fill="#3751FF"/>
+<circle cx="183.598" cy="106.882" r="3.52358" transform="rotate(90 183.598 106.882)" fill="#3751FF"/>
+<circle cx="183.598" cy="158.561" r="3.52358" transform="rotate(90 183.598 158.561)" fill="#3751FF"/>
+<circle cx="183.598" cy="210.24" r="3.52358" transform="rotate(90 183.598 210.24)" fill="#3751FF"/>
+<circle cx="131.919" cy="3.52358" r="3.52358" transform="rotate(90 131.919 3.52358)" fill="#3751FF"/>
+<circle cx="131.919" cy="55.2028" r="3.52358" transform="rotate(90 131.919 55.2028)" fill="#3751FF"/>
+<circle cx="131.919" cy="106.882" r="3.52358" transform="rotate(90 131.919 106.882)" fill="#3751FF"/>
+<circle cx="131.919" cy="158.561" r="3.52358" transform="rotate(90 131.919 158.561)" fill="#3751FF"/>
+<circle cx="131.919" cy="210.24" r="3.52358" transform="rotate(90 131.919 210.24)" fill="#3751FF"/>
+<circle cx="80.2402" cy="3.52358" r="3.52358" transform="rotate(90 80.2402 3.52358)" fill="#3751FF"/>
+<circle cx="80.2402" cy="55.2028" r="3.52358" transform="rotate(90 80.2402 55.2028)" fill="#3751FF"/>
+<circle cx="80.2402" cy="106.882" r="3.52358" transform="rotate(90 80.2402 106.882)" fill="#3751FF"/>
+<circle cx="80.2402" cy="158.561" r="3.52358" transform="rotate(90 80.2402 158.561)" fill="#3751FF"/>
+<circle cx="80.2402" cy="210.24" r="3.52358" transform="rotate(90 80.2402 210.24)" fill="#3751FF"/>
+<circle cx="28.561" cy="3.52358" r="3.52358" transform="rotate(90 28.561 3.52358)" fill="#3751FF"/>
+<circle cx="28.561" cy="55.2028" r="3.52358" transform="rotate(90 28.561 55.2028)" fill="#3751FF"/>
+<circle cx="28.561" cy="106.882" r="3.52358" transform="rotate(90 28.561 106.882)" fill="#3751FF"/>
+<circle cx="28.561" cy="158.561" r="3.52358" transform="rotate(90 28.561 158.561)" fill="#3751FF"/>
+<circle cx="28.561" cy="210.24" r="3.52358" transform="rotate(90 28.561 210.24)" fill="#3751FF"/>
+<defs>
+<filter id="filter0_d" x="3.57959" y="244.007" width="144" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dx="-40" dy="30"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0776042 0 0 0 0 0.187406 0 0 0 0 0.620833 0 0 0 0.1 0"/>
+<feBlend mode="multiply" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(129.594 261.248) rotate(103.87) scale(58.4637)">
+<stop stop-color="#62D0FF"/>
+<stop offset="1" stop-color="#3071AD"/>
+</radialGradient>
+</defs>
+</svg>

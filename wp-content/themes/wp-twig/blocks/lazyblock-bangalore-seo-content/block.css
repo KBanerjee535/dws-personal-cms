@@ -1,0 +1,144 @@
+.bangalore-seo-content {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+}
+.bangalore-seo-content .seo-section {
+  text-align: center;
+}
+.bangalore-seo-content .section-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color);
+  text-transform: capitalize;
+}
+.bangalore-seo-content .section-desc,
+.bangalore-seo-content .full-width-desc {
+  color: var(--content-dark-blue);
+}
+.bangalore-seo-content .list-box {
+  background: var(--box-bg13);
+  border-radius: 6px;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+.bangalore-seo-content .box-title {
+  font-weight: 700;
+  color: var(--header-color1);
+}
+.bangalore-seo-content .box-icon {
+  margin-bottom: 15px;
+}
+.bangalore-seo-content .left-content-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color);
+  text-transform: capitalize;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+.bangalore-seo-content .left-content-desc p {
+  color: var(--content-dark-blue);
+}
+.bangalore-seo-content .left-content-desc li {
+  background: url(../../static/images/green-tick.svg) no-repeat 0px 3px;
+  color: var(--primary-color);
+  padding-left: 30px;
+  padding-bottom: 15px;
+}
+@media screen and (min-width: 768px) {
+  .bangalore-seo-content {
+    padding: 50px 0 0;
+  }
+  .bangalore-seo-content .section-title {
+    font-size: 2.75rem;
+  }
+  .bangalore-seo-content .section-desc {
+    margin-bottom: 30px;
+  }
+  .bangalore-seo-content .left-content-title {
+    font-size: 2.75rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .bangalore-seo-content {
+    padding: 110px 0 0;
+  }
+  .bangalore-seo-content .section-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  .bangalore-seo-content .seo-section {
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .bangalore-seo-content .section-desc,
+  .bangalore-seo-content .full-width-desc {
+    font-size: 1.125rem;
+    max-width: 1192px;
+    margin: 20px auto 50px;
+  }
+  .bangalore-seo-content .box-title {
+    font-size: 1.25rem;
+    flex: 1 1 calc(100% - 40px);
+    -webkit-flex: 1 1 calc(100% - 40px);
+    -ms-flex: 1 1 calc(100% - 40px);
+    max-width: calc(100% - 40px);
+    text-align: left;
+  }
+  .bangalore-seo-content .box-icon {
+    margin-bottom: 0;
+    margin-right: 10px;
+    flex: 1 1 40px;
+    -webkit-flex: 1 1 40px;
+    -ms-flex: 1 1 40px;
+    max-width: 40px;
+  }
+  .bangalore-seo-content .list-box {
+    display: flex;
+    display: -webkit-box;
+    display: -moz-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+  }
+  .bangalore-seo-content .left-content-title {
+    font-size: 3rem;
+  }
+  .bangalore-seo-content .left-content-desc p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .bangalore-seo-content .left-content-desc li {
+    font-size: 1.125rem;
+  }
+  .bangalore-seo-content .left-content-desc ul {
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+  .bangalore-seo-content .call-us__section .row {
+    align-items: center;
+    -webkit-align-items: center;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .bangalore-seo-content .section-title {
+    font-size: 3.75rem;
+  }
+  .bangalore-seo-content .left-content-title {
+    font-size: 3.75rem;
+  }
+  .bangalore-seo-content .box-icon {
+    margin-right: 20px;
+  }
+  .real-stories-real-customers .dws-bounce-ball {
+    left: 5%;
+  }
+  .prominent_companies-image--wrapper {
+    padding-top: 120px;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .bangalore-seo-content .box-title br {
+    display: none;
+  }
+}

@@ -1,0 +1,110 @@
+.sitemap-pg {
+  background: var(--light-bg1);
+}
+.sitemap-pg .article-content {
+  padding: 15px;
+}
+.sitemap-pg .article-h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--content-dark-blue);
+  text-align: center;
+}
+.sitemap-pg .wsp-container h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 500;
+  color: var(--content-dark-blue);
+  margin: 20px 0 10px;
+}
+.sitemap-pg .wsp-container li a {
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--content-dark-blue);
+}
+.sitemap-pg .wsp-container li {
+  position: relative;
+  padding-left: 20px;
+  padding-bottom: 6px;
+}
+.sitemap-pg .wsp-container li::before {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  background: var(--blue);
+  border-radius: 50%;
+}
+.sitemap-pg .wsp-container li a:hover {
+  color: var(--primary-color);
+}
+@media screen and (min-width: 768px) {
+  .sitemap-pg .wsp-container  {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sitemap-pg .wsp-container .wsp-pages-list {
+    flex: 0 0 100%;
+    max-width: 100%;
+    align-self: flex-start;
+    margin-bottom: 25px;
+  }
+  .sitemap-pg .wsp-container h2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-top: 0;
+    text-align: center;
+  }
+  .sitemap-pg .wsp-container .wsp-pages-list > li {
+    width: 24%;
+    display: inline-flex;
+    flex-direction: column;
+  }
+  .sitemap-pg .article-h1 {
+    margin-bottom: 30px;
+  }
+  .sitemap-pg .article-content {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .sitemap-pg .sing-wraper .blue {
+    display: block;
+  }
+  .sitemap-pg .sing-wraper .white {
+    display: none;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .sitemap-pg .article-content {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  .sitemap-pg .article-h1 {
+    font-size: 2.5rem;
+    margin-bottom: 35px;
+  }
+  .sitemap-pg .wsp-container h2 {
+    font-size: 1.5rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .sitemap-pg .article-content {
+    max-width: 1278px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .sitemap-pg .article-content {
+    max-width: 1678px;
+  }
+  .sitemap-pg .article-h1 {
+    font-size: 3.75rem;
+  }
+  .sitemap-pg .wsp-container h2 {
+    font-size: 2rem;
+  }
+}

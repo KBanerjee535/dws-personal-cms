@@ -1,0 +1,91 @@
+.mission-vission-about {
+  padding: 4rem 0;
+}
+.mission-vission-about .section-title {
+  font-size: 1.4em;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--content-dark-blue);
+  margin: 0 0 2rem;
+}
+.mission-vission-about .section-desc {
+  font-size: 1em;
+  line-height: 1.5;
+  color: var(--content-dark-blue);
+  margin: 0 0 2rem;
+}
+.mission-vission-about .btn {
+  font-size: 1em;
+  font-weight: 500;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--c1, #00b3dA), var(--c2, #00daa6) 51%, var(--c1, #00b3dA)) var(--x, 0)/ 200%;
+  --c2: #007dc3;
+  --c1: #00e175;
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 2rem;
+  transition: all 0.4s ease;
+}
+.mission-vission-about .btn:hover {
+  --x: 100%;
+  color: var(--white);
+}
+.mission-watermark,
+.vission-watermark {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .mission-vission-about .section-title {
+    font-size: 2em;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .mission-vission-about .section-title {
+    font-size: 2.5em;
+  }
+  .wp-block-lazyblock-our-mission-and-vission {
+    position: relative;
+  }
+  .mission-watermark {
+    display: block;
+    position: absolute;
+    top: -80px;
+    left: -8px;
+  }
+ 
+  .mission-watermark svg,
+  .vission-watermark svg {
+    max-width: 70%;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .mission-vission-about {
+    margin-bottom: 60px !important;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .vission-watermark {
+    display: block;
+    position: absolute;
+    top: -11rem;
+    right: 0rem;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .mission-vission-about .section-title {
+    font-size: 3.75em;
+  }
+  .mission-vission-about .section-desc,
+  .mission-vission-about .btn {
+    font-size: 1.125em;
+  }
+  .mission-watermark svg,
+  .vission-watermark svg {
+    max-width: 100%;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .vission-watermark {
+    right: 7rem;
+  }
+}

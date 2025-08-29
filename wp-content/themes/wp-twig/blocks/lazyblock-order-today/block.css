@@ -1,0 +1,195 @@
+/* container */
+.order-today__wraper {
+  padding: 20px 15px;
+  background-color: #174FA2;
+  background: url(../../static/images/order-today-bg.svg) no-repeat top left;
+  background-size: cover;
+  max-width: 1110px;
+  text-align: center;
+  margin: auto;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+.order-today__wraper:before {
+  content: "experience";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  height: 124px;
+  
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 124px;
+  line-height: 124px;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: #CFE6F9;
+  mix-blend-mode: multiply;
+  opacity: 0.5;
+  z-index: -1;
+}
+.order-today--title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 113%;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+.contact-no {
+  margin-bottom: 15px;
+}
+.contact-email {
+  margin-bottom: 30px;
+}
+.call-icon {
+  display: inline-block;
+}
+.contact-no,
+.contact-email {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 15px;
+  line-height: 18px;
+  color: #FFFFFF;
+  display: block;
+  margin-bottom: 20px;
+}
+.contact-no:hover,
+.contact-email:hover {
+  font-weight: 700;
+  color: var(--white);
+}
+.contact-no .call-icon,
+.contact-email .mail-icon { 
+  display: inline-block;
+  margin-right: 5px;
+  max-width: 30px; 
+}
+.contact-no img,
+.contact-email img { 
+  width: auto;
+}
+.btn-order-now {
+  padding: 12px 30px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #0E2A72;
+  background-color: #fff;
+  border-radius: 5px;
+  display: inline-block;
+  transition: all 0.4s ease;
+}
+.btn-order-now:hover {
+  color: #fff;
+  background-color: #FF1E6F;
+}
+@media (min-width: 576px) {
+  .order-today__wraper {
+    padding: 30px 40px;
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 768px) {
+  .order-today__wraper {
+    padding:30px 40px;
+    margin-bottom: 50px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+  .order-today--title {
+    font-size: 32px;
+    line-height: 113%;
+    max-width: 350px;
+  }
+  .contact-no,
+  .contact-email {
+    font-size: 16px;
+    line-height: 18px;
+    margin-bottom: 0;
+  }
+  .contact-no .call-icon,
+  .contact-email .mail-icon { 
+    margin-right: 10px;
+  }
+  .btn-order-now {
+    padding: 18px 40px;
+    font-size: 18px;
+    line-height: 18px;
+  }
+}
+@media (min-width: 992px) {
+  .order-today__wraper {
+    padding: 40px 50px;
+    margin-bottom: 70px;
+  }
+  .order-today--title {
+    font-size: 36px;
+    line-height: 113%;
+    margin-bottom: 25px;
+    max-width: 430px;
+  }
+  .contact-no {
+    margin-right: 40px;
+  }
+  .contact-no,
+  .contact-email {
+    font-size: 18px;
+    line-height: 20px;
+    display: inline-block;
+  }
+  .contact-no .call-icon,
+  .contact-email .mail-icon { 
+    max-width: 45px; 
+  } 
+}
+@media (min-width: 1200px) {
+  .btn-order-now {
+    padding: 20px 60px;
+  }
+  .contact-no,
+  .contact-email {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 1366px) {
+  .order-today {
+    padding-top: 34px;
+  }
+  .order-today__wraper {
+    padding: 52px 70px;
+    margin-bottom: 90px;
+  }
+  .order-today--title {
+    font-size: 40px;
+    line-height: 113%;
+  } 
+  .contact-no,
+  .contact-email {
+    font-size: 20px;
+    line-height: 22px;
+  }
+}
+@media (min-width: 1680px) {
+  .order-today {
+    padding-top: 34px;
+  }
+  .order-today--title {
+    margin-bottom: 30px;
+  }
+  .contact-no {
+    margin-right: 60px;
+  }
+}

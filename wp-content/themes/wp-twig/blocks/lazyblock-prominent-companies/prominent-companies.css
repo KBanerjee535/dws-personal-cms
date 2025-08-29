@@ -1,0 +1,101 @@
+.prominant_and_package--wrapper {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.24) 0%, rgba(207, 230, 249, 0) 83.91%);
+}
+.prominent_companies--wrapper {
+  position: relative;
+  padding: 2.8125rem 0rem;
+}
+.prominent_companies--wrapper .company-wrapper__before {
+  position: absolute;
+  width: 154px;
+  height: 610px;
+  top: 5rem;
+  left: 1rem;
+  display: none;
+}
+.prominent_companies--wrapper .company-wrapper__after {
+  position: absolute;
+  width: 349px;
+  height: 348.98px;
+  right: -2rem;
+  bottom: 0rem;
+  z-index: -1;
+}
+.prominent_companies--title {
+  margin-bottom: 1.875rem;
+  text-align: center;
+}
+.prominent_companies--title .home_v1--title {
+  margin-bottom: 1.125rem;
+}
+.prominent_companies--title .btn-home {
+  color: #1E266D;
+  border: 2px solid #1E266D;
+  max-width: 259px;
+  margin: auto;
+}
+.prominent_companies--title .btn-home:hover {
+  color: var(--white);
+  background: var(--content-dark-blue);
+  border-color: var(--content-dark-blue);
+}
+.companies_cols {
+  margin-bottom: 1.875rem;
+}
+.companies_cols:last-child {
+  margin-bottom: 0rem;
+}
+.companies_details--wrapper p {
+  font-size: 18px;
+  line-height: 27px;
+  color: #0E2A72;
+  padding: 2.8125rem 1rem 0.3125rem 2.375rem;
+  margin-bottom: 0rem;
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  .prominent_companies--title {
+    text-align: left;
+  }
+  .prominent_companies--title .home_v1--title {
+    margin-bottom: 4.125rem;
+  }
+  .companies_details--wrapper p {
+    text-align: left;
+  }
+  .prominent_companies--title .btn-home {
+    margin-left: 0;
+  }
+  .prominent_companies--wrapper {
+    padding: 5.8125rem 0rem;
+  }
+}
+@media ( min-width: 992px ) {
+  .prominent_companies--wrapper .prominent_companies--title {
+    margin: 5rem 0rem 0rem;
+  }
+  .companies_cols {
+    margin-bottom: 0rem;
+  }
+}
+@media ( min-width: 1200px ) {
+  .prominent_companies--wrapper {
+    padding: 8.8125rem 0rem;
+  }
+  .prominent_companies--wrapper .company-wrapper__before {
+    display: block;
+  }
+}
+@media ( min-width: 1680px ) {
+  .prominent_companies--wrapper {
+    padding: 8.8125rem 12.4299rem;
+  }
+  .companies_details--wrapper p {
+    padding-right: 5.3rem;
+  }
+}
+@media ( min-width: 1880px ) {
+  .prominent_companies--title .home_v1--title {
+    padding-right: 2rem;
+  }
+}

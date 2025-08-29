@@ -1,0 +1,114 @@
+.wp-block-lazyblock-budget-tag {
+  padding: 15px;
+}
+.wp-block-lazyblock-budget-tag .before-image {
+  display: none;
+}
+.budget-wrapper {
+  background: url(../../static/images/budget-bg.svg) no-repeat 0 0;
+  background-size: cover;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 655px;
+  text-align: center;
+}
+.left-part {
+  font-family: var(--theme-alt-font-family);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+  color: var(--border-blue1);
+  margin-bottom: 20px;
+}
+.left-part span {
+  font-weight: 900;
+  color: var(--red);
+  display: block;
+}
+.right-part .price {
+  font-family: var(--theme-alt-font-family);
+  font-weight: 700;
+  color: var(--blue6);
+}
+.right-part .num {
+  font-size: 2.4rem;
+  line-height: 1;
+  display: inline-block;
+}
+.right-part .percentage {
+  font-size: 1rem;
+  line-height: 1;
+  display: inline-block;
+}
+.right-part p {
+  font-size: 1rem;
+  line-height: 0.9;
+  font-weight: 600;
+  color: var(--border-blue1);
+  margin-bottom: 0;
+}
+.budget-content {
+  padding: 35px 20px;
+  border: 11.4235px solid rgba(255, 255, 255, 0.1);
+}
+@media screen and (min-width: 768px) {
+  .right-part .num {
+    font-size: 3.4rem;
+    line-height: 0.8;
+  }
+  .block-image {
+    text-align: right;
+  }
+  .left-part {
+    margin-bottom: 0;
+  }
+  .budget-wrapper {
+    text-align: left;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .left-part {
+    font-size: 1.563rem;
+  }
+  .budget-wrapper {
+    max-width: 955px;
+  }
+  .right-part .num {
+    font-size: 5.4rem;
+    line-height: 0.8;
+  }
+  .right-part .percentage {
+    font-size: 2.1rem;
+  }
+  .right-part p {
+    font-size: 1.25rem;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .budget-wrapper {
+    max-width: 1155px;
+    padding-left: 55px;
+    padding-right: 45px;
+    margin-bottom: 30px;
+  }
+  .right-part .num {
+    font-size: 6.4rem;
+    line-height: 0.8;
+  }
+  .right-part .percentage .big {
+    font-size: 3.2rem;
+  }
+  .wp-block-lazyblock-budget-tag {
+    position: relative;
+  }
+  .wp-block-lazyblock-budget-tag .before-image {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: block;
+  }
+}

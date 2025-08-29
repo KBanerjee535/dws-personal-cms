@@ -1,0 +1,189 @@
+.location-bangalore {
+  background: var(--light-bg1);
+}
+.location-bangalore .banner-img img {
+  max-width: 70%;
+}
+.location-bangalore .banner-img {
+  text-align: center;
+}
+.location-bangalore .wp-block-lazyblock-home-industry-slider {
+  background: var(--white);
+}
+.location-bangalore .home-industry__slider {
+  margin: 0;
+  padding: 2rem 0 0.5rem;
+}
+.location-bangalore .registered-company {
+  background-color: transparent;
+}
+.location-bangalore .wp-block-lazyblock-about-banner {
+  padding-top: 240px;
+  padding-bottom: 40px;
+  background: url(../../../static/images/bangalore-banner-bg.jpg) no-repeat top left;
+  background-size: cover;
+}
+.wp-block-lazyblock-about-banner .banner-content {
+  margin-top: 30px;
+}
+@media screen and (min-width: 768px) {
+  .location-bangalore .wp-block-lazyblock-about-banner {
+    padding-top: 170px;
+    padding-bottom: 40px;
+  }
+  .wp-block-lazyblock-about-banner .banner-content {
+    margin-top: 0;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .location-bangalore .header-social {
+    display: block;
+    left: 1rem;
+    top: 190px;
+  }
+  .location-bangalore .wp-block-lazyblock-about-banner .banner-content {
+    padding-left: 150px;
+    padding-right: 50px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-bangalore .header-social {
+    top: 280px;
+  }
+}
+/* -------------------
+Check Out Our Services
+------------------  */
+.location-bangalore .check-out-our-services-image--item {
+  flex-direction: column;
+}
+@media  (min-width: 768px) {
+  .location-bangalore .check-out-our-services-image {
+    padding-top: 70px;
+  }
+  .location-bangalore .prominent_companies-image--wrapper {
+    padding-bottom: 0;
+  }
+}
+@media  (min-width: 992px) {
+  .location-bangalore .check-out-our-services-image {
+    padding-top: 90px;
+  }
+  .location-bangalore .registered-company {
+    padding-top: 30px;
+    padding-bottom: 50px;
+  }
+}
+@media  (min-width: 1344px) {
+  .location-bangalore .check-out-our-services-image {
+    padding-top: 110px;
+  }
+  .location-bangalore .registered-company {
+    padding-bottom: 80px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-bangalore .check-out-our-services-image {
+    position: relative;
+    z-index: 0;
+  }
+  .location-bangalore .check-out-our-services-image--watermark {
+    bottom: -27px;
+    max-width: 120px;
+    right: 0;
+  }
+  .location-bangalore .wp-block-lazyblock-check-out-our-services-image:after {
+    top: 80%;
+  }
+}
+@media  (min-width: 1680px) {
+  .location-bangalore .check-out-our-services-image {
+    padding-top: 119px;
+  }
+  .location-bangalore .check-out-our-services-image--item-icon {
+    min-width: 190px;
+  }
+}
+/* bounce ball animation */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-bangalore .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+.location-bangalore .check-out-our-services-image .dws-bounce-ball {
+  display: none;
+}
+@media ( min-width: 1440px ) {
+  .location-bangalore .check-out-our-services-image .dws-bounce-ball {
+    width: 200px;
+    margin: auto;
+    position: absolute;
+    right: 145px;
+    bottom: -70px;
+    display: inline-block;
+  }
+  .location-bangalore .check-out-our-services-image .dws-bounce-ball svg {
+    width: 120px;
+  }
+}
+/*
+Real Story for Real Customer
+*/
+
+.real-stories-real-customers--title {
+  text-align: center;
+}
+.real-stories-real-customers .container::before {
+  display: none;
+}
+.real-stories-real-customers__list--item img {
+  width: 100%;
+  height: 145px;
+}
+.real-stories-real-customers .dws-bounce-ball {
+  position: absolute;
+  top: -5rem;
+}
+.real-stories-real-customers .dws-bounce-ball svg {
+  max-width: 190px;
+}
+.real-stories-real-customers--title::before {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .real-stories-real-customers {
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .real-stories-real-customers {
+    padding-bottom: 110px;
+  }
+  .real-stories-real-customers__list--item img {
+    height: 248px;
+  }
+  .safari .registered-company__list .swiper-wrapper {
+    height: 250px;
+  }
+  .safari .real-stories-real-customers__list .swiper-wrapper {
+    height: 300px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .contact_form--wrapper .container {
+    max-width: 1240px;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .contact_form--wrapper .container {
+    max-width: 1640px;
+  }
+}

@@ -1,0 +1,177 @@
+.service-main-pg {
+  background: var(--light-bg1);
+}
+/* banner */
+.service-main-pg .wp-block-lazyblock-about-banner {
+  text-align: center;
+}
+.service-main-pg .wp-block-lazyblock-about-banner img {
+  max-width: 70%;
+}
+@media screen and (min-width: 1200px) {
+  .service-main-pg .wp-block-lazyblock-about-banner {
+    padding-top: 150px;
+    padding-bottom: 40px;
+    position: relative;
+    z-index: 0;
+  }
+  .service-main-pg .wp-block-lazyblock-about-banner:after {
+    content: "";
+    position: absolute;
+    background: url('../../../../../uploads/2021/01/inner-banner-bg-dots.svg') no-repeat 0 0;
+    background-size: auto;
+    width: 130px;
+    height: 252px;
+    top: 0;
+    right: 0;
+    padding-top: 4rem;
+    z-index: 1;
+    opacity: 1;
+    bottom: 0;
+    margin: auto;
+  }
+  .service-main-pg .wp-block-lazyblock-about-banner img {
+    max-width: 81.3%;
+  }
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 40px;
+    margin-bottom: 32px;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 50px;
+  }
+  .service-main-pg .wp-block-lazyblock-about-banner img {
+    max-width: 79.3%;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .service-main-pg .wp-block-lazyblock-about-banner img {
+    max-width: 87%;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 60px;
+  }
+  .service-main-pg .wp-block-lazyblock-about-banner img {
+    max-width: 84%;
+  }
+}
+/* main service list */
+@media screen and (max-width: 991px) {
+  .service-main-pg .main-service-lists .block-header {
+    margin-bottom: 25px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .service-main-pg .main-service-lists .block-header img {
+    max-width: 70%;
+  }
+  
+  .main-service-lists .box-content .box-icon {
+    display: none;
+  }
+  .main-service-lists .box-content {
+    padding-left: 15px;
+  }
+  .main-service-lists .box-content {
+    margin-bottom: 20px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .main-service-lists .list-row.gap-top {
+    margin-top: 70px;
+  }
+  .main-service-lists .list-row.gap-reduce {
+    margin-bottom: -20px;
+  }
+}
+/* after-service-list : button group class */
+.after-service-list {
+  padding-bottom: 20px;
+}
+@media screen and (min-width: 768px) {
+  .after-service-list {
+    padding-bottom: 45px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .after-service-list {
+    padding-bottom: 100px;
+  }
+}
+/* what is blog */
+.service-main-pg .whatblog__triangle {
+  display: none;
+}
+.service-main-pg .whatblog__content {
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media screen and (min-width: 1025px) {
+  .service-main-pg .whatblog {
+    padding-bottom: 60px;
+  }
+}
+/* why you need professional services */
+.service-main-pg .service-pro .service-professional__slide--text {
+  display: none !important;
+} 
+.service-main-pg .service-pro .service-professional__dottd {
+  left: auto;
+  right: 0;
+}
+.service-pro .service-professional__content h5 {
+  display: none;
+}
+.service-pro .service-professional {
+  background: none;
+}
+@media screen and (min-width: 768px) {
+  .service-pro .service-professional {
+    padding-top: 0;
+  }
+}
+@media screen and (min-width: 992px) {
+  .service-main-pg .service-pro .col-lg-5 {
+    order: 2;
+  }
+}
+/* Why weste your valuable time */
+.contact-section__contactbox--contact-button a img {
+  width: 35px;
+}
+.contact-section__contactbox--contact-button a {
+  font-size: 14px;
+}
+@media screen and (min-width: 480px) {
+  .contact-section__contactbox--contact-button a img {
+    width: 45px;
+  }
+  .contact-section__contactbox--contact-button a {
+    font-size: 16px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .contact-section__contactbox--contact-button a {
+    font-size: 18px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .contact-section__contactbox--contact-button a {
+    font-size: 20px;
+  }
+}
+@media screen and (min-width: 1199px) {
+  .contact-section__contactbox--contact-button a {
+    font-size: 24px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .contact-section__contactbox--contact-button a {
+    font-size: 26px;
+  }
+}

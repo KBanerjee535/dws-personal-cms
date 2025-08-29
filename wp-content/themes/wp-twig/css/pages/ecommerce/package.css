@@ -1,0 +1,109 @@
+/* choose package block */
+.package-pg {
+  background: var(--light-bg1);
+}
+.package-pg .card_wrapper {
+  padding-top: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .card_wrapper .card-header {
+    padding-top: 30px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .package-pg .sing-wraper .user-logo.white {
+    display: none;
+  }
+  .package-pg .sing-wraper .user-logo.blue {
+    display: block;
+  }
+  .package-pg .sticky_header.fixed-header .sing-wraper .user-logo.blue {
+    display: none;
+  }
+  .package-pg .sticky_header.fixed-header .sing-wraper .user-logo.white {
+    display: block;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .package-pg .choose_a_package--wrapper:before {
+    top: 0;
+    background: url(../../../static/images/da-logo-vector.svg) no-repeat 0 0;
+    z-index: 0;
+    left: 0;
+  }
+  .package-pg .choose_a_package--wrapper .home_v1--title:before {
+    width: 34px;
+    height: 34px;
+    left: 100%;
+    margin-left: 40px;
+  }
+  .wp-block-lazyblock-budget-tag .before-image {
+    width: 100px;
+  }
+}
+@media screen and (min-width: 1536px) {
+  .wp-block-lazyblock-budget-tag .before-image{
+    left: 40px;
+  }
+}
+@media screen and (min-width: 1900px) {
+  .wp-block-lazyblock-budget-tag .before-image{
+    left: 60px;
+    width: 120px;
+  }
+}
+/* image with content block */
+.package-pg .image-with-content .content-image,
+.package-pg .image-with-content .content-area {
+  flex-basis: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+.package-pg .image-with-content .content-image {
+  order: 1;
+}
+.package-pg .image-with-content {
+  padding: 25px 0;
+  position: relative;
+  background: linear-gradient(180deg, #CFE6F9 0%,  rgba(207, 230, 249, 0) 100%);
+}
+.package-pg .image-with-content .before-image {
+  position: absolute;
+  right: -3%;
+  bottom: -30%;
+  opacity: 0.3;
+}
+@media screen and (min-width: 768px) {
+  .package-pg .image-with-content {
+    padding: 50px 0;
+  }
+  .package-pg .image-with-content .content-area {
+    margin-bottom: 30px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .package-pg .image-with-content {
+    padding: 100px 0;
+  }
+  .package-pg .image-with-content .content-area {
+    margin-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .package-pg .image-with-content {
+    padding-bottom: 150px;
+  }
+  .package-pg .image-with-content::after {
+    content: '';
+    height: 383px;
+    width: 211px;
+    position: absolute;
+    bottom: 10%;
+    right: 3%;
+    background: url('../../../static/images/ecommerce-DWS.svg') no-repeat center center;
+  }
+  .package-pg .image-with-content .container {
+    max-width: 1162px;
+  }
+}

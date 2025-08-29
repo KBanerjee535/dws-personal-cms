@@ -1,0 +1,396 @@
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.location-delhi {
+  background-color: #F3F7FE;
+}
+
+/* ----------------------------
+ Reuse Section: location banner 
+ ---------------------------- */
+@media screen and (min-width: 768px)  {
+.location-delhi-banner.wp-block-lazyblock-about-banner .banner-title {
+  font-size: 32px;
+}
+}
+@media screen and (min-width: 1366px)  {
+  .location-delhi .header-social {
+    display: block;
+    left: 1rem;
+    top: 190px
+   }
+  .location-delhi-banner {
+    padding-bottom: 65px;
+  }
+  .location-delhi-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-delhi-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+  }
+  .location-delhi-banner .banner-img {
+    left: 140px;
+    top: -100px;
+    max-width: 480px;
+  }
+  .location-delhi-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 620px;
+    letter-spacing: -0.9;
+    margin-top: -64px;
+    position: relative;
+    left: -50px;
+  }
+  .location-delhi-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-delhi-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-delhi .header-social {
+    top: 246px
+   }
+  .location-delhi-banner .row {
+    max-height: 460px;
+  } 
+  .location-delhi-banner .banner-img {
+    left: 176px;
+    top: -175px;
+    max-width: 720px;
+    max-height: 650px;
+  }
+  .location-delhi-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 3.735rem;
+  }
+}
+
+/* --------------------------------------------
+ Reuse Section: industry Section from home page 
+ -------------------------------------------- */
+.location-delhi .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+.location-delhi .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+
+/* ---------------------
+Some Prominent Companies
+--------------------  */
+.location-delhi .prominent_companies-image--wrapper .company-wrapper__after  {
+  display: none !important;
+}
+
+/* registered at  */
+.location-delhi .registered-company {
+  background-color: transparent;
+}
+
+/* -----------------------
+Reuse Section: order today
+------------------------ */
+.location-delhi .order-today {
+    padding-top: 0;
+    margin-bottom: 50px;
+}
+.location-delhi .order-today--title {
+  max-width: 95%;
+}
+
+@media  (min-width: 768px) {
+  .location-delhi .order-today__right {
+    min-width: 170px;
+  }
+}
+@media  (min-width: 1200px) {
+  .location-delhi .order-today__right {
+    min-width: 210px;
+  }
+}
+@media (min-width: 1366px) {
+  .location-delhi .order-today__wraper {
+    padding: 52px 60px;
+    margin-bottom: 90px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-delhi .order-today__wraper {
+    margin-bottom: 130px;
+  }
+}
+
+/* -------------------------------------------------
+Reuse Section: location-wise-content-writing-service 
+-------------------------------------------------- */
+.location-delhi .location-wise-content-writing-service--subtitle {
+ display: none;
+}
+.location-delhi .watermark {
+  display: none;
+}
+@media (min-width: 768px) {
+  .location-wise-content-writing-service__poster {
+    padding-right: 30px;
+  }
+}
+@media (min-width: 1200px) {
+  .location-wise-content-writing-service__poster {
+    padding-right: 0px;
+  }
+}
+
+/* -------------------------------------------------------------
+ Reuse Section: footer none area |  content-development-procedure 
+ ------------------------------------------------------------- */
+.content-development-procedure-footer  {
+  margin-bottom: 50px;
+}
+.content-development-procedure-footer .container {
+  max-width: 860px;
+}
+.content-development-procedure-footer .footer-note-area--buttons a.btn {
+  background-image: linear-gradient(to right, #00DAA6, #00B3DA, #00B3DA, #00DAA6);
+  border-radius: 6px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #FFFFFF; 
+  padding: 15px 30px;  
+}
+.content-development-procedure-footer .footer-note-area--buttons a.btn:hover {
+  color: #FFFFFF; 
+}
+@media (min-width: 768px) {
+  .content-development-procedure-footer  {
+    margin-bottom: 60px;
+  }
+}
+@media (min-width: 992px) {
+  .content-development-procedure-footer  {
+    margin-bottom: 80px;
+  }
+  .content-development-procedure-footer .footer-note-area--buttons a.btn {
+    font-size: 18px;
+    line-height: 18px;
+    padding: 20px 50px;  
+  }
+}
+@media (min-width: 1200px) {
+  .content-development-procedure-footer  {
+    margin-bottom: 100px;
+  }
+}
+@media (min-width: 1366px) {
+  .content-development-procedure-footer  {
+    margin-bottom: 120px;
+  }
+}
+@media (min-width: 1680px) {
+  .content-development-procedure-footer  {
+    margin-bottom: 140px;
+  }
+}
+
+/* ------------ 
+ Footer control
+------------ */
+.location-delhi .footer_top--wrapper {
+  padding-top: 50px;
+}
+@media (min-width: 768px) {
+  .location-delhi .footer_top--wrapper {
+    padding-top: 175px;
+  }
+}
+@media (min-width: 768px) {
+  .location-delhi .footer_top--wrapper {
+    padding-top: 190px;
+  }
+}
+@media (min-width: 1680px) {
+  .location-delhi .footer_top--wrapper {
+    padding-top: 205px;
+  }
+  .location-delhi .contact_form--img .img-before {
+    left: -12rem;
+  }
+}
+
+/* ----------- 
+why choose DWS 
+----------- */
+.why-choose-dws-heder .two-column-content {
+  margin-bottom: 30px;
+}
+/*  why choose DWS | header  */
+.why-choose-dws-heder .two-column-content--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-transform: capitalize;
+  color: #01196F;
+  text-align: center;
+}
+.why-choose-dws-heder .two-column-content--details {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0E2A72;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .why-choose-dws-heder .two-column-content--title,
+  .why-choose-dws-heder .two-column-content--details {
+    text-align: left;
+  }
+}
+@media (min-width: 992px) {
+  .why-choose-dws-heder .two-column-content--title {
+    font-size: 36px;
+  }
+}
+@media (min-width: 1200px) {
+  .why-choose-dws-heder .two-column-content--title {
+    font-size: 40px;
+  }
+  .why-choose-dws-heder .two-column-content--details {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media (min-width: 1366px) {
+  .why-choose-dws-heder .two-column-content--title {
+    font-size: 50px;
+  }
+}
+@media (min-width: 1680px) {
+  .why-choose-dws-heder .two-column-content--title {
+    font-size: 60px;
+  }
+  .why-choose-dws-heder .two-column-content {
+    margin-bottom: 90px;
+  }
+}
+/* why choose DWS | footer */
+.why-choose-dws-footer .container {
+  max-width: 1140px;
+}
+.why-choose-dws-footer .footer-note-area--buttons a.btn {
+  background-color: #00DAA6;
+  background-image: linear-gradient(to right, #00DAA6, #00B3DA, #00B3DA, #00DAA6);
+  border-radius: 6px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  color: #FFFFFF; 
+  padding: 15px 30px; 
+}
+.why-choose-dws-footer .footer-note-area--buttons a.btn:hover {
+  color: #FFFFFF; 
+}
+@media (min-width: 992px) {
+  .why-choose-dws-footer .footer-note-area--buttons a.btn {
+    font-size: 18px;
+  line-height: 18px;
+    padding: 22px 60px;
+  }
+}
+
+
+.location-delhi .wp-block-lazyblock-contact-section-v1 {
+  bottom: -4rem;
+}
+
+
+
+/* ----------------------------   
+ All common button hover effect 
+ ---------------------------- */
+.btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+
+
+/* ------------------ 
+bounce ball animation 
+------------------ */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-delhi .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+.location-delhi .check-out-our-services .dws-bounce-ball {
+  display: none;
+}
+@media ( min-width: 1440px ) {
+  .location-delhi .check-out-our-services .dws-bounce-ball {
+    width: 200px;
+    margin: auto;
+    position: absolute;
+    left: 15px;
+    bottom: 20px;
+    display: block;
+  }
+  .location-delhi .check-out-our-services .dws-bounce-ball svg {
+    width: 120px;
+  }
+
+}
+
+
+
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .google-strike-list__item {
+  height: auto;
+  min-height: 120px;
+  max-height: 100%;
+}

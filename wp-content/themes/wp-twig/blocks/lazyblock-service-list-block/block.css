@@ -1,0 +1,122 @@
+.block-sub__title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--header-color1);
+  margin-bottom: 10px;
+}
+.block-title {
+  font-size: 1.324rem;
+  line-height: 1;
+  font-weight: 700;
+  text-transform: capitalize;
+  color: var(--header-color1);
+}
+.main-service-lists .watermark_text {
+  display: none;
+}
+.main-service-lists .btn-ghost {
+  margin-left: 0;
+  padding: 10px 30px;
+}
+.main-service-lists .box-content {
+  position: relative;
+  padding-left: 95px;
+}
+.main-service-lists .box-content .box-icon {
+  position: absolute;
+  top: 0;
+  left: 15px;
+}
+.main-service-lists {
+  margin-bottom: 25px;
+}
+.main-service-lists .block-header {
+  margin-top: 20px;
+}
+.block-lists .list-row {
+  margin-bottom: 20px;
+}
+.main-service-lists .box-title {
+  font-size: 1.32rem;
+  color: var(--header-color1);
+}
+.main-service-lists .box-desc p {
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .block-title {
+    font-size: 2rem;
+  }
+  .block-header {
+    align-items: center;
+  }
+  .block-lists .list-row:nth-child(even) .box-content {
+    order: 2;
+  }
+  .main-service-lists {
+    margin-bottom: 30px;
+  }
+  .main-service-lists .block-header {
+    margin-top: 50px;
+  }
+  .block-lists .list-row {
+    margin-bottom: 20px;
+  }
+  .main-service-lists .box-title {
+    font-size: 1.65rem;
+  }
+  .main-service-lists .list-row:nth-child(odd) .box-img {
+    text-align: right;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .block-sub__title {
+    font-size: 1.25rem;
+  }
+  .block-title {
+    font-size: 2.7rem;
+    max-width: 440px;
+  }
+  .main-service-lists .list-row {
+    position: relative;
+  }
+  .main-service-lists .watermark_text {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+  }
+  .block-lists .list-row:nth-child(even) .watermark_text {
+    right: auto;
+    left: 0;
+  }
+  .block-lists .list-row .row {
+    align-items: center;
+  }
+  .main-service-lists {
+    margin-bottom: 80px;
+  }
+  .main-service-lists .block-header {
+    margin-top: 100px;
+  }
+  .main-service-lists .box-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+  }
+  .main-service-lists .box-desc p {
+    font-size: 1.125rem;
+  }
+  .main-service-lists .box-desc {
+    margin-bottom: 30px;
+  }
+  .main-service-lists .btn-ghost {
+    padding: 18px 50px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .block-title {
+    font-size: 3.75rem;
+  }
+}

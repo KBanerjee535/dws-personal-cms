@@ -1,0 +1,69 @@
+.require-help-bangalore {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 25px 0;
+  text-align: center;
+}
+.require-help-bangalore .section-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--header-color);
+  text-transform: capitalize;
+}
+.require-help-bangalore .content-title {
+  font-size: 1.23rem;
+  font-weight: 700;
+  color: var(--content-dark-blue);
+}
+.require-help-bangalore .content-desc p,
+.require-help-bangalore .section-desc {
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .require-help-bangalore {
+    padding: 50px 0;
+  }
+  .require-help-bangalore .section-title {
+    font-size: 2.5rem;
+  }
+  .require-help-bangalore .content-title {
+    font-size: 1.425rem;
+  }
+  .require-help-bangalore .content-rows {
+    text-align: left;
+  }
+  .require-help-bangalore .content-rows .row:nth-child(even) .col-md-3 {
+    order: 2;
+  }
+  .require-help-bangalore .content-rows .row {
+    align-items: center;
+    -webkit-box-align: center;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .require-help-bangalore {
+    padding: 110px 0 85px;
+  }
+  .require-help-bangalore .section-title {
+    font-size: 3rem;
+  }
+  .require-help-bangalore .content-title {
+    font-size: 1.625rem;
+    margin-bottom: 30px;
+  }
+  .require-help-bangalore .content-desc p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .require-help-bangalore .section-desc {
+    font-size: 1.125rem;
+    max-width: 1192px;
+    margin: 20px auto 50px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .require-help-bangalore .section-title {
+    font-size: 3.75rem;
+  }
+}

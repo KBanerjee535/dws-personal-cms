@@ -1,0 +1,118 @@
+@media (min-width: 1920px) {
+  .location-wise-content-writing-service .container {
+    max-width: 1640px;
+  }
+}
+
+
+
+
+
+.location-wise-content-writing-service {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 50px;
+  padding-bottom: 20px;
+  position: relative;
+  z-index: 0;
+}
+
+.location-wise-content-writing-service--title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #01196F;
+  margin-bottom: 30px;
+}
+.location-wise-content-writing-service--subtitle {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.location-wise-content-writing-service__detailsbox {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.location-wise-content-writing-service__poster {
+  width: 100%;
+  margin-bottom: 15px;
+}
+.location-wise-content-writing-service__details {
+  width: 100%;
+  max-width: 800px;
+}
+.location-wise-content-writing-service__details p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0E2A72;
+}
+.watermark {
+  display: none;
+}
+@media (min-width: 768px) {
+  .location-wise-content-writing-service__poster {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0px;
+  }
+  .location-wise-content-writing-service--title {
+    font-size: 32px;
+  }
+  .location-wise-content-writing-service__details {
+    width: 60%;
+    max-width: 800px;
+    padding-left: 30px;
+  }
+  .location-wise-content-writing-service__details p {
+    font-size: 18px;
+  }
+}
+@media (min-width: 992px) { 
+  .location-wise-content-writing-service--subtitle {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+@media (min-width: 1440px) {
+  .location-wise-content-writing-service {
+    padding-top: 115px;
+    padding-bottom: 20px;
+  }
+  .location-wise-content-writing-service--title {
+    font-size: 60px;
+    margin-bottom: 70px;
+  }
+  .watermark {
+    display: block;
+    position: absolute;
+    top: -50px;
+    left: 40px;
+    margin: auto;
+    width: 238px;
+    height: 533px;
+    z-index: -1;
+    filter: contrast(0.9);
+  }
+}
+@media (min-width: 1680px) {
+  .location-wise-content-writing-service__details {
+    width: 70%;
+    position: relative;
+    top: -40px;
+    margin-left: 80px;
+    padding-left: 0px;
+  }
+  .location-wise-content-writing-service__poster {
+    position: relative;
+    top: -35px;
+  }
+}

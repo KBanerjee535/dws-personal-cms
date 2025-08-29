@@ -1,0 +1,313 @@
+.location-mumbai  {
+  background: var(--light-bg1);
+}
+.location-mumbai .banner-img {
+  text-align: center;
+}
+.location-mumbai  .wp-block-lazyblock-home-industry-slider {
+  background: var(--white);
+}
+.location-mumbai .home-industry__slider {
+  margin: 0;
+  padding: 2rem 0 0.5rem;
+}
+.location-mumbai .registered-company {
+  background-color: transparent;
+}
+.location-mumbai .wp-block-lazyblock-about-banner {
+  padding-top: 240px;
+  padding-bottom: 40px;
+  background: url(../../../static/images/bangalore-banner-bg.jpg) no-repeat top left;
+}
+.location-mumbai .wp-block-lazyblock-about-banner .banner-title {
+  text-transform: capitalize;
+}
+
+@media screen and (min-width: 768px) {
+  .location-mumbai .home-industry__slider .image-gallery {
+    margin-bottom: 0;
+  }
+  .location-mumbai .wp-block-lazyblock-about-banner {
+    padding-top: 170px;
+    padding-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-mumbai .header-social {
+    top: 280px;
+  }
+  .location-mumbai .banner-content {
+    padding-left: 150px;
+  }
+  .location-mumbai .banner-img img {
+    max-width: 83%;
+  }
+}
+/* -------------------
+Check Out Our Services
+------------------  */
+.location-mumbai .check-out-our-services {
+  padding-top: 30px;
+}
+.location-mumbai  .check-out-our-services .row .d-flex {
+  flex-direction: column;
+  -webkit-box-direction: normal;
+    -webkit-box-orient: vertical;
+    -moz-box-direction: normal;
+    -moz-box-orient: vertical;
+  justify-content: flex-end;
+  -webkit-box-pack: end;
+    -moz-box-pack: end;
+    -ms-flex-pack: end;
+    margin-bottom: 20px;
+}
+.location-mumbai .check-out-our-services--item-icon {
+  margin-bottom: 35px;
+}
+.location-mumbai  .prominent_companies-image--wrapper {
+  background: transparent;
+}
+@media  (min-width: 768px) {
+  .location-mumbai  .check-out-our-services {
+    padding-top: 70px;
+  }
+  .location-mumbai  .prominent_companies-image--wrapper {
+    padding-top: 0;
+  }
+  .location-mumbai  .check-out-our-services .row .d-flex {
+    margin-bottom: 40px;
+  }
+}
+@media  (min-width: 992px) {
+  .location-mumbai  .check-out-our-services {
+    padding-top: 90px;
+  }
+  .location-mumbai  .registered-company {
+    padding-bottom: 50px;
+  }
+}
+@media  (min-width: 1344px) {
+  .location-mumbai  .check-out-our-services {
+    padding-top: 110px;
+  }
+  .location-mumbai  .registered-company {
+    padding-bottom: 80px;
+  }
+}
+@media  (min-width: 1440px) {
+  .location-mumbai  .check-out-our-services {
+    position: relative;
+    z-index: 0;
+  }
+  .location-mumbai  .check-out-our-services:before {
+    content: "";
+    background: url(../../../static/images/da.svg) no-repeat 0 0;
+    background-size: auto;
+    position: absolute;
+    height: 500px;
+    width: 560px;
+    z-index: -1;
+    top: 50px;
+    right: 0;
+  }
+  .location-mumbai  .check-out-our-services--watermark {
+    bottom: -27px;
+    max-width: 100px;
+    left: 0;
+    transform: rotate(180deg);
+  }
+}
+@media  (min-width: 1680px) {
+  .location-mumbai  .check-out-our-services {
+    padding-top: 119px;
+  }
+  .location-mumbai  .check-out-our-services--item-icon {
+    min-width: 190px;
+  }
+}
+/* bounce ball animation */
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.location-mumbai  .dws-bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+.location-mumbai .check-out-our-services .dws-bounce-ball {
+  display: none;
+}
+.location-mumbai .check-out-our-services:after {
+  display: none;
+}
+/*
+Registered Company
+*/
+@media screen and (min-width: 1200px) {
+  .safari .registered-company__list .swiper-wrapper {
+    height: 150px;
+  }
+}
+/* Order Today Image */
+@media screen and (min-width: 1440px) {
+  .location-mumbai .order-today-image {
+    position: relative;
+  }
+  .location-mumbai .order-today-image:after {
+    content: '';
+    position: absolute;
+    right: 10%;
+    top: -10%;
+    background: url(../../../static/images/cirlce-blue.svg) no-repeat center center;
+    background-size: 64px;
+    width: 64px;
+    height: 64px;
+  }
+}
+/* -------------------
+Require Help for Bangalore
+------------------  */
+.location-mumbai .require-help-bangalore .button-row {
+  display: none;
+}
+
+@media screen and (min-width: 1200px) {
+  .location-mumbai .require-help-bangalore .section-title {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-mumbai .require-help-bangalore {
+    position: relative;
+  }
+  .location-mumbai .require-help-bangalore:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 25%;
+    background: url(../../../static/images/writing-company.svg) no-repeat top right;
+    width: 198px;
+    height: 1203px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-mumbai .require-help-bangalore .section-title {
+    max-width: 1100px;
+  }
+}
+/* -------------------
+What is Blog & Agencies work
+------------------  */
+.location-mumbai .whatblog__content .title {
+  font-size: 1.625rem;
+  margin-bottom: 20px;
+  text-transform: none;
+}
+.location-mumbai .whatblog__content h4 {
+  display: none;
+}
+.location-mumbai .whatblog__content--button {
+  display: none;
+}
+.location-mumbai .whatblog__triangle {
+  display: none;
+}
+.location-mumbai .work-list-item__wraper {
+  border: none;
+  transition: all 0.5s ease;
+}
+.location-mumbai .work-list-item:first-child .work-list-item__wraper::before {
+  background: transparent;
+  border: none;
+}
+.location-mumbai .work-list-item__wraper:hover {
+  background: var(--box-hover-bg);
+}
+.location-mumbai .agencies-work {
+  margin-bottom: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .location-mumbai .whatblog {
+    padding-bottom: 45px;
+  }
+  .location-mumbai .work-list-item:first-child {
+    margin-left: 0;
+  }
+  .location-mumbai .work-list__wraper {
+    justify-content: flex-start;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .location-mumbai .work-list-item {
+    max-width: 20%;
+  }
+}
+/* -------------------
+Voice optimized content
+------------------  */
+.location-mumbai .voice-optimized-content {
+  padding: 0;
+}
+.location-mumbai .voice-optimized-content .title {
+  display: none;
+}
+.location-mumbai .voice-optimized-content .content-header {
+  margin-top: 0;
+}
+.location-mumbai .voice-optimized-content .before-image {
+  display: none;
+}
+.location-mumbai .voice-optimized-content .description {
+  font-style: italic;
+}
+.location-mumbai .voice-optimized-content .btn-group {
+  display: none;
+}
+.location-mumbai .voice-optimized-content .right-content h4 {
+  font-weight: 700;
+  color: var(--content-dark-blue);
+}
+.location-mumbai .voice-optimized-content .right-content p {
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 992px) {
+  .location-mumbai .voice-optimized-content .description {
+    max-width: 980px;
+    margin-bottom: 75px;
+  }
+  .location-mumbai .content-bottom .description {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0;
+  }
+  .location-mumbai .content-bottom {
+    margin-bottom: 0;
+  }
+  .location-mumbai .voice-optimized-content {
+    padding-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-mumbai .voice-optimized-content .description {
+    font-size: 1.625rem;
+  }
+  .location-mumbai .content-bottom p {
+    font-size: 1.625rem;
+  }
+  .location-mumbai .voice-optimized-content .right-content h4 {
+    font-size: 1.625rem;
+    margin-bottom: 20px;
+  }
+  .location-mumbai .voice-optimized-content .right-content p {
+    margin-bottom: 30px;
+  }
+  .location-mumbai .voice-optimized-content {
+    padding-bottom: 80px;
+  }
+}

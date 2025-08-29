@@ -1,0 +1,369 @@
+.portfolio-pg,
+.portfolio-pg .we-are-proud {
+  background-color: #FAFAFC;
+}
+
+.portfolio-pg .portfolio-banner {
+  background: url(../../../static/images/banner-bg.jpg) no-repeat top left;
+  background-size: cover;
+}
+
+.clients__list-item .clients__logo img {
+  height: 40px;
+  width: auto;
+}
+
+@media screen and (min-width: 480px) {
+  .clients__list-item .clients__logo img {
+    height: 50px;
+  }
+}
+@media screen and (min-width: 576px) {
+  .clients__list-item:first-child .clients__logo img {
+    max-width: 100%;
+  }
+  .clients__list-item .clients__logo img {
+    height: 55px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .portfolio-banner .portfolio-banner--poster img {
+    width: 68%;
+  }
+  .portfolio-pg .portfolio-banner {
+    align-items: center;
+  }
+  .portfolio-banner .banner-title{
+    margin-top: 0;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .portfolio-banner .portfolio-banner--poster img {
+    width: 64%;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .portfolio-banner .portfolio-banner--poster img {
+    width: 60%;
+  }
+}
+
+/* ---------
+header area
+--------- */
+.portfolio-pg .home-banner {
+  background: none;
+}
+.portfolio-pg {
+  background: var(--light-bg1);
+}
+
+@media screen and (min-width: 1200px) {
+  .portfolio-pg .banner-scene img {
+    width: auto;
+    height: auto;
+  }
+  .portfolio-pg .header--top-row {
+    margin-bottom: 16px;
+  }
+}
+
+
+/* footer  */
+.portfolio-pg .footer_top--wrapper {
+  padding-top: 50px;
+}
+@media (min-width: 768px) {
+  .portfolio-pg .footer_top--wrapper {
+    padding-top: 175px;
+  }
+}
+@media (min-width: 768px) {
+  .portfolio-pg .footer_top--wrapper {
+    padding-top: 190px;
+  }
+}
+@media (min-width: 1680px) {
+  .portfolio-pg .footer_top--wrapper {
+    padding-top: 205px;
+  }
+}
+
+
+/* button hover effect*/
+.portfolio-pg .btn {
+  background-size: 300% 100%;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+  border: none;
+}
+.btn:hover {
+  color: #fff;
+  background-position: 100% 0;
+  -moz-transition: all .4s ease-in-out;
+  -o-transition: all .4s ease-in-out;
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+/* images and icons animations */
+
+@keyframes floater{0%,100%{transform:translateY(0)}50%{transform:translateY(8%)}}
+@-webkit-keyframes floater{0%,100%{-webkit-transform:translateY(0)}50%{-webkit-transform:translateY(8%)}}
+.portfolio-pg .dws-bounce-ball,
+.portfolio-pg .bounce-ball {
+  visibility:visible!important;
+  animation-iteration-count:infinite;
+  animation-name:floater;
+  -webkit-animation-name:floater;
+  animation-duration:1.5s;
+  -webkit-animation-duration:1.5s;
+  -webkit-animation-iteration-count:infinite;
+}
+@keyframes wiggle{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@-webkit-keyframes wiggle{0%,100%{-webkit-transform:rotate(-4deg)}50%{-webkit-transform:rotate(4deg)}}
+
+
+/* We Are Proud To Work With */
+.we-are-proud  {
+  padding: 50px 0 0;
+}
+.we-are-proud .whatblog__content {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.we-are-proud .whatblog__content .title span {
+  color: #F61067;
+}
+
+.we-are-proud .desc,
+.we-are-proud .whatblog__triangle {
+  display: none;
+}
+.we-are-proud .whatblog {
+  padding: 0;
+}
+.we-are-proud .title {
+  width: 100%;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: -0.04em;
+  color: #1E266D;
+  text-transform: initial;
+}
+.we-are-proud h4 {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 27px;
+  color: #000000;
+}
+.work-with-us__header-logo {
+  text-align: center;
+}
+@media (min-width: 576px) {
+  .work-with-us__header-logo {
+    text-align: left;
+  }
+}
+@media (min-width: 768px) {
+  .we-are-proud .title {
+    font-size: 40px;
+  }
+}
+@media (min-width: 992px) {
+  .we-are-proud  {
+    padding: 70px 0px;
+  }
+  .we-are-proud .whatblog__content h4,
+  .we-are-proud .whatblog__content .title {
+    margin-bottom: 0;
+  }
+  .we-are-proud .whatblog__content {
+    display: flex;
+  }
+  .we-are-proud .whatblog__content ,
+  .we-are-proud .title {
+    text-align: left;
+  }
+  .we-are-proud .title {
+    width: 40%;
+    font-size: 50px;
+  }
+  .we-are-proud h4 {
+    width: 53%;
+    text-align: left;
+  }
+  .work-with-us__header-logo {
+    text-align: center;
+  }
+}
+@media (min-width: 1200px) {
+  .we-are-proud  {
+    padding: 90px 0px;
+  }
+  .we-are-proud .title {
+    width: 38%;
+  }
+}
+@media (min-width: 1366px) {
+  .we-are-proud .title {
+    width: 35%;
+  }
+  .work-with-us__header-logo {
+    text-align: left;
+  }
+}
+@media (min-width: 1680px) {
+  .we-are-proud .title {
+    width: 723px;
+  }
+  .we-are-proud h4 {
+    max-width: 570px;
+  }
+  .we-are-proud  {
+    padding: 130px 0 85px;
+  }
+  .we-are-proud .title {
+    font-size: 90px;
+  }
+}
+
+
+
+
+
+/* Real Stories from Real Customers */
+.portfolio-pg .real-stories-real-customers {
+  margin-bottom: 50px;
+}
+.real-stories-real-customers .avter-1 {
+  display: none;
+}
+@media (min-width: 992px) {
+  .portfolio-pg .real-stories-real-customers {
+    margin-bottom: 80px;
+  }
+  .real-stories-real-customers .avter-1 {
+    position: absolute;
+    left: -180px;
+    top: auto;
+    bottom: -75px;
+  }
+}
+@media (min-width: 1200px) {
+  .portfolio-pg .real-stories-real-customers {
+    margin-bottom: 120px;
+  }
+}
+@media (min-width: 1440px) {
+  .portfolio-pg .real-stories-real-customers {
+    margin-bottom: 150px;
+  }
+}
+@media (min-width: 1920px) {
+  .portfolio-pg .real-stories-real-customers {
+    margin-bottom: 265px;
+  }
+}
+
+
+/* Indian Tobacco Company Limited */
+.portfolio-pg .some-prominent-clients {
+  /* background: linear-gradient(180deg, rgba(207, 230, 249, 0.3) 0%, rgba(250, 250, 252, 1) 50%); */
+  background: linear-gradient(180deg, rgba(233, 242, 251, 0.7) 0%, rgba(250, 250, 252, 1) 50%);
+  position: relative;
+}
+@media (min-width: 1440px) {
+  .portfolio-pg .some-prominent-clients {
+    position: relative;
+    z-index: 0;
+  }
+  .portfolio-pg .some-prominent-clients:before {
+    content: '';
+    position: absolute;
+    left: 50px;
+    top: -90px;
+    bottom: 0;
+    margin: auto;
+    background: url(../../../static/images/watermark-about-us.svg) no-repeat 0 0;
+    background-size: auto;
+    width: 223px;
+    height: 720px;
+    z-index: -1;
+  }
+}
+@media (min-width: 1680px) {
+  .some-prominent-clients .row {
+    align-items: flex-start;
+  }
+  .spc--title {
+    margin-bottom: 40px;
+  }
+  .work-with-us {
+    padding-bottom: 42px;
+  }
+  .team-expertise__poster img {
+    position: relative;
+    top: -33px;
+    left: -33px;
+    height: 521px;
+  }
+  .dws-solution {
+    padding-top: 0;
+  }
+  .dws-solution__right {
+    position: relative;
+    left: -30px;
+    top: -60px;
+  }
+  .dws-solution__left {
+    position: relative;
+    left: -23px;
+    top: -66px;
+  }
+  .order-today-image__wraper {
+    position: relative;
+    top: -30px;
+  }
+}
+
+
+/* Clients List */
+
+@media (min-width: 1440px) {
+  .clients__list {
+    position: relative;
+    z-index: 0;
+  }
+  .clients__list:before {
+    content: '';
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    background: url(../../../static/images/our-clients.svg) no-repeat 0 0;
+    background-size: contain;
+    width: 225px;
+    height: 485px;
+    z-index: -1;
+  }
+}
+
+/* Our Approach to Reach Your Business Goals */
+
+.business-goals .business-goals__list-item {
+  align-items: start;
+}
+.business-goals .business-goals__list--details {
+  text-align: left;
+}
+@media screen and (min-width: 1199px) {
+  .business-goals__poster {
+    padding-right: 50px;
+  }
+}

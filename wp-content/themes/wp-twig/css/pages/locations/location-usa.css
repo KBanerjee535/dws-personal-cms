@@ -1,0 +1,483 @@
+
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.location-usa {
+  background: var(--light-bg1);
+}
+
+/* ----------------------------------- 
+Reuse Section: location banner section 
+----------------------------------- */
+@media screen and (min-width: 768px)  {
+  .location-usa-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 32px;
+  }
+}
+@media screen and (min-width: 1366px)  {
+  .location-usa .header-social {
+    display: block !important;
+    left: 13px;
+    top: 246px;
+  }
+
+  .location-usa-banner {
+    padding-bottom: 65px;
+  }
+  .location-usa-banner .row {
+    justify-content: space-between;
+    align-items: flex-start !important;
+    max-height: 400px;
+  } 
+  .location-usa-banner .banner-content {
+    max-width: 610px;
+    letter-spacing: -0.9;
+    top: -80px;
+  }
+  .location-usa-banner .banner-img {
+    left: 140px;
+    top: -45px;
+    max-width: 400px;
+  }
+  .location-usa-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 70px;
+    line-height: 61px;
+    margin-bottom: 56px;
+    font-size: 50px;
+  }
+  .location-usa-banner .banner-content .btn {
+    font-size: 19px;
+    padding: 16px 36px;
+    letter-spacing: -0.5;
+  }
+}
+@media screen and (min-width: 1680px) {
+  .cws-vietnam .header-social {
+    top: 246px
+  }
+  .location-usa-banner .row {
+    max-height: 460px;
+  } 
+  .location-usa-banner .banner-content {
+    margin-bottom: 20px;
+    max-width: 710px;
+    letter-spacing: 0;
+    margin-top: -40px;
+    position: relative;
+    left: -35px;
+  }
+  .location-usa-banner .banner-img {
+    left: 100px;
+    max-width: 687px;
+    max-height: 580px;
+    top: -18px;
+  }
+  .location-usa-banner.wp-block-lazyblock-about-banner .banner-title {
+    margin-top: 161px;
+    line-height: 61px;
+    margin-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-usa-banner .banner-img {
+    left: 242px;
+    top: -12px;
+  }
+  .location-usa-banner.wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.735rem;
+  }
+}
+
+
+/* -------------------------------------------
+Reuse Section: industry Section from home page
+------------------------------------------  */
+.location-usa .home-industry__slider {
+  background-color: #fff;
+  margin: 0;
+  padding-top: 44px;
+  padding-bottom: 25px;
+}
+.location-usa .home-industry__slider .image-gallery {
+  margin-bottom: 0;
+}
+.location-usa .home-industry__slider .section-title {
+  margin-bottom: 20px;
+}
+@media  (min-width: 768px) {
+  .location-usa .home-industry__slider .section-title {
+   font-size: 26px;
+  }
+}
+
+/* ----------------------------------
+Reuse Section: Check Out Our Services
+----------------------------------- */
+.location-usa .check-out-our-services-image {
+  padding-top: 50px;
+}
+.location-usa .check-out-our-services-image--item-icon {
+  width: 100%;
+  margin-bottom: 0;
+}
+.location-usa .check-out-our-services-image:before,
+.location-usa .wp-block-lazyblock-check-out-our-services-image:after,
+.location-usa .check-out-our-services-image--watermark,
+.location-usa .check-out-our-services-image .dws-bounce-ball,
+.location-usa .check-out-our-services-image:after {
+  display: none;
+}
+.location-usa .check-out-our-services-image--item-title {
+  max-width: 120px;
+}
+.location-usa .check-out-our-services-image--item:hover {
+  opacity: 0.7 !important;
+}
+.location-usa .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title {
+  max-width: 105px;
+}
+.location-usa .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+  max-width: 90px;
+}
+.location-usa .check-out-our-services-image--watermark {
+  bottom: -41%;
+}
+@media (min-width: 768px) { 
+  .location-usa .check-out-our-services-image {
+    padding-top: 60px;
+  }
+}
+@media (min-width: 1200px) { 
+  .location-usa .check-out-our-services-image {
+    padding-top: 70px;
+  }
+}
+@media (min-width: 1440px) { 
+  .location-usa .check-out-our-services-image {
+    margin-bottom: 77px;
+    padding-top: 90px;
+  }
+  .location-usa .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+  .location-usa .check-out-our-services-image--item:nth-of-type(4) .check-out-our-services-image--item-title,
+  .location-usa .check-out-our-services-image--item:nth-of-type(5) .check-out-our-services-image--item-title {
+    max-width: 100%;
+  }
+}
+@media (min-width: 1500px) {
+  .location-usa .check-out-our-services-image--watermark {
+    display: block;
+  }
+}
+@media (min-width: 1680px) { 
+  .location-usa .check-out-our-services-image {
+    padding-top: 110px;
+  }
+}
+
+/* prominent companies images */
+.location-usa .prominent_companies-image--wrapper {
+  background: transparent;
+}
+
+
+@media screen and (min-width: 1440px) {
+  .location-usa .prominent_companies-image--wrapper .company-wrapper__after {
+    display: none;
+  }
+  .location-usa .prominent_companies-image--wrapper {
+    position: relative;
+  }
+  .location-usa .prominent_companies-image--wrapper:before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    left: 0;
+    background: url(../../../static/images/usa-some-bg.svg) no-repeat top left;
+    width: 230px;
+    height: 553px;
+  }
+}
+/* real story real customer */
+.location-usa .real-stories-real-customers {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding-top: 25px;
+  text-align: center;
+}
+.location-usa .avter-1 {
+  display: none;
+}
+.safari .real-stories-real-customers__list .swiper-container {
+  height: 380px;
+}
+.location-usa .real-stories-real-customers .dws-bounce-ball {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .location-usa .real-stories-real-customers {
+    padding-top: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-usa .real-stories-real-customers {
+    padding-top: 100px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-usa .bg-text-image {
+    top: 20%;
+    left: 91%;
+  }
+  .location-usa .avter-2 {
+    right: 94%;
+  }
+  .location-usa .real-stories-real-customers .container::before {
+    opacity: 0.5;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .location-usa .bg-text-image {
+    left: 100%;
+  }
+  .location-usa .avter-2 {
+    right: 100%;
+  }
+}
+/* registered at section */
+.location-usa .registered-company {
+  background: none;
+}
+.safari .registered-company__list .swiper-container {
+  height: 126px;
+}
+@media screen and (min-width: 1440px) {
+  .location-usa .registered-company {
+    padding-bottom: 75px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .location-usa .registered-company {
+    padding-bottom: 10px;
+  }
+}
+/* voice optimize content writing section */
+.location-usa .voice-optimized-content {
+  padding-top: 5px;
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+}
+@media screen and (min-width: 1200px) {
+  .location-usa .voice-optimized-content .content-header {
+    margin-bottom: 60px;
+    max-width: 1100px;
+  }
+  .location-usa .voice-optimized-content {
+    padding-top: 80px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .location-usa .voice-optimized-content .before-image {
+    display: none;
+  }
+  .location-usa .voice-optimized-content {
+    position: relative;
+  }
+  .location-usa .voice-optimized-content::before {
+    content: '';
+    position: absolute;
+    top: -7%;
+    right: 5%;
+    background: url(../../../../../uploads/2020/12/bounce-ball.svg) no-repeat top right;
+    width: 127px;
+    height: 127px;
+    background-size: 127px;
+  }
+}
+/* Location Google Strike section */
+.location-usa .google-strike__location .fullwidth-description,
+.location-usa .google-strike__location .button-group {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .location-usa .google-strike__location .section-top {
+    align-items: flex-start;
+    -ms-flex-align: start;
+    position: relative;
+  }
+  .location-usa .google-strike__location .right-image img {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  .location-usa .google-strike__location .template2 .col-md-6:nth-child(2) {
+    padding-top: 56px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .location-usa .google-strike__location .right-image img {
+    max-width: 80%;
+  }
+  .location-usa .google-strike__location .template2 .col-md-6:nth-child(2) {
+    padding-top: 166px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-usa .google-strike__location .template2 .col-md-6:nth-child(2) {
+    padding-top: 248px;
+  }
+  .location-usa .google-strike__location {
+    position: relative;
+  }
+  .location-usa .google-strike__location:after {
+    content: '';
+    position: absolute;
+    top: 15%;
+    right: 0;
+    background: url(../../../static/images/checkout-dots.svg) no-repeat top right;
+    width: 250px;
+    height: 550px;
+  }
+}
+@media screen and (min-width: 1500px) {
+  .location-usa .google-strike__location .container {
+    max-width: 1420px;
+  }
+}
+/* copywriting services */
+.location-usa .copywriting .copywriting__text {
+  display: none !important;
+}
+.location-usa .copywriting {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+}
+.location-usa .copywriting__matter {
+  padding-bottom: 0;
+}
+.location-usa .copywriting__matter.template2 {
+  position: relative;
+  z-index: 1;
+}
+@media screen and (min-width: 768px) {
+  .location-usa .copywriting {
+    padding-top: 50px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .location-usa .copywriting {
+    padding-top: 70px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-usa .copywriting {
+    padding-top: 100px;
+  }
+}
+/* Why you need professional service? */
+.location-usa .service-professional {
+  background: none;
+  padding-top: 0;
+}
+.location-usa .service-professional__slide--text {
+  display: none;
+}
+.location-usa .service-professional__content h2 {
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.location-usa .service-professional__content .btn-green {
+  display: none;
+}
+.location-usa .service-professional__content h5 {
+  display: none;
+}
+.location-usa .service-professional__image {
+  text-align: center;
+  padding-top: 0;
+}
+.location-usa .service-professional__dottd {
+  top: -130%;
+  background: url(../../../static/images/checkout-dots.svg) no-repeat top left;
+  width: 220px;
+  z-index: 0;
+}
+.location-usa .service-professional__dottd img {
+  visibility: hidden;
+}
+.location-usa .service-professional__slide--text {
+  top: -200%;
+  right: -2%;
+}
+@media screen and (min-width: 1025px) {
+  .location-usa .service-professional {
+    padding-bottom: 60px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .location-usa .service-professional .row {
+    align-items: center;
+    -ms-flex-align: center;
+  }
+  .location-usa .service-professional__content h2 {
+    font-size: 50px;
+  }
+}
+/* agencies work */
+@media screen and (max-width: 767px) {
+  .location-usa .agencies-work {
+    margin-bottom: 0;
+  }
+  .location-usa .agencies-work__poster {
+    text-align: center;
+  }
+  .location-usa .agencies-work__poster img {
+    max-width: 55%;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .location-usa .agencies-work__poster {
+    right: 10%;
+    bottom: 0;
+  }
+}
+/* Full width Bottom content - voice optimize content */
+.fullwidth-bottom__content .voice-optimized-content:before {
+  background: none;
+}
+.fullwidth-bottom__content .voice-optimized-content {
+  padding: 0;
+  background: none;
+}
+.fullwidth-bottom__content .voice-optimized-content .content-bottom {
+  margin: 0 auto;
+}
+.fullwidth-bottom__content .content-bottom p {
+   font-style: italic;
+}
+@media screen and (min-width: 992px) {
+  .fullwidth-bottom__content .voice-optimized-content .content-bottom {
+    max-width: 980px
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .fullwidth-bottom__content .content-bottom p {
+    font-size: 1.625rem;
+  }
+}
+
+
+
+
+/* Swiper issue resolved for safari only */
+.safari .swiper-wrapper,
+.safari .swiper-slide {
+  height: auto;
+}
+.safari .google-strike-list__item {
+  height: auto;
+  min-height: 120px;
+  max-height: 100%;
+}

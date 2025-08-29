@@ -1,0 +1,52 @@
+.plugin-lists__mumbai .list-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--header-color);
+}
+.plugin-lists__mumbai .list-desc {
+  color: var(--content-dark-blue);
+}
+@media screen and (min-width: 768px) {
+  .plugin-lists__mumbai .list-group__row ul {
+    display: flex;
+    display: -webkit-box;  
+    display: -moz-box;     
+    display: -ms-flexbox;  
+    display: -webkit-flex;
+    flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+  }
+  .plugin-lists__mumbai .list-item {
+    flex: 1 1 50%;
+    -webkit-flex: 1 1 50%;
+    -ms-flex: 1 1 50%;
+    max-width: 50%;
+    padding: 15px;
+  }
+  .plugin-lists__mumbai .full-width__section {
+    padding: 30px 0;
+    max-width: 1110px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .plugin-lists__mumbai .list-title {
+    font-size: 1.625rem;
+    margin-bottom: 32px;
+  }
+  .plugin-lists__mumbai .list-desc {
+    font-size: 1.125rem;
+  }
+  .plugin-lists__mumbai .description {
+    font-size: 1.125rem;
+  }
+  .plugin-lists__mumbai .list-item {
+    padding-bottom: 40px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .plugin-lists__mumbai .container {
+    max-width: 1560px;
+  }
+}

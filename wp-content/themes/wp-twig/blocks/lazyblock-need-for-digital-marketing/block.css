@@ -1,0 +1,108 @@
+.marketing-list-with-poster {}
+
+/* container */
+@media (min-width: 1680px) {
+  .marketing-list-with-poster .container {
+    max-width: 1585px;
+  }
+}
+
+
+.marketing-list-with-poster__wraper {
+  margin-bottom: 50px;
+}
+.service-poster {
+  margin-bottom: 30px;
+}
+.marketing-list__wraper {}
+
+.marketing-list--title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 130%;
+  text-align: center;
+  color: var(--content-dark-blue);
+  margin-bottom: 21px;
+  text-transform: capitalize;
+}
+.marketing-list {}
+
+.marketing-list-item:before {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 0;
+	width: 21px;
+	height: 21px;
+	background: url(../../static/images/link-icon.svg) center center no-repeat transparent;
+	background-size: 100% 100%;
+}
+.marketing-list-item {
+  position: relative;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  color: #49536F;
+  padding-left: 30px;
+  margin-bottom: 20px;
+}
+.marketing-list__wraper h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--content-dark-blue);
+}
+
+@media (min-width: 768px) {
+  .marketing-list-with-poster__wraper {
+    margin-bottom: 60px;
+  }
+  .service-poster {
+    margin-bottom: 0;
+  }
+  .marketing-list--title {
+    font-size: 2rem;
+  }
+  .marketing-list__wraper h3 {
+    font-size: 1.235rem;
+    margin-bottom: 50px;
+  }
+}
+@media (min-width: 992px) {
+  .marketing-list-with-poster__wraper {
+    margin-bottom: 80px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .service-poster p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+  }
+  .marketing-list__wraper li,
+  .marketing-list__wraper p {
+    font-size: 1.125rem;
+  }
+  .marketing-list__wraper h3 {
+    font-size: 1.625rem;
+    margin-bottom: 30px;
+  }
+  .marketing-list--title {
+    font-size: 3rem;
+  }
+  .marketing-list__wraper h3 {
+    font-size: 1.625rem;
+  }
+}
+@media (min-width: 1440px) {
+  .marketing-list-with-poster__wraper {
+    margin-bottom: 60px;
+  }
+  
+}
+@media screen and (min-width: 1700px) {
+  .marketing-list--title {
+    font-size: 3.75rem;
+  }
+}

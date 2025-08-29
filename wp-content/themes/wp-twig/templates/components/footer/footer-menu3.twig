@@ -1,0 +1,10 @@
+{% if footer_menu_mlink %}
+	<ul class="footer_link--lists">
+	{% for item in items %}
+		<li class="{{ item.classes | join(' ') }} footer_list">
+			<a target="{{ item.target }}" href="{{ item.link }}">{{ item.title }}</a>
+			{% include "./nav/menu.twig" with {'items': item.children} %}
+		</li>
+	{% endfor %}
+	</ul>
+{% endif %}

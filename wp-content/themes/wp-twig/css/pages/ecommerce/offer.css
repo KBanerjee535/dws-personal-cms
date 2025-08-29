@@ -1,0 +1,79 @@
+.offers-pg {
+  background: var(--light-bg1);
+}
+@media screen and (min-width: 992px) {
+  .offers-pg .sing-wraper .user-logo.white {
+    display: none;
+  }
+  .offers-pg .sing-wraper .user-logo.blue {
+    display: block;
+  }
+}
+/* real-stories-real-customers  */
+.offers-pg .real-stories-real-customers .dws-bounce-ball {
+  display: none;
+}
+.offers-pg .real-stories-real-customers .avter-1 {
+  top: auto;
+  bottom: 0;
+}
+.offers-pg .real-stories-real-customers {
+  position: relative;
+}
+.offers-pg .real-stories-real-customers .avater {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .offers-pg .real-stories-real-customers {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  .offers-pg .real-stories-real-customers .avter-1 {
+    bottom: -10%;
+  }
+}
+@media screen and (min-width: 1366px) {
+  .offers-pg .real-stories-real-customers .avter-1 {
+    left: -5%;
+    bottom: -6%;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .offers-pg .real-stories-real-customers .avater {
+    display: block;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .offers-pg .real-stories-real-customers .avter-1 {
+    left: -10%;
+    bottom: -6%;
+  }
+}
+/* our-mission-and-vission */
+.offers-pg .mission-watermark,
+.offers-pg .vission-watermark {
+  display: none;
+}
+.offers-pg .mission-vission-about {
+  padding-top: 0;
+}
+@media screen and (min-width: 768px) {
+  .offers-pg .mission-vission-about {
+    padding-top: 64px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .offers-pg .wp-block-lazyblock-our-mission-and-vission {
+    position: relative;
+  }
+  .offers-pg .wp-block-lazyblock-our-mission-and-vission::before {
+    content: '';
+    position: absolute;
+    bottom: -40px;
+    background: url(../../../static/images/da-logo-vector.svg) no-repeat 0 0;
+    z-index: 0;
+    left: -50px;
+    height: 250px;
+    width: 660px;
+  }
+}

@@ -1,0 +1,564 @@
+.real-estate .mission-watermark{
+  display: none;
+}
+
+.real-estate .mission-vission-about .btn-primary{
+  display: none;
+}
+
+.real-estate-banner {
+  position: relative;
+}
+
+.wp-block-lazyblock-about-banner.real-estate-banner {
+    background-size: 100% 100%!important;
+}
+
+.real-estate-banner > .container {
+  max-width: 1390px;
+}
+
+.real-estate-banner::after {
+  content: "";
+  position: absolute;
+  bottom: 120px;
+  right: 0;
+  width: 134px;
+  height: 253px;
+  background: url(../../../../../wp-content/uploads/2021/03/banner-dotts.png) center center no-repeat transparent;
+  background-size: 100% 100%;
+}
+
+.real-estate-banner .banner-content {
+  max-width: 590px;
+  margin: 0 0 0 auto;
+}
+
+.wp-block-lazyblock-about-banner .banner-title {
+  line-height: 1em;
+  text-transform: capitalize;
+}
+
+.vission-watermark {
+  display: none;
+}
+
+@media (min-width: 1025px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    margin-bottom: 30px;
+  }
+}
+
+.wp-block-lazyblock-our-mission-and-vission {
+  position: relative;
+  background: #F5FAFF;
+  padding: 112px 0 40px;
+}
+
+.mission-vission-about {
+  padding: 0;
+  margin: 0 auto !important;
+  max-width: unset;
+}
+
+.mission-vission-about .col-9 {
+  max-width: 976px;
+  width: 100%;
+  -ms-flex: 0 0 100%;
+  flex: 0 0 100%;
+}
+
+.mission-vission-about .text-center {
+  text-align: left!important;
+}
+
+.mission-vission-about .section-desc {
+  margin: 0;
+}
+
+.section-desc p:last-child {
+  margin-bottom: 0;
+}
+
+.buttons-block__wraper .btn {
+  margin: 0;
+}
+
+.buttons-block__wraper .btn.btn-ghost {
+  margin-right: 46px;
+}
+
+.buttons-block {
+  background: #F5FAFF;
+  padding: 0 0 84px;
+}
+
+.wp-block-lazyblock-our-mission-and-vission::after {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 60px;
+  width: 154px;
+  height: 569px;
+  background: url(../../../../../wp-content/uploads/2021/03/industry-wattermark.png) center center no-repeat transparent;
+}
+
+.wp-block-lazyblock-our-mission-and-vission::before {
+  content: "";
+  position: absolute;
+  bottom: -28px;
+  right: 0px;
+  width: 326px;
+  height: 214px;
+  background: url(../../../../../wp-content/uploads/2021/03/dotts.png) center center no-repeat transparent;
+}
+
+.check-service {
+  background: linear-gradient(0deg, rgba(207, 230, 249, 0) 0%, #CFE6F9 100%);
+}
+
+.check-service .before-image,
+.check-service .after-image {
+  display: none;
+}
+
+.check-service::after {
+  content: "";
+  position: absolute;
+  top: 180px;
+  left: 0;
+  width: 229px;
+  height: 587px;
+  background: url(../../../../../wp-content/uploads/2021/03/boll-dotted.png) center center no-repeat transparent;
+}
+
+.check-service::before {
+  content: "Services";
+  position: absolute;
+  top: 318px;
+  right: -178px;
+  font-weight: 900;
+  font-size: 158.695px;
+  letter-spacing: -0.015em;
+  color: #EDEDFA;
+  mix-blend-mode: multiply;
+  opacity: 0.6;
+  font-family: 'Roboto', sans-serif;
+  transform: rotate(270deg) translate(0px, 0);
+}
+
+body {
+  background: #F5FAFF;
+}
+
+.google-strike__location.google-strike__location-industry {
+  background: transparent;
+  padding-top: 40px;
+  padding-bottom: 0;
+  position: relative;
+}
+
+.google-strike__location.google-strike__location-industry::after {
+  content: "";
+  position: absolute;
+  top: 282px;
+  left: 0;
+  width: 251px;
+  height: 553px;
+  background: url(../../../../../wp-content/uploads/2021/03/choose-dotted.png) center center no-repeat transparent;
+}
+
+.google-strike__location.google-strike__location-industry::before {
+  content: "";
+  position: absolute;
+  bottom: 100px;
+  right: 10px;
+  width: 241px;
+  height: 718px;
+  background: url(../../../../../wp-content/uploads/2021/03/choose-watermark.png) center center no-repeat transparent;
+}
+
+@media (min-width: 1200px) {
+  .google-strike__location .section-heading {
+    margin-bottom: 42px;
+  }
+}
+
+.google-strike__location .list-blocks {
+  padding: 40px 0 100px;
+}
+
+.google-strike__location.google-strike__location-industry > .container {
+  max-width: 1374px;
+}
+
+.template2 .strike-box {
+  margin-bottom: 40px;
+}
+
+.template2 .strike-box:last-child,
+.box-desc p:last-child {
+  margin-bottom: 0;
+}
+
+.product__description > .container {
+  max-width: 1180px;
+}
+
+.product__description > .container > .row {
+  align-items: center;
+}
+
+.product__description--content {
+  text-align: right;
+}
+
+.product {
+  padding: 0 0 118px;
+}
+
+.product__description--cta {
+  margin: 0 auto;
+}
+
+.service-list-with-poster {
+  background: linear-gradient(180deg, rgba(207, 230, 249, 0.65) 0%, rgba(207, 230, 249, 0) 100%);
+  padding: 154px 0 150px;
+}
+
+.service-list-with-poster > .container {
+  max-width: 1490px;
+}
+
+.whatblog__triangle {
+  display: none;
+}
+
+.whatblog::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 58px;
+  width: 154px;
+  height: 843px;
+  background: url(../../../../../wp-content/uploads/2021/03/bolg-watermark.png) center center no-repeat transparent;
+}
+
+.whatblog {
+  padding: 0 0 38px;
+}
+
+.wp-block-lazyblock-marketing-aid-a-business .service-list-with-poster__wraper {
+  margin-top: 90px;
+}
+
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster .container {
+  max-width: 1484px;
+}
+
+.wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+  padding-top: 175px;
+  padding-bottom: 0;
+}
+
+.footer-has-contact-form .wp-block-lazyblock-contact-section-v1 {
+  bottom: 0;
+  margin-bottom: -82px!important;
+}
+
+.contact_form--img .img-before {
+  left: -214px;
+}
+
+.service-list-with-poster {
+  position: relative
+}
+
+.service-list-with-poster::after {
+  content: "";
+  position: absolute;
+  bottom: -534px;
+  right: 0;
+  width: 541px;
+  height: 1033px;
+  background: url(../../../../../wp-content/uploads/2021/03/agency-golf.png) center center no-repeat transparent;
+  z-index: 9999;
+}
+
+.contact_form--wrapper {
+  position: relative;
+}
+
+.contact_form--wrapper::after {
+  content: "";
+  position: absolute;
+  top: -114px;
+  right: 0;
+  width: 183px;
+  height: 639px;
+  background: url(../../../../../wp-content/uploads/2021/03/reach-us.png) center center no-repeat transparent;
+}
+
+.sing-wraper .sing-list {
+  left: -54px;
+}
+
+.buttons-block__wraper {
+  text-align: center;
+}
+
+@media (max-width: 1366px) {
+  .real-estate-banner::after,
+  .check-service::after,
+  .wp-block-lazyblock-our-mission-and-vission::after,
+  .wp-block-lazyblock-our-mission-and-vission::before,
+  .check-service::before,
+  .google-strike__location.google-strike__location-industry::after,
+  .google-strike__location.google-strike__location-industry::before,
+  .service-list-with-poster::after,
+  .whatblog::after,
+  .service-list-with-poster::after,
+  .contact_form--wrapper::after {
+    display: none;
+  }
+}
+
+@media (max-width: 1440px) {
+  .wp-block-lazyblock-our-mission-and-vission::before {
+    width: 224px;
+  }
+
+  .contact_form--img .img-before {
+    left: -122px;
+  }
+
+  .contact_form--wrapper::after {
+    right: -30px;
+  }
+
+  .service-list-with-poster::after {
+    width: 252px;
+    background: url(../../../../../wp-content/uploads/2021/03/agency-golf.png) center left no-repeat transparent;
+    height: 1033px;
+  }
+
+  .check-service::before {
+    right: -220px;
+  }
+
+  .wp-block-lazyblock-our-mission-and-vission::after {
+    height: 472px;
+    background-size: 100% 100%;
+  }
+
+  .whatblog::after {
+    left: 8px;
+    z-index: -9;
+  }
+
+  .google-strike__location .list-blocks {
+    padding: 40px 18px 100px;
+  }
+
+  .service-list-with-poster > .container {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .wp-block-lazyblock-our-mission-and-vission {
+    padding: 60px 0 40px;
+  }
+
+  .buttons-block {
+    padding: 0 0 60px;
+  }
+
+  .check-out-service-l3 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .check-lists {
+    margin-top: 46px;
+  }
+
+  .template2 .strike-box:before {
+    left: 0;
+  }
+
+  .google-strike__location .strike-box {
+    padding: 25px 25px 25px 50px;
+  }
+
+  .google-strike__location .list-blocks {
+    padding: 28px 0 28px;
+  }
+
+  .product__description--cta-content {
+    padding: 66px 26px;
+  }
+
+  .product {
+    padding: 0 0 60px;
+  }
+
+  .service-list-with-poster {
+    padding: 60px 0 60px;
+  }
+
+  .wp-block-lazyblock-marketing-aid-a-business .service-list--title {
+    margin-bottom: 20px;
+  }
+
+  .wp-block-lazyblock-marketing-aid-a-business .service-list-with-poster__wraper {
+    margin-top: 30px;
+  }
+
+  .wp-block-lazyblock-marketing-aid-a-business .service-poster {
+    margin-top: 45px;
+  }
+
+  .service-facts-and-scores {
+    margin-bottom: 30px;
+  }
+
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster {
+    padding-top: 60px;
+  }
+
+  .service-list-with-poster > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+}
+
+@media (max-width: 991px) {
+  .wp-block-lazyblock-our-mission-and-vission {
+    padding: 60px 15px 40px;
+  }
+
+  .product__description--content {
+    text-align: center;
+  }
+
+  .wp-block-lazyblock-benefits-of-content-marketing .full-width__desc {
+    margin-top: 30px;
+  }
+
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list-with-poster__wraper {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .wp-block-lazyblock-our-mission-and-vission {
+    padding: 40px 15px 40px;
+  }
+
+  .buttons-block__wraper .btn.btn-ghost {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .buttons-block {
+    padding: 0 0 40px;
+  }
+
+  .buttons-block__wraper {
+    display: block;
+  }
+
+  .check-out-service-l3 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+  }
+
+  .google-strike__location.google-strike__location-industry {
+    padding-top: 20px;
+  }
+
+  .check-lists {
+    margin-top: 30px;
+  }
+
+  .google-strike__location .section-description {
+    margin: 0 0 25px;
+  }
+
+  .google-strike__location .strike-box {
+    padding: 0px 0px 0px 0px;
+  }
+
+  .template2 .strike-box:last-child, .box-desc p:last-child,
+  .template2 .strike-box {
+    margin-bottom: 20px;
+  }
+
+  .google-strike__location .list-blocks {
+    padding: 28px 0 0;
+  }
+
+  .product__description--cta-content {
+    padding: 36px 15px;
+  }
+
+  .product__description--cta-content__link a img {
+    display: none;
+  }
+
+  .product {
+    padding: 0 0 40px;
+  }
+
+  .service-list-with-poster {
+    padding: 40px 0 40px;
+  }
+
+  .wp-block-lazyblock-marketing-aid-a-business .service-list-with-poster__wraper {
+    margin-top: 0;
+  }
+
+  .contact_form--wrapper .contact_row {
+    padding: 40px 0rem 14px;
+  }
+
+  .contact_btn--wrapper .wpcf7-submit {
+    max-width: 100%;
+  }
+
+  .whatblog {
+    padding: 0 0 0px;
+  }
+
+  .service-scoreboard-item {
+    transform: translate(0px, 0px)!important;
+  }
+
+  .footer-has-contact-form .footer_top--wrapper {
+    padding-top: 126px;
+  }
+
+  .footer_top--wrapper .top_row {
+    padding-bottom: 40px;
+  }
+
+  .wp-block-lazyblock-benefits-of-content-marketing .service-list--title {
+    text-align: left;
+  }
+
+  .mission-vission-about .section-title {
+    margin: 0 0 1rem;
+  }
+}
+
+@media (min-width: 480px) {
+  .buttons-block__wraper .btn.btn-ghost {
+    margin-bottom: 0;
+  }
+}
+
+.wp-block-lazyblock-marketing-aid-a-business .service-list-with-poster::after {
+  display: none;
+}

@@ -1,0 +1,130 @@
+.two-column-testimonial {
+  padding: 25px 0;
+  background: linear-gradient(180deg, #CFE6F9 0%, rgba(207, 230, 249, 0) 100%);
+}
+.two-column-testimonial .section-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--header-color1);
+  text-align: center;
+  margin-bottom: 25px;
+  text-transform: capitalize;
+}
+.two-column-testimonial .name {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--header-color1);
+  margin-top: 15px;
+  margin-bottom: 4px;
+}
+.two-column-testimonial .designation {
+  font-size: 1.15rem;
+  color: var(--header-color1);
+}
+.two-column-testimonial .client-desc {
+  text-align: center;
+}
+.two-column-testimonial .testimonial-text img {
+  width: 100%;
+}
+.two-column-testimonial .client-image img {
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+}
+.two-column-testimonial .overlay-people {
+  display: none;
+}
+.two-column-testimonial .container {
+  max-width: 1120px;
+  position: relative;
+  z-index: 1;
+}
+.two-column-testimonial .company-wrapper__after,
+.two-column-testimonial .circle_3d {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .two-column-testimonial {
+    padding: 50px 0;
+  }
+  .two-column-testimonial .section-heading {
+    font-size: 1.75rem;
+    padding: 0 15px;
+    text-align: left;
+  }
+  .two-column-testimonial .testimonials {
+    text-align: center;
+  }
+  .two-column-testimonial .client-desc {
+    display: inline-flex;
+    align-items: center;
+  }
+  .two-column-testimonial .client-about {
+    text-align: left;
+  }
+  .two-column-testimonial .name {
+    margin-top: 0;
+  }
+  .two-column-testimonial .client-image img {
+    margin-right: 20px;
+  }
+  .two-column-testimonial .designation {
+    margin-bottom: 0;
+  }
+  
+}
+@media screen and (min-width: 1200px) {
+  .two-column-testimonial {
+    padding: 90px 0;
+    position: relative;
+  }
+  .two-column-testimonial .section-heading {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+  }
+  .two-column-testimonial .name,
+  .two-column-testimonial .designation {
+    font-size: 1.125rem;
+  }
+  .two-column-testimonial .overlay-people {
+    display: block;
+  }
+  .two-column-testimonial .overlay-people img {
+    position: absolute;
+  }
+  .two-column-testimonial .overlay-people img.user1 {
+    top: 20%;
+    left: 2%;
+  }
+  .two-column-testimonial .overlay-people img.user2 {
+    bottom: -11;
+    left: 10%;
+  }
+  .two-column-testimonial .overlay-people img.user3 {
+    top: -10%;
+    right: 10%;
+  }
+  .two-column-testimonial .company-wrapper__after {
+    position: absolute;
+    right: -2%;
+    top: 20%;
+    display: block;
+    z-index: 0;
+  }
+  .two-column-testimonial .circle_3d {
+    position: absolute;
+    right: 10%;
+    bottom: 5%;
+    display: block;
+    z-index: 0;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .two-column-testimonial .section-heading {
+    font-size: 3.75rem;
+  }
+  .two-column-testimonial .overlay-people img.user1 {
+    left: 5%;
+  }
+}

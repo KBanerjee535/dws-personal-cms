@@ -1,0 +1,167 @@
+/* banner */
+@media screen and (min-width: 1200px) {
+  .wp-block-lazyblock-about-banner {
+    padding-top: 135px;
+    padding-bottom: 30px;
+  }
+  .wp-block-lazyblock-about-banner img {
+    max-width: 507px;
+  }
+  .wp-block-lazyblock-about-banner .banner-img {
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .wp-block-lazyblock-about-banner {
+    position: relative;
+  }
+  .wp-block-lazyblock-about-banner::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background: url(../../static/images/blue-dots.svg) no-repeat top right;
+    width: 147px;
+    height: 253px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .wp-block-lazyblock-about-banner .banner-title {
+    font-size: 3.75rem;
+  }
+}
+/* location faqs block */
+.faq-pg {
+  background: var(--light-bg3);
+}
+.faq-pg .location-faqs {
+  background: none;
+}
+.faq-pg .location-faqs .top-header {
+  text-align: left;
+}
+.location-faqs .list-title,
+.location-faqs .list-title.isClicked {
+  background-position: 97% 1%;
+  padding-bottom: 20px;
+}
+.faq-pg .location-faqs .item-wrapper {
+  padding-bottom: 0;
+}
+.location-faqs .list-desc {
+  padding-top: 0;
+  padding-bottom: 20px;
+}
+@media screen and (min-width: 1200px) {
+  .faq-pg .location-faqs .top-header {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .faq-pg .location-faqs .item-wrapper {
+    padding-bottom: 10px;
+    padding-top: 30px;
+    background-position: 0px 24px;
+  }
+  .location-faqs .image-left .list-item:nth-child(2) .item-wrapper,
+  .location-faqs .image-right .list-item:nth-child(2) .item-wrapper {
+    padding-top: 30px;
+    background-position: 0px 24px;
+  }
+}
+/* full width image block */
+.faq-fullwidth-img {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+@media screen and (min-width: 768px) {
+  .faq-fullwidth-img {
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .faq-fullwidth-img {
+    margin-top: 100px;
+    margin-bottom: 120px;
+  }
+}
+
+/* background graphics addition */
+@media screen and (min-width: 1440px) {
+  .first-faq-block {
+    position: relative;
+  }
+  .first-faq-block .location-faqs {
+    position: inherit;
+    z-index: 1;
+  }
+  .first-faq-block::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -62px;
+    background: url(../../static/images/dots1.png) no-repeat bottom right;
+    width: 473px;
+    height: 215px;
+    z-index: 0;
+  }
+  .faq-fullwidth-img {
+    position: relative;
+  }
+  .faq-fullwidth-img figure {
+    position: inherit;
+    z-index: 1;
+  }
+  .faq-fullwidth-img::before {
+    content: '';
+    position: absolute;
+    top: -70%;
+    left: 0;
+    background: url(../../static/images/dots-image.svg) no-repeat top left;
+    height: 473px;
+    width: 215px;
+    z-index: 0;
+  }
+  .faq-fullwidth-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 6%;
+    background: url(../../static/images/cirlce-blue.png) no-repeat top left;
+    height: 64px;
+    width: 64px;
+    z-index: 0;
+  }
+  .third-faq-block {
+    position: relative;
+  }
+  .third-faq-block .location-faqs {
+    position: inherit;
+    z-index: 1;
+  }
+  .third-faq-block::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    background: url(../../static/images/triangle_water_mark.svg) no-repeat bottom right;
+    width: 693px;
+    height: 1033px;
+    z-index: 0;
+  }
+}
+@media screen and (min-width: 1600px) {
+  .location-faqs .container {
+    max-width: 1500px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .location-faqs img {
+    max-width: 70%;
+  }
+  .location-faqs .section-image {
+    text-align: center;
+  }
+}

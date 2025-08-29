@@ -1,0 +1,195 @@
+/* section design */
+.our-clients-speak {
+  background-color: #CFE6F9;
+  padding-top: 40px;
+  padding-bottom: 40px;
+ 
+}
+
+@media(min-width: 576px) {
+  .our-clients-speak {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+@media(min-width: 768px) {
+  .our-clients-speak {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+@media(min-width: 992px) {
+  .our-clients-speak {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+}
+@media(min-width: 1200px) {
+  .our-clients-speak {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+@media(min-width: 1366px) {
+  .our-clients-speak {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+}
+@media(min-width: 1680px) {
+  .our-clients-speak {
+    padding-top: 110px;
+    padding-bottom: 105px;
+  }
+}
+
+/* custom container */
+@media(min-width: 1200px) {
+  .our-clients-speak .container {
+    max-width: 1130px;
+  }
+}
+
+/* header title */
+.our-clients-speak--title {
+  font-style: normal;
+  font-weight: bold;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1E266D;
+  font-size: 30px;
+  line-height: 30px;
+  margin-bottom: 30px;
+}
+@media(min-width: 576px) {
+  .our-clients-speak--title {
+    font-size: 38px;
+    line-height: 38px;
+    margin-bottom: 40px;
+  }
+}
+@media(min-width: 768px) {
+  .our-clients-speak--title {
+    font-size: 32x;
+    line-height: 32px;
+    margin-bottom: 42px;
+  }
+}
+@media(min-width: 992px) {
+  .our-clients-speak--title {
+    font-size: 50px;
+    line-height: 50px;
+    margin-bottom: 45px;
+  }
+}
+@media(min-width: 1366px) {
+  .our-clients-speak--title {
+    font-size: 56px;
+    line-height: 56px;
+  }
+}
+@media(min-width: 1680px) {
+  .our-clients-speak--title {
+    font-size: 60px;
+    line-height: 60px;
+  }
+}
+
+/* client says img control */
+.clients-chats .swiper-zoom-container img {
+  filter: drop-shadow(0px 30px 40px rgba(212, 217, 232, 0.2));
+}
+
+.clients-says-desktop,
+.clients-says-tablet  {
+  display: none;
+}
+@media(min-width: 768px)  {
+  .clients-says-mobile,
+  .clients-says-desktop {
+    display: none;
+  }
+  .clients-says-tablet {
+    display: block;
+  }
+}
+@media(min-width: 1200px)  {
+  .clients-says-mobile,
+  .clients-says-tablet {
+    display: none;
+  }
+  .clients-says-desktop {
+    display: block;
+  }
+}
+
+
+/* client slider area */
+.our-clients-speak .swiper-zoom-container {
+  width: auto;
+  height: auto;
+  display: block;
+}
+.swiper-container,
+.swiper-container * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+.swiper-container .swiper-no-swiping .swiper-button-prev,
+.swiper-container .swiper-no-swiping .swiper-button-next {
+  opacity: 0;
+}
+.swiper-button-next.swiper-button-disabled,
+.swiper-button-prev.swiper-button-disabled {
+  opacity: .1;
+}
+.our-clients-slider .clients-pic,
+.our-clients-slider .clients-chats {
+  position: relative;
+}
+.our-clients-slider .clients-chats {
+  margin-bottom: 30px;
+}
+.our-clients-slider .clients-pic .swiper-container {
+  height: 55px;
+}
+.our-clients-slider .clients-chats .swiper-container,
+.our-clients-slider .swiper-wrapper{
+  height: auto;
+}
+.our-clients-slider .clients-pic .swiper-slide {
+  width: 40px;
+  opacity: .4;
+  transition: 225ms opacity ease-in-out;
+}
+.our-clients-slider .clients-pic .swiper-slide.swiper-slide-active {
+  opacity: 1;
+}
+.our-clients-slider .swiper-container {
+  position: static;
+  width: 100%;
+}
+.our-clients-slider .swiper-slide {
+  cursor: pointer;
+  text-align: center;
+}
+.our-clients-slider img {
+  max-height: auto !important;
+  max-width: 100%;
+}
+@media(min-width: 576px) {
+  .our-clients-slider .clients-pic .swiper-slide {
+    width: 45px;
+  }
+}
+@media(min-width: 768px) {
+  .our-clients-slider .clients-pic .swiper-slide {
+    width: 50px;
+  }
+}
+@media(min-width: 1200px) {
+  .our-clients-slider .clients-pic .swiper-slide {
+    width: 55px;
+  }
+}

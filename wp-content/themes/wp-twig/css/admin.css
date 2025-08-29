@@ -1,0 +1,7 @@
+.wp-block {
+  max-width: 100%;
+}
+
+.components-select-control {
+  height: auto !important;
+}

@@ -1,0 +1,57 @@
+.contact-us-v2 {
+  background: #CFE6F9;
+  padding: 3.5rem 0rem;
+}
+.contact-us-v2 .container {
+  max-width: 1140px;
+}
+.contact-us-v2 .row {
+  position: relative;
+}
+.contact_link--text {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  color: #1E266D;
+  display: block;
+}
+
+.contact_link--btn .contact_us--btn {
+  color: #1E266D;
+  border: 2px solid #1E266D;
+  background: transparent;
+  margin-top: 2rem;
+}
+.contact_link--btn .contact_us--btn:hover {
+  color: var(--white);
+  background: #1E266D;
+}
+@media ( min-width: 768px ) {
+  .contact-us-v2 .row {
+    align-items: center;
+  }
+  .contact_link--btn .contact_us--btn {
+    margin-top: 0rem;
+  }
+}
+@media ( min-width: 1200px ) {
+  .contact_link--btn {
+    width: 250px;
+    margin-left: 2.9375rem;
+  }
+  .contact-us-v2 .row::before {
+    content: '';
+    position: absolute;
+    background: url('wp-content/uploads/2020/11/contact-ring.svg') no-repeat center;
+    background-size: cover;
+    width: 34px;
+    height: 35px;
+    top: 45%;
+    left: -5rem;
+  }
+}
+@media ( min-width: 1880px ) {
+  .contact-us-v2 .row::before {
+    left: -16rem;
+  }
+}
